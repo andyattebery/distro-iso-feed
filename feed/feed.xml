@@ -4,132 +4,295 @@
   <title>Distro ISO Feed</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-11-29T15:39:47+00:00</updated>
+  <updated>2026-11-30T19:25:15+00:00</updated>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-rescue-cd/Snapshot20261127</id>
-    <title>openSUSE Tumbleweed Rescue CD Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:47+00:00</updated>
-    <published>2026-11-29T15:39:47+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/livegui/20261129T170102Z</id>
+    <title>Gentoo LiveGUI 20261129T170102Z (x86_64)</title>
+    <updated>2026-11-30T19:25:15+00:00</updated>
+    <published>2026-11-30T19:25:15+00:00</published>
+    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
+    <link href="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261129T170102Z.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="gentoo" label="distro" />
+    <category term="livegui" label="variant" />
+    <summary type="text">Gentoo LiveGUI 20261129T170102Z (x86_64)
+Filename: livegui-amd64-20261129T170102Z.iso
+sha256: a3d1f029889ae0e5a890ef40085582b63bc76a0196909228470d06871bde15e2
+Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261129T170102Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal:aarch64/20261129T234603Z</id>
+    <title>Gentoo Minimal Install CD 20261129T234603Z (aarch64)</title>
+    <updated>2026-11-30T19:25:13+00:00</updated>
+    <published>2026-11-30T19:25:13+00:00</published>
+    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
+    <link href="https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261129T234603Z.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="gentoo" label="distro" />
+    <category term="minimal" label="variant" />
+    <summary type="text">Gentoo Minimal Install CD 20261129T234603Z (aarch64)
+Filename: install-arm64-minimal-20261129T234603Z.iso
+sha256: fb3720d34f5dabcc967581f1a3e654dbfd10327ce9a4b0b052bcab3940a91e15
+Signature: https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261129T234603Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal/20261129T170102Z</id>
+    <title>Gentoo Minimal Install CD 20261129T170102Z (x86_64)</title>
+    <updated>2026-11-30T19:25:13+00:00</updated>
+    <published>2026-11-30T19:25:13+00:00</published>
+    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
+    <link href="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261129T170102Z.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="gentoo" label="distro" />
+    <category term="minimal" label="variant" />
+    <summary type="text">Gentoo Minimal Install CD 20261129T170102Z (x86_64)
+Filename: install-amd64-minimal-20261129T170102Z.iso
+sha256: b967877a9116cc11068ad83b056458b3f987c309e3191bc374d936f57249e531
+Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261129T170102Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:s390x/20261130.0</id>
+    <title>CentOS Stream DVD 20261130.0 (s390x)</title>
+    <updated>2026-11-30T19:24:04+00:00</updated>
+    <published>2026-11-30T19:24:04+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/s390x/iso/CentOS-Stream-10-20261130.0-s390x-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="dvd" label="variant" />
+    <summary type="text">CentOS Stream DVD 20261130.0 (s390x)
+Filename: CentOS-Stream-10-20261130.0-s390x-dvd1.iso
+sha256: a66ff6805f7ca6fde344bcb44426c72ced8894f05fd3a5326ceec1af5dfacf1d
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:ppc64le/20261130.0</id>
+    <title>CentOS Stream DVD 20261130.0 (ppc64le)</title>
+    <updated>2026-11-30T19:24:04+00:00</updated>
+    <published>2026-11-30T19:24:04+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-20261130.0-ppc64le-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="dvd" label="variant" />
+    <summary type="text">CentOS Stream DVD 20261130.0 (ppc64le)
+Filename: CentOS-Stream-10-20261130.0-ppc64le-dvd1.iso
+sha256: 96dd7020c8b5cd3080e75feb2689df3dd4b5aa01cc3e2e7a2fb26ea2fd28be24
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:aarch64/20261130.0</id>
+    <title>CentOS Stream DVD 20261130.0 (aarch64)</title>
+    <updated>2026-11-30T19:24:04+00:00</updated>
+    <published>2026-11-30T19:24:04+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="dvd" label="variant" />
+    <summary type="text">CentOS Stream DVD 20261130.0 (aarch64)
+Filename: CentOS-Stream-10-20261130.0-aarch64-dvd1.iso
+sha256: 8e659b5bbaad57ff30a3c31c66a0bd68ddda16e260aa85b611399c3c94aa92fc
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd/20261130.0</id>
+    <title>CentOS Stream DVD 20261130.0 (x86_64)</title>
+    <updated>2026-11-30T19:24:04+00:00</updated>
+    <published>2026-11-30T19:24:04+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="dvd" label="variant" />
+    <summary type="text">CentOS Stream DVD 20261130.0 (x86_64)
+Filename: CentOS-Stream-10-20261130.0-x86_64-dvd1.iso
+sha256: de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:s390x/20261130.0</id>
+    <title>CentOS Stream boot 20261130.0 (s390x)</title>
+    <updated>2026-11-30T19:24:04+00:00</updated>
+    <published>2026-11-30T19:24:04+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/s390x/iso/CentOS-Stream-10-20261130.0-s390x-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="boot" label="variant" />
+    <summary type="text">CentOS Stream boot 20261130.0 (s390x)
+Filename: CentOS-Stream-10-20261130.0-s390x-boot.iso
+sha256: 90c6bf17a002c1de8e2ebef343c7a19e6655ae21eda4e8c2815508a41bd67064
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:ppc64le/20261130.0</id>
+    <title>CentOS Stream boot 20261130.0 (ppc64le)</title>
+    <updated>2026-11-30T19:24:04+00:00</updated>
+    <published>2026-11-30T19:24:04+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-20261130.0-ppc64le-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="boot" label="variant" />
+    <summary type="text">CentOS Stream boot 20261130.0 (ppc64le)
+Filename: CentOS-Stream-10-20261130.0-ppc64le-boot.iso
+sha256: 8cae37eea9b57dc9873215a86611798f36045f43aa63143f2e2ea9ae5aefb8ba
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:aarch64/20261130.0</id>
+    <title>CentOS Stream boot 20261130.0 (aarch64)</title>
+    <updated>2026-11-30T19:24:03+00:00</updated>
+    <published>2026-11-30T19:24:03+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261130.0-aarch64-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="boot" label="variant" />
+    <summary type="text">CentOS Stream boot 20261130.0 (aarch64)
+Filename: CentOS-Stream-10-20261130.0-aarch64-boot.iso
+sha256: 9c4fe49d32cbf4054f0f5e40510b744281b3d84b16f7d69c635e119cffcf8a6d
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot/20261130.0</id>
+    <title>CentOS Stream boot 20261130.0 (x86_64)</title>
+    <updated>2026-11-30T19:24:03+00:00</updated>
+    <published>2026-11-30T19:24:03+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="boot" label="variant" />
+    <summary type="text">CentOS Stream boot 20261130.0 (x86_64)
+Filename: CentOS-Stream-10-20261130.0-x86_64-boot.iso
+sha256: fe2723173be54a30dbae1158645490638a962bafa396d6d206657c0f6d1c91ee
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-rescue-cd/Snapshot20261128</id>
+    <title>openSUSE Tumbleweed Rescue CD Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:17+00:00</updated>
+    <published>2026-11-30T19:23:17+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-rescue-cd" label="variant" />
-    <summary type="text">openSUSE Tumbleweed Rescue CD Snapshot20261127 (x86_64)
+    <summary type="text">openSUSE Tumbleweed Rescue CD Snapshot20261128 (x86_64)
 Filename: openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso
-sha256: adc6633e64f35c95c904374cec6739a54ec69d42d08f2e791fbbbfc6e2660bab
+sha256: faf8ea4127a894fb2b8649ac4b6ac8a0eb490580f91c656eb2b815f19afad376
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-xfce-live/Snapshot20261127</id>
-    <title>openSUSE Tumbleweed XFCE Live Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:46+00:00</updated>
-    <published>2026-11-29T15:39:46+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-xfce-live/Snapshot20261128</id>
+    <title>openSUSE Tumbleweed XFCE Live Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:16+00:00</updated>
+    <published>2026-11-30T19:23:16+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-xfce-live" label="variant" />
-    <summary type="text">openSUSE Tumbleweed XFCE Live Snapshot20261127 (x86_64)
+    <summary type="text">openSUSE Tumbleweed XFCE Live Snapshot20261128 (x86_64)
 Filename: openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso
-sha256: 89052c3e70f6f3dbd58c32ada694fde8ed8ca2c76861f6bd9158642a97bf7c31
+sha256: eb6c6aa64cad91ac5fff2fef4a95dd2a5f285fa82ee8a1323f26e12fbbee22ab
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-kde-live/Snapshot20261127</id>
-    <title>openSUSE Tumbleweed KDE Live Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:44+00:00</updated>
-    <published>2026-11-29T15:39:44+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-kde-live/Snapshot20261128</id>
+    <title>openSUSE Tumbleweed KDE Live Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:15+00:00</updated>
+    <published>2026-11-30T19:23:15+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-kde-live" label="variant" />
-    <summary type="text">openSUSE Tumbleweed KDE Live Snapshot20261127 (x86_64)
+    <summary type="text">openSUSE Tumbleweed KDE Live Snapshot20261128 (x86_64)
 Filename: openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso
-sha256: 7d8a81d2449b447dcea180f48d95f894a8a6eb534ee5e237959b86ef0c118955
+sha256: afacabfe1274dedbd7146f02007e28777d8e26a2fa40694c3decd58799632187
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-gnome-live/Snapshot20261127</id>
-    <title>openSUSE Tumbleweed GNOME Live Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:42+00:00</updated>
-    <published>2026-11-29T15:39:42+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-gnome-live/Snapshot20261128</id>
+    <title>openSUSE Tumbleweed GNOME Live Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:15+00:00</updated>
+    <published>2026-11-30T19:23:15+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-gnome-live" label="variant" />
-    <summary type="text">openSUSE Tumbleweed GNOME Live Snapshot20261127 (x86_64)
+    <summary type="text">openSUSE Tumbleweed GNOME Live Snapshot20261128 (x86_64)
 Filename: openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso
-sha256: e8ebe91f63f1f45f7ff5d06abf9a9213ae860baab57ba87c8989bcc65f3c9436
+sha256: 3285ad14817125ed6406af6f6d611e552272a79bc2b4ffd652a98ee3be3f4753
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/microos-dvd/Snapshot20261127</id>
-    <title>openSUSE MicroOS DVD Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:41+00:00</updated>
-    <published>2026-11-29T15:39:41+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/microos-dvd/Snapshot20261128</id>
+    <title>openSUSE MicroOS DVD Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:14+00:00</updated>
+    <published>2026-11-30T19:23:14+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="microos-dvd" label="variant" />
-    <summary type="text">openSUSE MicroOS DVD Snapshot20261127 (x86_64)
+    <summary type="text">openSUSE MicroOS DVD Snapshot20261128 (x86_64)
 Filename: openSUSE-MicroOS-DVD-x86_64-Current.iso
-sha256: 78d3fb67d446bb78d5c6b2b69f1dbba1721ed1fa50a9fc2464b11ec7789e6103
+sha256: 267ebb23e0c679f67fcd7c32c63f61ec099d6bd4ff00a9efe519752460bd3814
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261127</id>
-    <title>openSUSE Tumbleweed NET Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:39+00:00</updated>
-    <published>2026-11-29T15:39:39+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261128</id>
+    <title>openSUSE Tumbleweed NET Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:13+00:00</updated>
+    <published>2026-11-30T19:23:13+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2628" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2635" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-net" label="variant" />
-    <summary type="text">openSUSE Tumbleweed NET Snapshot20261127 (x86_64)
+    <summary type="text">openSUSE Tumbleweed NET Snapshot20261128 (x86_64)
 Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
-sha256: 01c0a97025488ecbd61d1ea1e541631739bb71f7c61435e8d33aa09f31b42297
+sha256: c58b0003aed2a628fea0c141fe6669dc44ddb4cd1a59cde0ca4b82a0e2136c1a
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
-Infohash: bc9b5ba620642c0f9b332364703f733f871a6523
-Magnet: magnet:?xt=urn:btih:bc9b5ba620642c0f9b332364703f733f871a6523&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261127-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Infohash: ef4e03764b325c6d0ad7116174c090f838527f96
+Magnet: magnet:?xt=urn:btih:ef4e03764b325c6d0ad7116174c090f838527f96&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261128-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd/Snapshot20261127</id>
-    <title>openSUSE Tumbleweed DVD Snapshot20261127 (x86_64)</title>
-    <updated>2026-11-29T15:39:37+00:00</updated>
-    <published>2026-11-29T15:39:37+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd/Snapshot20261128</id>
+    <title>openSUSE Tumbleweed DVD Snapshot20261128 (x86_64)</title>
+    <updated>2026-11-30T19:23:11+00:00</updated>
+    <published>2026-11-30T19:23:11+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22890" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22897" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-dvd" label="variant" />
-    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261127 (x86_64)
-Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso
-sha256: 0229e7327da419300d06d98cbbfa9285c2e84f7c9b5d173c11bc5576595e0a45
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso.sha256.asc
+    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261128 (x86_64)
+Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso
+sha256: 205438f3e0128973fe70325c6ba175bfdfb592926ca590957e27d5b8a875db19
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso.torrent
-Infohash: c5807c742f8f979e55ed13a001200fabd904e349
-Magnet: magnet:?xt=urn:btih:c5807c742f8f979e55ed13a001200fabd904e349&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261127-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso.torrent
+Infohash: 2678a41374448e0c761f1efb8469842a32aa9647
+Magnet: magnet:?xt=urn:btih:2678a41374448e0c761f1efb8469842a32aa9647&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261128-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</summary>
   </entry>
   <entry>
@@ -399,118 +562,6 @@ sha256: fd4c3357b93e24c40bda882da8632f3791994dc7f3d4b3dde5e5cb668e726b28
 Verify: checksum</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:s390x/20261124.0</id>
-    <title>CentOS Stream DVD 20261124.0 (s390x)</title>
-    <updated>2026-11-24T17:53:53+00:00</updated>
-    <published>2026-11-24T17:53:53+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/s390x/iso/CentOS-Stream-10-20261124.0-s390x-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="dvd" label="variant" />
-    <summary type="text">CentOS Stream DVD 20261124.0 (s390x)
-Filename: CentOS-Stream-10-20261124.0-s390x-dvd1.iso
-sha256: 26a4fcd5f2fd33d451ef21e7ef15ab00146946964457d1d3d77f42afd995b571
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:ppc64le/20261124.0</id>
-    <title>CentOS Stream DVD 20261124.0 (ppc64le)</title>
-    <updated>2026-11-24T17:53:53+00:00</updated>
-    <published>2026-11-24T17:53:53+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-20261124.0-ppc64le-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="dvd" label="variant" />
-    <summary type="text">CentOS Stream DVD 20261124.0 (ppc64le)
-Filename: CentOS-Stream-10-20261124.0-ppc64le-dvd1.iso
-sha256: 30029f3bb3ffd4e700679d4ab6401a8c3140233da2a7774190a0a2cdea0b5743
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:aarch64/20261124.0</id>
-    <title>CentOS Stream DVD 20261124.0 (aarch64)</title>
-    <updated>2026-11-24T17:53:53+00:00</updated>
-    <published>2026-11-24T17:53:53+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="dvd" label="variant" />
-    <summary type="text">CentOS Stream DVD 20261124.0 (aarch64)
-Filename: CentOS-Stream-10-20261124.0-aarch64-dvd1.iso
-sha256: 0b7c0e7d76f4ff7fa3f9a26edc794b74c0f4c277ecf66ed1493a0d1eb4c778b7
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd/20261124.0</id>
-    <title>CentOS Stream DVD 20261124.0 (x86_64)</title>
-    <updated>2026-11-24T17:53:53+00:00</updated>
-    <published>2026-11-24T17:53:53+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="dvd" label="variant" />
-    <summary type="text">CentOS Stream DVD 20261124.0 (x86_64)
-Filename: CentOS-Stream-10-20261124.0-x86_64-dvd1.iso
-sha256: 17cec1c482bafca469dba52ab1d5df5bc48be30c3798de83606deab70c06237e
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:s390x/20261124.0</id>
-    <title>CentOS Stream boot 20261124.0 (s390x)</title>
-    <updated>2026-11-24T17:53:53+00:00</updated>
-    <published>2026-11-24T17:53:53+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/s390x/iso/CentOS-Stream-10-20261124.0-s390x-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="boot" label="variant" />
-    <summary type="text">CentOS Stream boot 20261124.0 (s390x)
-Filename: CentOS-Stream-10-20261124.0-s390x-boot.iso
-sha256: 29f7348fb3dd93e37d74d946eb6324c12df674c2d291bf2ecfd92763904f242c
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:ppc64le/20261124.0</id>
-    <title>CentOS Stream boot 20261124.0 (ppc64le)</title>
-    <updated>2026-11-24T17:53:53+00:00</updated>
-    <published>2026-11-24T17:53:53+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/ppc64le/iso/CentOS-Stream-10-20261124.0-ppc64le-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="boot" label="variant" />
-    <summary type="text">CentOS Stream boot 20261124.0 (ppc64le)
-Filename: CentOS-Stream-10-20261124.0-ppc64le-boot.iso
-sha256: fe9ee9a41a85fbe63957c412e46fe0e457d8edba6666bb1e2c422d6f7577a8e7
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:aarch64/20261124.0</id>
-    <title>CentOS Stream boot 20261124.0 (aarch64)</title>
-    <updated>2026-11-24T17:53:52+00:00</updated>
-    <published>2026-11-24T17:53:52+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/aarch64/iso/CentOS-Stream-10-20261124.0-aarch64-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="boot" label="variant" />
-    <summary type="text">CentOS Stream boot 20261124.0 (aarch64)
-Filename: CentOS-Stream-10-20261124.0-aarch64-boot.iso
-sha256: 4c8b23829894d6af1f327ff79a5340a822f044fca7bdf41df223edceb0734bf1
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot/20261124.0</id>
-    <title>CentOS Stream boot 20261124.0 (x86_64)</title>
-    <updated>2026-11-24T17:53:52+00:00</updated>
-    <published>2026-11-24T17:53:52+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261124.0-x86_64-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="boot" label="variant" />
-    <summary type="text">CentOS Stream boot 20261124.0 (x86_64)
-Filename: CentOS-Stream-10-20261124.0-x86_64-boot.iso
-sha256: 6a5905f3a6a3112a1392eddb6a4fb558154e0eb461f8fed11ad7144041ee9f9a
-Verify: checksum</summary>
-  </entry>
-  <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/tails/iso/7.18</id>
     <title>Tails 7.18 (x86_64)</title>
     <updated>2026-11-24T17:53:10+00:00</updated>
@@ -526,40 +577,6 @@ Signing-key: https://tails.net/tails-signing.key
 Key-fingerprint: A490D0F4D311A4153E2BB7CADBB802B258ACD84F
 Verify: gpg
 WARNING: no published checksum — integrity unverifiable</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal:aarch64/20261122T234603Z</id>
-    <title>Gentoo Minimal Install CD 20261122T234603Z (aarch64)</title>
-    <updated>2026-11-23T18:21:22+00:00</updated>
-    <published>2026-11-23T18:21:22+00:00</published>
-    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
-    <link href="https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261122T234603Z.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="gentoo" label="distro" />
-    <category term="minimal" label="variant" />
-    <summary type="text">Gentoo Minimal Install CD 20261122T234603Z (aarch64)
-Filename: install-arm64-minimal-20261122T234603Z.iso
-sha256: c14cd994a562b919ffbb96db3a50f2003236e534ba8ffa6c5e3c5bf62f37c1d1
-Signature: https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261122T234603Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal/20261122T164601Z</id>
-    <title>Gentoo Minimal Install CD 20261122T164601Z (x86_64)</title>
-    <updated>2026-11-23T18:21:21+00:00</updated>
-    <published>2026-11-23T18:21:21+00:00</published>
-    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
-    <link href="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261122T164601Z.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="gentoo" label="distro" />
-    <category term="minimal" label="variant" />
-    <summary type="text">Gentoo Minimal Install CD 20261122T164601Z (x86_64)
-Filename: install-amd64-minimal-20261122T164601Z.iso
-sha256: 545ca28607ee452df170130f304d4aded502056cf32490e417dcd85ff101407c
-Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261122T164601Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Verify: gpg</summary>
   </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/nixos/minimal:aarch64/26.05.15079.0dc498bfe49b</id>
@@ -3188,23 +3205,6 @@ Verify: gpg</summary>
 Filename: MX-25.3_KDE_x64.iso
 sha256: 03cb49ebe8b1af0d630a622bddfc4d8cbefd256755663a49c1214933610ccc2a
 Signature: https://sourceforge.net/projects/mx-linux/files/Final/KDE/MX-25.3_KDE_x64.iso.sig/download
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/livegui/20260913T163055Z</id>
-    <title>Gentoo LiveGUI 20260913T163055Z (x86_64)</title>
-    <updated>2026-09-14T12:58:34+00:00</updated>
-    <published>2026-09-14T12:58:34+00:00</published>
-    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
-    <link href="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20260913T163055Z.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="gentoo" label="distro" />
-    <category term="livegui" label="variant" />
-    <summary type="text">Gentoo LiveGUI 20260913T163055Z (x86_64)
-Filename: livegui-amd64-20260913T163055Z.iso
-sha256: d27a05ede7d568cc243f7503187ab7b60d1b0d70f2a5c18d5ffd601637239b3a
-Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20260913T163055Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
 Verify: gpg</summary>
   </entry>
   <entry>
