@@ -4,7 +4,28 @@
   <title>Distro ISO Feed — proxmox</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/by-distro/proxmox.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-11-25T17:18:45+00:00</updated>
+  <updated>2026-12-03T07:35:53+00:00</updated>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/proxmox/datacenter-manager/1.2-1</id>
+    <title>Proxmox Datacenter Manager 1.2-1 (x86_64)</title>
+    <updated>2026-12-03T07:35:53+00:00</updated>
+    <published>2026-12-03T07:35:53+00:00</published>
+    <link href="https://www.proxmox.com/en/downloads" rel="alternate" type="text/html" />
+    <link href="http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="59449" />
+    <category term="proxmox" label="distro" />
+    <category term="datacenter-manager" label="variant" />
+    <summary type="text">Proxmox Datacenter Manager 1.2-1 (x86_64)
+Filename: proxmox-datacenter-manager_1.2-1.iso
+sha256: b55331d46db602e309853ae47b5ff472f1a023bb54cd7d3ae750935d489c3e0d
+Signature: http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E
+Key-fingerprint: 24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E
+Torrent: http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso.torrent
+Infohash: a74cdacafc8a4de20244d22604612968601d87be
+Magnet: magnet:?xt=urn:btih:a74cdacafc8a4de20244d22604612968601d87be&amp;dn=proxmox-datacenter-manager_1.2-1.iso&amp;tr=http%3A%2F%2Ftorrent.cdn.proxmox.com%3A6969%2Fannounce
+Verify: gpg</summary>
+  </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/proxmox/ve/9.3-1</id>
     <title>Proxmox VE 9.3-1 (x86_64)</title>
@@ -24,27 +45,6 @@ Key-fingerprint: 24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E
 Torrent: http://download.proxmox.com/iso/proxmox-ve_9.3-1.iso.torrent
 Infohash: 22cad586d2131adef280a7100f56a79305637dab
 Magnet: magnet:?xt=urn:btih:22cad586d2131adef280a7100f56a79305637dab&amp;dn=proxmox-ve_9.3-1.iso&amp;tr=http%3A%2F%2Ftorrent.cdn.proxmox.com%3A6969%2Fannounce
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/proxmox/datacenter-manager/1.1-1</id>
-    <title>Proxmox Datacenter Manager 1.1-1 (x86_64)</title>
-    <updated>2026-07-12T23:17:02+00:00</updated>
-    <published>2026-07-12T23:17:02+00:00</published>
-    <link href="https://www.proxmox.com/en/downloads" rel="alternate" type="text/html" />
-    <link href="http://download.proxmox.com/iso/proxmox-datacenter-manager_1.1-1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <link href="http://download.proxmox.com/iso/proxmox-datacenter-manager_1.1-1.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="55829" />
-    <category term="proxmox" label="distro" />
-    <category term="datacenter-manager" label="variant" />
-    <summary type="text">Proxmox Datacenter Manager 1.1-1 (x86_64)
-Filename: proxmox-datacenter-manager_1.1-1.iso
-sha256: 11a55a069ba564220bd986241b57920a83781d40be18d6f2bf7b9b12696ae2cc
-Signature: http://download.proxmox.com/iso/proxmox-datacenter-manager_1.1-1.iso.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E
-Key-fingerprint: 24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E
-Torrent: http://download.proxmox.com/iso/proxmox-datacenter-manager_1.1-1.iso.torrent
-Infohash: 728a569a19359aef0dfc60cd695053e124cbc635
-Magnet: magnet:?xt=urn:btih:728a569a19359aef0dfc60cd695053e124cbc635&amp;dn=proxmox-datacenter-manager_1.1-1.iso&amp;tr=http%3A%2F%2Ftorrent.cdn.proxmox.com%3A6969%2Fannounce
 Verify: gpg</summary>
   </entry>
   <entry>
