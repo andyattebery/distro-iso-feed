@@ -4,88 +4,122 @@
   <title>Distro ISO Feed — parrot</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/by-distro/parrot.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-10-16T11:30:11+00:00</updated>
+  <updated>2026-12-05T15:43:16+00:00</updated>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/security-tuned/7.4</id>
-    <title>Parrot Security Tuned 7.4 (x86_64)</title>
-    <updated>2026-10-16T11:30:11+00:00</updated>
-    <published>2026-10-16T11:30:11+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/security-tuned/7.5</id>
+    <title>Parrot Security Tuned 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:16+00:00</updated>
+    <published>2026-12-05T15:43:16+00:00</published>
     <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-tuned-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-tuned-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="parrot" label="distro" />
     <category term="security-tuned" label="variant" />
-    <summary type="text">Parrot Security Tuned 7.4 (x86_64)
-Filename: Parrot-security-tuned-7.4_amd64.iso
-sha512: ad2a0db6ebd588664895f7aa246e729233ed39dbacdb7bd67db9f4e39a281d7e574a14ded8e0cf7fc09c380704a6516030f5238693fdf885ba72ce431e21c42d
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
+    <summary type="text">Parrot Security Tuned 7.5 (x86_64)
+Filename: Parrot-security-tuned-7.5_amd64.iso
+sha512: 7f74908d2bbbf2503426622fa0820f394cf7251a7c3364bfe0f1a87373f1a33f98e0fe72a2b7a3d8792ab6e79d36027068942514f4aa09dbd6c31f04474cb229
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
 Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
 Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/home-tuned/7.4</id>
-    <title>Parrot Home Tuned 7.4 (x86_64)</title>
-    <updated>2026-10-16T11:30:11+00:00</updated>
-    <published>2026-10-16T11:30:11+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-mate/7.5</id>
+    <title>Parrot MATE 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:15+00:00</updated>
+    <published>2026-12-05T15:43:15+00:00</published>
     <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-tuned-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="parrot" label="distro" />
-    <category term="home-tuned" label="variant" />
-    <summary type="text">Parrot Home Tuned 7.4 (x86_64)
-Filename: Parrot-home-tuned-7.4_amd64.iso
-sha512: 279bbbd291b59f4aa86d979e5ecb57de7d72f69527d4d5336bb04a9a398a4b2feb07e95eebada003aae2c538c0bedd8202e25779d6886c8d32a162796a1e7456
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
-Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
-Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-mate/7.4</id>
-    <title>Parrot MATE 7.4 (x86_64)</title>
-    <updated>2026-10-07T13:30:21+00:00</updated>
-    <published>2026-10-07T13:30:21+00:00</published>
-    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-mate-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-mate-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="parrot" label="distro" />
     <category term="spin-mate" label="variant" />
-    <summary type="text">Parrot MATE 7.4 (x86_64)
-Filename: Parrot-spin-mate-7.4_amd64.iso
-sha512: 2dbbe88398a7e77d2918efa63d502dfa561707279e5f8e2f49513f8ac678decde3294486f0b3f87ee4f2caf30073e83a21e51f853e8d6beccab2ffb7782afcd1
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
+    <summary type="text">Parrot MATE 7.5 (x86_64)
+Filename: Parrot-spin-mate-7.5_amd64.iso
+sha512: ff78eeafa35f20d7f3f7242f2013efb886ec3eaf5785b15fd1c2be88c070f6d0396df568524d8aaa4ecef24b9f40ed705fff3ae8716b36f22cb32b76ff9380f1
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
 Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
 Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-lxqt/7.4</id>
-    <title>Parrot LXQt 7.4 (x86_64)</title>
-    <updated>2026-10-07T13:30:21+00:00</updated>
-    <published>2026-10-07T13:30:21+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-lxqt/7.5</id>
+    <title>Parrot LXQt 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:15+00:00</updated>
+    <published>2026-12-05T15:43:15+00:00</published>
     <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-lxqt-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-lxqt-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="parrot" label="distro" />
     <category term="spin-lxqt" label="variant" />
-    <summary type="text">Parrot LXQt 7.4 (x86_64)
-Filename: Parrot-spin-lxqt-7.4_amd64.iso
-sha512: 79bf12bb1b00f0121b43b26c82ad978c23f3eff049b7099ab778e3a367c14d4cb115b24a83ea75028466782ce235dfcf0a86a60ac88552bf78bb70edc61a676c
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
+    <summary type="text">Parrot LXQt 7.5 (x86_64)
+Filename: Parrot-spin-lxqt-7.5_amd64.iso
+sha512: 838951d18c4a0ee9a97f37874b9d1cd243a60c593f6a7810aa3b4f6dee493795c3ab16073f2074ebe3e70ea0531a3067417b0498dc9166b44e6509677d32bc86
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
 Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
 Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-htb/7.4</id>
-    <title>Parrot HTB 7.4 (x86_64)</title>
-    <updated>2026-10-07T13:30:21+00:00</updated>
-    <published>2026-10-07T13:30:21+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-htb/7.5</id>
+    <title>Parrot HTB 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:15+00:00</updated>
+    <published>2026-12-05T15:43:15+00:00</published>
     <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-htb-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-htb-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="parrot" label="distro" />
     <category term="spin-htb" label="variant" />
-    <summary type="text">Parrot HTB 7.4 (x86_64)
-Filename: Parrot-spin-htb-7.4_amd64.iso
-sha512: a5ea426477c3301f91b72b4889f1bf2b26e99eb6a08ad92e503eca6bfedbc864b70f2088282becf489616f0dbe2ae1e5eae04b6e4472407c6bcb74c2110e4f6f
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
+    <summary type="text">Parrot HTB 7.5 (x86_64)
+Filename: Parrot-spin-htb-7.5_amd64.iso
+sha512: 08adb6f68e106b57e4c1ab6c8c58e0bb3845f88b460c2efaaee8e460906c53c6f730b7b7b9f7fad87d6a52acf6d8138cf7adf7591b83c6b189870c7279c86de6
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
+Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
+Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/security/7.5</id>
+    <title>Parrot Security 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:15+00:00</updated>
+    <published>2026-12-05T15:43:15+00:00</published>
+    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-security-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="parrot" label="distro" />
+    <category term="security" label="variant" />
+    <summary type="text">Parrot Security 7.5 (x86_64)
+Filename: Parrot-security-7.5_amd64.iso
+sha512: 9cd13785214139067dff6d5b4ff041c8cebcf9c00e0bc93d605fab13aaa7582d5ebd77899a8f0fcf92ada3b0b77e9d54230ce847fc8fc8deb815c9cb49397012
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
+Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
+Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/home/7.5</id>
+    <title>Parrot Home 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:15+00:00</updated>
+    <published>2026-12-05T15:43:15+00:00</published>
+    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="parrot" label="distro" />
+    <category term="home" label="variant" />
+    <summary type="text">Parrot Home 7.5 (x86_64)
+Filename: Parrot-home-7.5_amd64.iso
+sha512: 0dcd044f73ec43ecd35978bb0875fbf47940077d061ad6bdaccbadc60028c14354b458bbfdc76ee8301886b2cf2f34294f8139986178ec1eceb6c13b5858399b
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
+Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
+Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/home-tuned/7.5</id>
+    <title>Parrot Home Tuned 7.5 (x86_64)</title>
+    <updated>2026-12-05T15:43:15+00:00</updated>
+    <published>2026-12-05T15:43:15+00:00</published>
+    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-home-tuned-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="parrot" label="distro" />
+    <category term="home-tuned" label="variant" />
+    <summary type="text">Parrot Home Tuned 7.5 (x86_64)
+Filename: Parrot-home-tuned-7.5_amd64.iso
+sha512: 7871372642bd9c2fb00591f1d574c399c71b17467cd9736cd1e8e65635ebfebc72953b8f65bc2f81cb8d3e1f10977ce27b15a4ade7e780deef0777dc1e33a48b
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
 Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
 Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
 Verify: gpg</summary>
@@ -102,40 +136,6 @@ Verify: gpg</summary>
     <summary type="text">Parrot Enlightenment 7.4 (x86_64)
 Filename: Parrot-spin-enlightenment-7.4_amd64.iso
 sha512: 8520f07fa8cca0aca7f7c55fb871345d3c15e9b31f5982c8f3ef8b20f0142c777b357aed7fb2998cf93c7a5b237ae631c3d5de90101b2eb26bdff0701c0f67c5
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
-Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
-Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/security/7.4</id>
-    <title>Parrot Security 7.4 (x86_64)</title>
-    <updated>2026-10-07T13:30:21+00:00</updated>
-    <published>2026-10-07T13:30:21+00:00</published>
-    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-security-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="parrot" label="distro" />
-    <category term="security" label="variant" />
-    <summary type="text">Parrot Security 7.4 (x86_64)
-Filename: Parrot-security-7.4_amd64.iso
-sha512: cc85c85061aa5539afc865895c9a2354a709ca53e246264a71dc93eeb2eedaac17b9d548f25235655fefbc7c7e080398af061c041f8ba91d4ae43ddd163e931b
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
-Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
-Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/home/7.4</id>
-    <title>Parrot Home 7.4 (x86_64)</title>
-    <updated>2026-10-07T13:30:21+00:00</updated>
-    <published>2026-10-07T13:30:21+00:00</published>
-    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-home-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="parrot" label="distro" />
-    <category term="home" label="variant" />
-    <summary type="text">Parrot Home 7.4 (x86_64)
-Filename: Parrot-home-7.4_amd64.iso
-sha512: a3267285b79227a170cb94fae348fda1c4ff33f76d0bf1d1e8995ce599c073d8669773f9e60c3ebad728efa335a36936e4b640008846ca1a71d3904d190c1600
 Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
 Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
 Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
