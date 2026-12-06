@@ -4,7 +4,47 @@
   <title>Distro ISO Feed — torrents</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/torrent.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-12-05T15:44:22+00:00</updated>
+  <updated>2026-12-06T15:44:50+00:00</updated>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261204</id>
+    <title>openSUSE Tumbleweed NET Snapshot20261204 (x86_64)</title>
+    <updated>2026-12-06T15:44:50+00:00</updated>
+    <published>2026-12-06T15:44:50+00:00</published>
+    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2628" />
+    <category term="opensuse" label="distro" />
+    <category term="tumbleweed-net" label="variant" />
+    <summary type="text">openSUSE Tumbleweed NET Snapshot20261204 (x86_64)
+Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
+sha256: 1e4f8fd590308fd693ec896ad09dc85f4d200941af307f8cd5fe069d7c06df9c
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
+Infohash: d865eb091db65270ad6836c34729065a5e63de88
+Magnet: magnet:?xt=urn:btih:d865eb091db65270ad6836c34729065a5e63de88&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261204-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd/Snapshot20261204</id>
+    <title>openSUSE Tumbleweed DVD Snapshot20261204 (x86_64)</title>
+    <updated>2026-12-06T15:44:49+00:00</updated>
+    <published>2026-12-06T15:44:49+00:00</published>
+    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22910" />
+    <category term="opensuse" label="distro" />
+    <category term="tumbleweed-dvd" label="variant" />
+    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261204 (x86_64)
+Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso
+sha256: 3a4061c2a9be7fcd0d3600ea0501e13e576dabf4d49fa42ff6c0660c9e94f90f
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso.torrent
+Infohash: ac3567797e47a67cf907c1636ffa8bedfd2fd818
+Magnet: magnet:?xt=urn:btih:ac3567797e47a67cf907c1636ffa8bedfd2fd818&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261204-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</summary>
+  </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net:aarch64/Snapshot20261203</id>
     <title>openSUSE Tumbleweed NET Snapshot20261203 (aarch64)</title>
@@ -26,26 +66,6 @@ Magnet: magnet:?xt=urn:btih:832d2d8cd231c4a75121de115f2cbbaad6dbeac4&amp;dn=open
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261203</id>
-    <title>openSUSE Tumbleweed NET Snapshot20261203 (x86_64)</title>
-    <updated>2026-12-05T15:44:21+00:00</updated>
-    <published>2026-12-05T15:44:21+00:00</published>
-    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2628" />
-    <category term="opensuse" label="distro" />
-    <category term="tumbleweed-net" label="variant" />
-    <summary type="text">openSUSE Tumbleweed NET Snapshot20261203 (x86_64)
-Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
-sha256: c7f6515c9673bc890f29d03fee6dbb2cdf1e8fc6fee53fcbcb4343f137638c7f
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
-Infohash: 1e6c0cef48133cf961e71d6755a43c45634a7ea4
-Magnet: magnet:?xt=urn:btih:1e6c0cef48133cf961e71d6755a43c45634a7ea4&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261203-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</summary>
-  </entry>
-  <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd:aarch64/Snapshot20261203</id>
     <title>openSUSE Tumbleweed DVD Snapshot20261203 (aarch64)</title>
     <updated>2026-12-05T15:44:20+00:00</updated>
@@ -63,26 +83,6 @@ Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261203-Media.iso.torrent
 Infohash: d3370bd0b0239559bbe58dd0a9357cc79f283d59
 Magnet: magnet:?xt=urn:btih:d3370bd0b0239559bbe58dd0a9357cc79f283d59&amp;dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261203-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd/Snapshot20261203</id>
-    <title>openSUSE Tumbleweed DVD Snapshot20261203 (x86_64)</title>
-    <updated>2026-12-05T15:44:19+00:00</updated>
-    <published>2026-12-05T15:44:19+00:00</published>
-    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22910" />
-    <category term="opensuse" label="distro" />
-    <category term="tumbleweed-dvd" label="variant" />
-    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261203 (x86_64)
-Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso
-sha256: 00bfea948aeb3f5ea8c989e41ccdae2286e3f5b9b40e47e7e1ed97dc49c613dd
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso.torrent
-Infohash: 1a08d6d84b51167663f218ec241385ce0bfec072
-Magnet: magnet:?xt=urn:btih:1a08d6d84b51167663f218ec241385ce0bfec072&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261203-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</summary>
   </entry>
   <entry>
