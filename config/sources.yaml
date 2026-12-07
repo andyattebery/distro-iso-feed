@@ -243,6 +243,18 @@ distros:
       security-tuned:
         label: Parrot Security Tuned
         params: {match: 'Parrot\-security\-tuned\-[0-9.]+_amd[0-9.]+\.iso$'}
+      spin-ewm:
+        label: Parrot Spin Ewm
+        params:
+          match: '^Parrot-spin-ewm-[0-9.]+_amd64\.iso$'
+      spin-hyprland:
+        label: Parrot Spin Hyprland
+        params:
+          match: '^Parrot-spin-hyprland-[0-9.]+_amd64\.iso$'
+      spin-xfce:
+        label: Parrot Spin Xfce
+        params:
+          match: '^Parrot-spin-xfce-[0-9.]+_amd64\.iso$'
     discover:
       match: '\.iso$'
       group: '^Parrot-(.+)-[0-9.]+_amd64\.iso$'
@@ -1375,6 +1387,10 @@ distros:
       official: {label: "Nobara Official", params: {match: '^Nobara-\d+-Official-\d{4}-\d{2}-\d{2}\.iso$'}}
       steam-htpc: {label: "Nobara Steam HTPC", params: {match: '^Nobara-\d+-Steam-HTPC-\d{4}-\d{2}-\d{2}\.iso$'}}
       steam-handheld: {label: "Nobara Steam Handheld", params: {match: '^Nobara-\d+-Steam-Handheld-\d{4}-\d{2}-\d{2}\.iso$'}}
+      desktop:
+        label: Nobara Desktop
+        params:
+          match: '^Nobara-\d+-Desktop-\d{4}-\d{2}-\d{2}\.iso$'
     discover:
       # The page is the only surface Nobara has, so enumerate it: a new edition here
       # is otherwise invisible until someone notices. (Official / Steam-HTPC /
