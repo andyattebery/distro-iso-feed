@@ -236,7 +236,12 @@ distros:
       spin-htb: {label: "Parrot HTB", params: {match: '^Parrot-spin-htb-[0-9.]+_amd64\.iso$'}}
       spin-mate: {label: "Parrot MATE", params: {match: '^Parrot-spin-mate-[0-9.]+_amd64\.iso$'}}
       spin-lxqt: {label: "Parrot LXQt", params: {match: '^Parrot-spin-lxqt-[0-9.]+_amd64\.iso$'}}
-      spin-enlightenment: {label: "Parrot Enlightenment", params: {match: '^Parrot-spin-enlightenment-[0-9.]+_amd64\.iso$'}}
+      # Parrot 7.5 renamed this spin's ISO `spin-ewm`. Its build repo (gitlab.com/parrotsec/build/
+      # echo-iso-build, 178b9e05, 2026-12-02): "enlightenment renamed to ewm to fix build errors
+      # (name too long)". A variant key is permanent; `spin-ewm` is this variant.
+      spin-enlightenment: {label: "Parrot Enlightenment", params: {match: '^Parrot-spin-ewm-[0-9.]+_amd64\.iso$'}}
+      spin-hyprland: {label: "Parrot Hyprland", params: {match: '^Parrot-spin-hyprland-[0-9.]+_amd64\.iso$'}}
+      spin-xfce: {label: "Parrot Xfce", params: {match: '^Parrot-spin-xfce-[0-9.]+_amd64\.iso$'}}
       home-tuned:
         label: Parrot Home Tuned
         params: {match: 'Parrot\-home\-tuned\-[0-9.]+_amd[0-9.]+\.iso$'}
@@ -1365,14 +1370,15 @@ distros:
       # `./` is normalized away, or every lookup misses and the entry looks unsigned.
       sums: "{filename}.sha256sum"
       version_pattern: 'Nobara-(\d+)-[A-Za-z-]+-(\d{4}-\d{2}-\d{2})\.iso$'
-    # Five editions, no NVIDIA twins: Nobara 44 (2026-08-28) unified the images -- the page
-    # says "A separate NVIDIA image is no longer required", and no NV-suffixed 44 ISO is
-    # built. The four NVIDIA variants were removed here and from `state.json` on 2026-08-29.
-    # Do not re-add them from an old 43 filename: those still 200 but are frozen at Nobara 43.
+    # Three editions. Nobara 44 (2026-08-28) unified the NVIDIA images -- "A separate NVIDIA image
+    # is no longer required" -- so the four NV variants went on 2026-08-29. Desktop (first ISO
+    # 2026-12-04) then replaced Official, KDE and GNOME: the page lists "Three editions: Desktop,
+    # Steam-HTPC, and Steam-Handheld", and Desktop's installer offers Tessel, KDE or GNOME. Those
+    # three were retired on 2026-12-08. Do not re-add them from an old filename: their
+    # 44-2026-10-13 ISOs still 200 (checked 2026-12-08), frozen. `discover.group` still matches
+    # them, so an edition that returns to the page comes back as a discovery proposal.
     variants:
-      gnome: {label: "Nobara GNOME", params: {match: '^Nobara-\d+-GNOME-\d{4}-\d{2}-\d{2}\.iso$'}}
-      kde: {label: "Nobara KDE", params: {match: '^Nobara-\d+-KDE-\d{4}-\d{2}-\d{2}\.iso$'}}
-      official: {label: "Nobara Official", params: {match: '^Nobara-\d+-Official-\d{4}-\d{2}-\d{2}\.iso$'}}
+      desktop: {label: "Nobara Desktop", params: {match: '^Nobara-\d+-Desktop-\d{4}-\d{2}-\d{2}\.iso$'}}
       steam-htpc: {label: "Nobara Steam HTPC", params: {match: '^Nobara-\d+-Steam-HTPC-\d{4}-\d{2}-\d{2}\.iso$'}}
       steam-handheld: {label: "Nobara Steam Handheld", params: {match: '^Nobara-\d+-Steam-Handheld-\d{4}-\d{2}-\d{2}\.iso$'}}
     discover:

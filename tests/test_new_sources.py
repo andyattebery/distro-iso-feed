@@ -80,6 +80,16 @@ def test_parrot_config_is_clearsigned_with_six_editions():
     assert v["parrot:home"].params["signing_key"]["covers"] == "clearsigned"
 
 
+def test_parrot_enlightenment_follows_the_7_5_rename_to_ewm():
+    """Parrot 7.5 renamed the Enlightenment spin's ISO `spin-ewm` (echo-iso-build 178b9e05,
+    2026-12-02: "enlightenment renamed to ewm to fix build errors (name too long)"). A variant key
+    is permanent, so the old key selects the new name -- and only it does: a second key for the
+    same ISO would publish it twice."""
+    iso = "Parrot-spin-ewm-7.5_amd64.iso"
+    hits = [key for key, var in _variants("parrot").items() if re.search(var.params["match"], iso)]
+    assert hits == ["parrot:spin-enlightenment"]
+
+
 # ------------------------------------------------------------------------ resolve mechanics
 
 OB = "https://ob.example/pub/OpenBSD/"
