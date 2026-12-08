@@ -4,7 +4,58 @@
   <title>Distro ISO Feed — parrot</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/by-distro/parrot.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-12-05T15:43:16+00:00</updated>
+  <updated>2026-12-08T18:38:32+00:00</updated>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-xfce/7.5</id>
+    <title>Parrot Xfce 7.5 (x86_64)</title>
+    <updated>2026-12-08T18:38:32+00:00</updated>
+    <published>2026-12-08T18:38:32+00:00</published>
+    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-xfce-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="parrot" label="distro" />
+    <category term="spin-xfce" label="variant" />
+    <summary type="text">Parrot Xfce 7.5 (x86_64)
+Filename: Parrot-spin-xfce-7.5_amd64.iso
+sha512: 0bbd4c67e3e1029dc8002d443c34fe34219e94afa73da0595179aa5e78a841fa70b0c74a6319f2a7a4195cf039d447a97412b8aa47029042a33067104bde20fb
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
+Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
+Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-hyprland/7.5</id>
+    <title>Parrot Hyprland 7.5 (x86_64)</title>
+    <updated>2026-12-08T18:38:32+00:00</updated>
+    <published>2026-12-08T18:38:32+00:00</published>
+    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-hyprland-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="parrot" label="distro" />
+    <category term="spin-hyprland" label="variant" />
+    <summary type="text">Parrot Hyprland 7.5 (x86_64)
+Filename: Parrot-spin-hyprland-7.5_amd64.iso
+sha512: b33391c4238d05f598ad17670577799c973083f498fedc6c246bf3cde8704964d2f2752772f2895b769dabfd7b2204f6826dff8f47c13e2b5328239354d2b9d8
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
+Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
+Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-enlightenment/7.5</id>
+    <title>Parrot Enlightenment 7.5 (x86_64)</title>
+    <updated>2026-12-08T18:38:32+00:00</updated>
+    <published>2026-12-08T18:38:32+00:00</published>
+    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
+    <link href="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-ewm-7.5_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="parrot" label="distro" />
+    <category term="spin-enlightenment" label="variant" />
+    <summary type="text">Parrot Enlightenment 7.5 (x86_64)
+Filename: Parrot-spin-ewm-7.5_amd64.iso
+sha512: f8944d3b5a9d5829ee8dc368aceaa3c63ba76f6856e5f07b51d2bcafa7635b99dc1e6eaa3ab61d21a7eca9d17dfd6cc6b7924958ee091c54f8880f83ca078dcd
+Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
+Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
+Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
+Verify: gpg</summary>
+  </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/security-tuned/7.5</id>
     <title>Parrot Security Tuned 7.5 (x86_64)</title>
@@ -120,23 +171,6 @@ Verify: gpg</summary>
 Filename: Parrot-home-tuned-7.5_amd64.iso
 sha512: 7871372642bd9c2fb00591f1d574c399c71b17467cd9736cd1e8e65635ebfebc72953b8f65bc2f81cb8d3e1f10977ce27b15a4ade7e780deef0777dc1e33a48b
 Signature: https://deb.parrot.sh/parrot/iso/7.5/signed-hashes.txt
-Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
-Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/parrot/spin-enlightenment/7.4</id>
-    <title>Parrot Enlightenment 7.4 (x86_64)</title>
-    <updated>2026-10-07T13:30:21+00:00</updated>
-    <published>2026-10-07T13:30:21+00:00</published>
-    <link href="https://www.parrotsec.org/download/" rel="alternate" type="text/html" />
-    <link href="https://deb.parrot.sh/parrot/iso/7.4/Parrot-spin-enlightenment-7.4_amd64.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="parrot" label="distro" />
-    <category term="spin-enlightenment" label="variant" />
-    <summary type="text">Parrot Enlightenment 7.4 (x86_64)
-Filename: Parrot-spin-enlightenment-7.4_amd64.iso
-sha512: 8520f07fa8cca0aca7f7c55fb871345d3c15e9b31f5982c8f3ef8b20f0142c777b357aed7fb2998cf93c7a5b237ae631c3d5de90101b2eb26bdff0701c0f67c5
-Signature: https://deb.parrot.sh/parrot/iso/7.4/signed-hashes.txt
 Signing-key: https://deb.parrot.sh/parrot/misc/parrotsec.gpg
 Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
 Verify: gpg</summary>

@@ -4,7 +4,35 @@
   <title>Distro ISO Feed — centos</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/by-distro/centos.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-11-30T19:24:04+00:00</updated>
+  <updated>2026-12-08T18:44:23+00:00</updated>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd/20261207.0</id>
+    <title>CentOS Stream DVD 20261207.0 (x86_64)</title>
+    <updated>2026-12-08T18:44:23+00:00</updated>
+    <published>2026-12-08T18:44:23+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="dvd" label="variant" />
+    <summary type="text">CentOS Stream DVD 20261207.0 (x86_64)
+Filename: CentOS-Stream-10-20261207.0-x86_64-dvd1.iso
+sha256: 108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot/20261207.0</id>
+    <title>CentOS Stream boot 20261207.0 (x86_64)</title>
+    <updated>2026-12-08T18:44:22+00:00</updated>
+    <published>2026-12-08T18:44:22+00:00</published>
+    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
+    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="centos" label="distro" />
+    <category term="boot" label="variant" />
+    <summary type="text">CentOS Stream boot 20261207.0 (x86_64)
+Filename: CentOS-Stream-10-20261207.0-x86_64-boot.iso
+sha256: 8e5039139c0021ee8397bde9b232571acc648a8243360ee156cfdec846235a34
+Verify: checksum</summary>
+  </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd:s390x/20261130.0</id>
     <title>CentOS Stream DVD 20261130.0 (s390x)</title>
@@ -48,20 +76,6 @@ sha256: 8e659b5bbaad57ff30a3c31c66a0bd68ddda16e260aa85b611399c3c94aa92fc
 Verify: checksum</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/dvd/20261130.0</id>
-    <title>CentOS Stream DVD 20261130.0 (x86_64)</title>
-    <updated>2026-11-30T19:24:04+00:00</updated>
-    <published>2026-11-30T19:24:04+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-dvd1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="dvd" label="variant" />
-    <summary type="text">CentOS Stream DVD 20261130.0 (x86_64)
-Filename: CentOS-Stream-10-20261130.0-x86_64-dvd1.iso
-sha256: de83f1cd4a1b14df20cc649b08356091c40d15815f3f30276ca0f3b320a28a7d
-Verify: checksum</summary>
-  </entry>
-  <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot:s390x/20261130.0</id>
     <title>CentOS Stream boot 20261130.0 (s390x)</title>
     <updated>2026-11-30T19:24:04+00:00</updated>
@@ -101,20 +115,6 @@ Verify: checksum</summary>
     <summary type="text">CentOS Stream boot 20261130.0 (aarch64)
 Filename: CentOS-Stream-10-20261130.0-aarch64-boot.iso
 sha256: 9c4fe49d32cbf4054f0f5e40510b744281b3d84b16f7d69c635e119cffcf8a6d
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/centos/boot/20261130.0</id>
-    <title>CentOS Stream boot 20261130.0 (x86_64)</title>
-    <updated>2026-11-30T19:24:03+00:00</updated>
-    <published>2026-11-30T19:24:03+00:00</published>
-    <link href="https://www.centos.org/download/" rel="alternate" type="text/html" />
-    <link href="https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261130.0-x86_64-boot.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="centos" label="distro" />
-    <category term="boot" label="variant" />
-    <summary type="text">CentOS Stream boot 20261130.0 (x86_64)
-Filename: CentOS-Stream-10-20261130.0-x86_64-boot.iso
-sha256: fe2723173be54a30dbae1158645490638a962bafa396d6d206657c0f6d1c91ee
 Verify: checksum</summary>
   </entry>
 </feed>
