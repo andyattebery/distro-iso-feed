@@ -244,7 +244,11 @@ A 4xx on the key, signature or signed file is evidence, exactly as a 4xx is for 
 network blip, or a gpg that can't read the signature, is couldn't-check (DEFERRED). Either way the
 runner keeps the last gpg-verified record untouched, pin included. A keyserver blip once let
 `enrich` strip 118 pins in one run. The new release is adopted on the first run where it verifies,
-and a REJECTED one opens an issue meanwhile.
+and a REJECTED one opens an issue meanwhile. A 403 re-checking the release the record already
+carries (same version and URL, checksum unchanged or not fetched) opens nothing: that is a host
+refusing this client, as clonezilla.org's CDN refused GitHub runners for #38, #39 and #64, not
+evidence about a release verified when the feed first published it. A 404 there, or a refused new
+release (#42), still opens one.
 
 One exception: couldn't-check at an **unchanged** URL (a stable symlink, a respin) publishes
 unpinned as before, because the kept checksum would no longer match the bytes behind it. A

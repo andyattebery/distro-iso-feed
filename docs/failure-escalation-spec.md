@@ -117,6 +117,16 @@ REJECTED, and against a new release DEFERRED at a new URL. The one exception is 
 DEFERRED at an *unchanged* URL (a stable symlink, a respin): it is published unpinned, because the
 kept checksum would no longer match the bytes behind that URL.
 
+A REJECTED against the release the record carries is reported, with one narrow exception
+(`run_refresh._refused_recheck`): the only evidence is a **403** on a fetch the gate needed, and
+the release is the carried one — same version, same URL, checksum unchanged or not fetched. The
+403 comes from `SigningOutcome.status`, the per-URL answer of the narrow read above, never from
+the run trace. That is a host refusing this client. clonezilla.org's CDN refused GitHub runners in
+the runs that opened #38 (2026-11-16), #39 (11-18) and #64 (12-08), each time over a release the
+feed already carried, verified. The record stays, a warning is logged, and nothing opens. A 404 still escalates, since
+deleting a signature is the cheapest way to strip one. So does a refused *new* release (#42),
+because then a release is being held.
+
 ### 1b. A configured sidecar that timed out is TRANSIENT, not a checksum-less entry
 
 Resolving one variant is a multi-fetch operation (index, sums, torrent, torrent-sums, key, sig).

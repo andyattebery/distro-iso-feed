@@ -871,8 +871,9 @@ def _verified_73(state_path, *, pin=PIN, url="https://iso.example/7.3/Parrot-hom
     s.save(state_path)
 
 
-def _run(tmp_path, monkeypatch, client, verdict, *, argv=(), cause="unsigned"):
-    """Drive `main` over the parrot fixture with the signing verdict forced to `verdict`."""
+def _run(tmp_path, monkeypatch, client, verdict, *, argv=(), cause="unsigned", status=None):
+    """Drive `main` over the parrot fixture with the signing verdict forced to `verdict`. `status`
+    is the fetch answer a REJECTED rests on (None: gpg judged bytes that arrived)."""
 
     def gate(_client, release, _params):
         if verdict == REJECTED:
@@ -880,7 +881,9 @@ def _run(tmp_path, monkeypatch, client, verdict, *, argv=(), cause="unsigned"):
                 release, signature_url=None, signing_key_url=None,
                 signing_key_fingerprint=None, signature_target=None,
             )  # fmt: skip
-            return SigningOutcome(dropped, REJECTED, "no OpenPGP signature", cause=cause)
+            return SigningOutcome(
+                dropped, REJECTED, "no OpenPGP signature", cause=cause, status=status
+            )
         return SigningOutcome(replace(release, signature_target="checksums"), DEFERRED, "blip")
 
     monkeypatch.setattr(run_refresh, "CONFIG", _parrot_cfg(tmp_path))
@@ -944,6 +947,53 @@ def test_a_rejected_same_release_keeps_its_pin(tmp_path, monkeypatch):
     )
     data, state = _run(tmp_path, monkeypatch, client, REJECTED)
     assert state.records["parrot:home"].release.signing_key_fingerprint == PIN
+    assert data["signing_key_failures"][0]["held_version"] == "7.3"
+
+
+def test_a_refused_recheck_of_the_carried_release_opens_nothing(tmp_path, monkeypatch):
+    """#38, #39, #64: clonezilla.org's CDN answered the runner 403 over the release the feed
+    already carried, verified (on 12-08 for both CHECKSUMS.TXT and its signature). Nothing changed,
+    so there is nothing to hold or report: no issue, the record untouched, the job passing."""
+    iso = "Parrot-home-7.3_amd64.iso"
+    _verified_73(tmp_path / "state.json", url=IDX + iso)
+    client = FakeClient({IDX: autoindex_html([iso])}, fail={IDX + "signed-hashes.txt": 403})
+    data, state = _run(tmp_path, monkeypatch, client, REJECTED, status=403)
+    rec = state.records["parrot:home"]
+    assert (rec.version, rec.release.checksum) == ("7.3", "c" * 128)
+    assert rec.release.signing_key_fingerprint == PIN
+    assert data["signing_key_failures"] == [] and data["failures"] == []
+    assert plan_escalation(data, [])["exit_code"] == 0
+
+
+def test_a_refused_new_release_still_escalates(tmp_path, monkeypatch):
+    """#42: the day 3.3.5-3 went public, the CDN refused the runner and the new release waited.
+    That hold costs the feed something, so it still opens the issue."""
+    _verified_73(tmp_path / "state.json")
+    data, state = _run(tmp_path, monkeypatch, _staged_74(), REJECTED, status=403)
+    assert state.records["parrot:home"].version == "7.3"
+    [sf] = data["signing_key_failures"]
+    assert sf["held_version"] == "7.3"
+
+
+def test_a_refused_recheck_whose_checksum_moved_still_escalates(tmp_path, monkeypatch):
+    """Same version and URL, but the checksum file now names other bytes: a respin nobody verified.
+    A refused signature says nothing about those, so it escalates."""
+    iso = "Parrot-home-7.3_amd64.iso"
+    _verified_73(tmp_path / "state.json", url=IDX + iso)
+    client = FakeClient(
+        {IDX: autoindex_html([iso]), IDX + "signed-hashes.txt": f"{'d' * 128}  {iso}\n"}
+    )
+    data, state = _run(tmp_path, monkeypatch, client, REJECTED, status=403)
+    assert state.records["parrot:home"].release.checksum == "c" * 128
+    assert data["signing_key_failures"][0]["held_version"] == "7.3"
+
+
+def test_a_404_on_the_carried_release_still_escalates(tmp_path, monkeypatch):
+    """A 404 is not a refusal: deleting the signature is the cheapest way to strip one."""
+    iso = "Parrot-home-7.3_amd64.iso"
+    _verified_73(tmp_path / "state.json", url=IDX + iso)
+    client = FakeClient({IDX: autoindex_html([iso])})  # signed-hashes.txt unmapped -> 404
+    data, _ = _run(tmp_path, monkeypatch, client, REJECTED, status=404)
     assert data["signing_key_failures"][0]["held_version"] == "7.3"
 
 

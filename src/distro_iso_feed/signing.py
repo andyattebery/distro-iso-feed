@@ -50,7 +50,10 @@ class SigningOutcome:
     for a REJECTED (`escalate.CAUSE_*`) -- what the escalation's advice keys on. `signer` is the key
     the evidence points at: for `foreign-signer`, the fingerprint that signed instead of the pin,
     read from the signature packet itself so it names the key even though gpg cannot verify it --
-    the rotation lead an escalation ticket needs.
+    the rotation lead an escalation ticket needs. `status` is what a fetch-based REJECTED rests on:
+    the 4xx, or "an empty 200", that the key, signature or signed file answered. It is None when
+    gpg judged bytes that arrived. The runner reads it to tell a host refusing this client (403)
+    from evidence about the release.
     """
 
     release: Release
@@ -58,6 +61,7 @@ class SigningOutcome:
     reason: str | None = None
     signer: str | None = None
     cause: str | None = None
+    status: int | str | None = None
 
     def __iter__(self):
         # A SigningOutcome is fundamentally the `(release, verdict)` this used to return; `reason`,
@@ -170,7 +174,7 @@ def verify_signing_key(client: Client, release: Release, params: dict) -> Signin
             return SigningOutcome(
                 _drop(release), REJECTED,
                 f"the key URL no longer serves the pinned {pinned} (it answered {gone})",
-                cause=CAUSE_KEY_URL,
+                cause=CAUSE_KEY_URL, status=gone,
             )  # fmt: skip
         return SigningOutcome(staged, DEFERRED, "key server unreachable")
     key_bytes = key.content
@@ -197,7 +201,7 @@ def verify_signing_key(client: Client, release: Release, params: dict) -> Signin
             return SigningOutcome(
                 _drop(release), REJECTED,
                 f"no signature at {release.signature_url} (it answered {gone})",
-                cause=CAUSE_UNSIGNED,
+                cause=CAUSE_UNSIGNED, status=gone,
             )  # fmt: skip
         return SigningOutcome(staged, DEFERRED, "signature file unreachable")
     sig_bytes = sig.content
@@ -213,7 +217,7 @@ def verify_signing_key(client: Client, release: Release, params: dict) -> Signin
                 return SigningOutcome(
                     _drop(release), REJECTED,
                     f"the signed checksum file {signed_url} is gone (it answered {gone})",
-                    cause=CAUSE_CHECKSUM_ABSENT,
+                    cause=CAUSE_CHECKSUM_ABSENT, status=gone,
                 )  # fmt: skip
             return SigningOutcome(staged, DEFERRED, "checksum file unreachable")
         text = signed.content.decode("utf-8", "replace")

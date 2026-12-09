@@ -292,6 +292,24 @@ def _verified_to_keep(
     return None if release.primary_url == kept.release.primary_url else kept
 
 
+def _refused_recheck(release: Release, kept: Record | None, signing: SigningOutcome) -> bool:
+    """A 403 re-checking the release the feed already carries, gpg-verified: a host refusing this
+    client, not evidence about the release. clonezilla.org's CDN refuses some runners (#38, #39,
+    #64), and every time the record it would have protected was already in the feed, verified when
+    the feed first published it. There is nothing to hold and nothing to report, so it stays.
+
+    Narrow on purpose. Only a 403: a 404 is the cheapest way to strip a signature, and bytes that
+    arrived are judged by gpg alone (`status` is None for those). Only the same version at the same
+    URL, with a checksum that is unchanged or never arrived: anything that moved is unverified. A
+    NEW release refused this way still escalates (#42), because that is when it costs the feed.
+    """
+    if kept is None or signing.verdict != REJECTED or signing.status != 403:
+        return False
+    if (release.version, release.primary_url) != (kept.version, kept.release.primary_url):
+        return False
+    return release.checksum in (None, kept.release.checksum)
+
+
 def _row(key: str, release: Release, verify: str | None = None) -> str:
     """One dry-run line: the artifact the feed carries, never a status code."""
     return (
@@ -541,6 +559,14 @@ def main(argv: list[str] | None = None) -> int:
             kept = None
             if signing is not None:
                 kept = _verified_to_keep(state, release, payload, signing, params["signing_key"])
+                if _refused_recheck(release, kept, signing):
+                    log.warning(
+                        "%s: %s -- %s is unchanged and gpg-verified; left as it is",
+                        variant.key, signing.reason, kept.version,
+                    )  # fmt: skip
+                    if args.dry_run:
+                        print(_row(variant.key, kept.release))
+                    continue
                 if signing.verdict == REJECTED:
                     if kept:
                         log.warning(

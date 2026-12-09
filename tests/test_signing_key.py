@@ -450,7 +450,15 @@ def test_sig_that_404s_is_rejected_as_unsigned(keys):
     """A deleted signature is the cheapest way to strip one; it must not read as a blip."""
     client = FakeClient({KEY_URL: keys["pub"], SUMS_URL: SUMS})  # SIG_URL unmapped -> 404
     out = verify_signing_key(client, _release(), _params(keys, "checksums"))
-    assert out.verdict == REJECTED and out.cause == "unsigned"
+    assert out.verdict == REJECTED and out.cause == "unsigned" and out.status == 404
+
+
+def test_sig_that_403s_is_rejected_and_says_403(keys):
+    """clonezilla.org's CDN refuses some runners. Still REJECTED -- the host answered -- but the
+    outcome carries the 403, so the runner can tell a refusal from a stripped signature."""
+    client = FakeClient({KEY_URL: keys["pub"], SUMS_URL: SUMS}, fail={SIG_URL: 403})
+    out = verify_signing_key(client, _release(), _params(keys, "checksums"))
+    assert out.verdict == REJECTED and out.cause == "unsigned" and out.status == 403
 
 
 def test_sig_fetch_failure_defers(keys):
@@ -463,6 +471,7 @@ def test_detached_sig_that_is_not_a_signature_is_rejected_as_unsigned(keys):
     client = FakeClient({KEY_URL: keys["pub"], SIG_URL: HTML_200, SUMS_URL: SUMS})
     out = verify_signing_key(client, _release(), _params(keys, "checksums"))
     assert out.verdict == REJECTED and out.cause == "unsigned" and out.signer is None
+    assert out.status is None  # bytes arrived; gpg judged them, no fetch answer to report
 
 
 def test_signed_sums_that_404s_is_rejected_as_checksum_absent(keys):
