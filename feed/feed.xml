@@ -4,133 +4,189 @@
   <title>Distro ISO Feed</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-12-10T22:55:51+00:00</updated>
+  <updated>2026-12-11T23:43:24+00:00</updated>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-rescue-cd/Snapshot20261208</id>
-    <title>openSUSE Tumbleweed Rescue CD Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:51+00:00</updated>
-    <published>2026-12-10T22:55:51+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/nobara/steam-htpc/44-2026-12-11</id>
+    <title>Nobara Steam HTPC 44-2026-12-11 (x86_64)</title>
+    <updated>2026-12-11T23:43:24+00:00</updated>
+    <published>2026-12-11T23:43:24+00:00</published>
+    <link href="https://nobaraproject.org/" rel="alternate" type="text/html" />
+    <link href="https://nobara-images.nobaraproject.org/Nobara-44-Steam-HTPC-2026-12-11.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="nobara" label="distro" />
+    <category term="steam-htpc" label="variant" />
+    <summary type="text">Nobara Steam HTPC 44-2026-12-11 (x86_64)
+Filename: Nobara-44-Steam-HTPC-2026-12-11.iso
+sha256: 5f981a86e532fdecc4207939de431af43104b678f0c9f8c2ff6284f9743fe914
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/nobara/steam-handheld/44-2026-12-11</id>
+    <title>Nobara Steam Handheld 44-2026-12-11 (x86_64)</title>
+    <updated>2026-12-11T23:43:24+00:00</updated>
+    <published>2026-12-11T23:43:24+00:00</published>
+    <link href="https://nobaraproject.org/" rel="alternate" type="text/html" />
+    <link href="https://nobara-images.nobaraproject.org/Nobara-44-Steam-Handheld-2026-12-11.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="nobara" label="distro" />
+    <category term="steam-handheld" label="variant" />
+    <summary type="text">Nobara Steam Handheld 44-2026-12-11 (x86_64)
+Filename: Nobara-44-Steam-Handheld-2026-12-11.iso
+sha256: efb32dd589fde11dcdec531522ffbe0831a6c5790789037d9dff168d626aadf8
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/nobara/desktop/44-2026-12-11</id>
+    <title>Nobara Desktop 44-2026-12-11 (x86_64)</title>
+    <updated>2026-12-11T23:43:24+00:00</updated>
+    <published>2026-12-11T23:43:24+00:00</published>
+    <link href="https://nobaraproject.org/" rel="alternate" type="text/html" />
+    <link href="https://nobara-images.nobaraproject.org/Nobara-44-Desktop-2026-12-11.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="nobara" label="distro" />
+    <category term="desktop" label="variant" />
+    <summary type="text">Nobara Desktop 44-2026-12-11 (x86_64)
+Filename: Nobara-44-Desktop-2026-12-11.iso
+sha256: a52d86db184c71b3ad8e407ee26019b12af4866f00691668213ad8c13d7542af
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-rescue-cd/Snapshot20261209</id>
+    <title>openSUSE Tumbleweed Rescue CD Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:46+00:00</updated>
+    <published>2026-12-11T23:41:46+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-rescue-cd" label="variant" />
-    <summary type="text">openSUSE Tumbleweed Rescue CD Snapshot20261208 (x86_64)
+    <summary type="text">openSUSE Tumbleweed Rescue CD Snapshot20261209 (x86_64)
 Filename: openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso
-sha256: 9027602e2928b58348665b7b94c849c006b7d0b227053fa836664b302e43cce6
+sha256: 5fd629206e907e69af72c17d14c0e4c7269a0e524fc0ad177a12bc3de523f932
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-xfce-live/Snapshot20261208</id>
-    <title>openSUSE Tumbleweed XFCE Live Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:49+00:00</updated>
-    <published>2026-12-10T22:55:49+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-xfce-live/Snapshot20261209</id>
+    <title>openSUSE Tumbleweed XFCE Live Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:45+00:00</updated>
+    <published>2026-12-11T23:41:45+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-xfce-live" label="variant" />
-    <summary type="text">openSUSE Tumbleweed XFCE Live Snapshot20261208 (x86_64)
+    <summary type="text">openSUSE Tumbleweed XFCE Live Snapshot20261209 (x86_64)
 Filename: openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso
-sha256: a8321ab8eb3cd89516864faf58a81cae2ca387a2589c565ac0997eb2706b8025
+sha256: 350393e4bd35248dd19b1a82e3b7cacf0b2b9e52a2b9f169e685d6e63b9808df
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-kde-live/Snapshot20261208</id>
-    <title>openSUSE Tumbleweed KDE Live Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:48+00:00</updated>
-    <published>2026-12-10T22:55:48+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-kde-live/Snapshot20261209</id>
+    <title>openSUSE Tumbleweed KDE Live Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:44+00:00</updated>
+    <published>2026-12-11T23:41:44+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-kde-live" label="variant" />
-    <summary type="text">openSUSE Tumbleweed KDE Live Snapshot20261208 (x86_64)
+    <summary type="text">openSUSE Tumbleweed KDE Live Snapshot20261209 (x86_64)
 Filename: openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso
-sha256: 2c3de2971685b5498ccefa36efeb05abf9daad359611b190182978345b5573f7
+sha256: 1d5a37d9c58f8aca4acdf93e0e7354fae128b90a9c20dae7972ff6a1648c60c5
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-gnome-live/Snapshot20261208</id>
-    <title>openSUSE Tumbleweed GNOME Live Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:47+00:00</updated>
-    <published>2026-12-10T22:55:47+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-gnome-live/Snapshot20261209</id>
+    <title>openSUSE Tumbleweed GNOME Live Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:43+00:00</updated>
+    <published>2026-12-11T23:41:43+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-gnome-live" label="variant" />
-    <summary type="text">openSUSE Tumbleweed GNOME Live Snapshot20261208 (x86_64)
+    <summary type="text">openSUSE Tumbleweed GNOME Live Snapshot20261209 (x86_64)
 Filename: openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso
-sha256: 58a413a579a2f2469a37dfe60012849f05979e26e54654878bf5c349eb8ba584
+sha256: fd42aaa384c688ff8c657fcfdc1b0f34c5566d8474b86a541d0eb7cf8d6f2f3f
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/microos-dvd/Snapshot20261208</id>
-    <title>openSUSE MicroOS DVD Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:46+00:00</updated>
-    <published>2026-12-10T22:55:46+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/microos-dvd/Snapshot20261209</id>
+    <title>openSUSE MicroOS DVD Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:42+00:00</updated>
+    <published>2026-12-11T23:41:42+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="opensuse" label="distro" />
     <category term="microos-dvd" label="variant" />
-    <summary type="text">openSUSE MicroOS DVD Snapshot20261208 (x86_64)
+    <summary type="text">openSUSE MicroOS DVD Snapshot20261209 (x86_64)
 Filename: openSUSE-MicroOS-DVD-x86_64-Current.iso
-sha256: 95f9501761be2ea1a0955d56671ed794fa61f1428e5490d221107abf4f8164c9
+sha256: 94f8183b8b53b7d8d51fd4bd0f7cfd42663ee53e4ac8bf6cc09151eaaf51388b
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261208</id>
-    <title>openSUSE Tumbleweed NET Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:45+00:00</updated>
-    <published>2026-12-10T22:55:45+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261209</id>
+    <title>openSUSE Tumbleweed NET Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:41+00:00</updated>
+    <published>2026-12-11T23:41:41+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" rel="enclosure" type="application/x-iso9660-image" />
     <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2628" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-net" label="variant" />
-    <summary type="text">openSUSE Tumbleweed NET Snapshot20261208 (x86_64)
+    <summary type="text">openSUSE Tumbleweed NET Snapshot20261209 (x86_64)
 Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
-sha256: 5a87da9b0ea926a26f1757dc2891e81d014fb4cc1ba986663960143396da4312
+sha256: 605141a396b760f12fc851f4b378ceb2fad04fefe329e47b001e7d45af94ea84
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
-Infohash: d85f115805b48c116a072e61ae15c38e4c902b48
-Magnet: magnet:?xt=urn:btih:d85f115805b48c116a072e61ae15c38e4c902b48&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261208-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Infohash: f61a55371f5f4b22563999cfd5a5bf26bc6b1961
+Magnet: magnet:?xt=urn:btih:f61a55371f5f4b22563999cfd5a5bf26bc6b1961&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261209-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</summary>
   </entry>
   <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd/Snapshot20261208</id>
-    <title>openSUSE Tumbleweed DVD Snapshot20261208 (x86_64)</title>
-    <updated>2026-12-10T22:55:43+00:00</updated>
-    <published>2026-12-10T22:55:43+00:00</published>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd/Snapshot20261209</id>
+    <title>openSUSE Tumbleweed DVD Snapshot20261209 (x86_64)</title>
+    <updated>2026-12-11T23:41:40+00:00</updated>
+    <published>2026-12-11T23:41:40+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261208-Media.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261208-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22850" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22850" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-dvd" label="variant" />
-    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261208 (x86_64)
-Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261208-Media.iso
-sha256: 16be84a90287311de772a7d314bf56edaf3caa0224cf282f253693b12aa97dbc
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261208-Media.iso.sha256.asc
+    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261209 (x86_64)
+Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso
+sha256: 1d72ed6da464d279ab1a1f3e2d32957393da9369959e636d52822227ef59b02a
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261208-Media.iso.torrent
-Infohash: fcb499084a152a4ce50cb20371b1f86b70235559
-Magnet: magnet:?xt=urn:btih:fcb499084a152a4ce50cb20371b1f86b70235559&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261208-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso.torrent
+Infohash: 2ffb56fd23713db3152a54dd838360dd86a248ca
+Magnet: magnet:?xt=urn:btih:2ffb56fd23713db3152a54dd838360dd86a248ca&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/freebsd/disc1/15.2</id>
+    <title>FreeBSD disc1 15.2 (x86_64)</title>
+    <updated>2026-12-11T23:41:28+00:00</updated>
+    <published>2026-12-11T23:41:28+00:00</published>
+    <link href="https://www.freebsd.org/where/" rel="alternate" type="text/html" />
+    <link href="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-disc1.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="freebsd" label="distro" />
+    <category term="disc1" label="variant" />
+    <summary type="text">FreeBSD disc1 15.2 (x86_64)
+Filename: FreeBSD-15.2-RELEASE-amd64-disc1.iso
+sha256: ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a
+Verify: checksum</summary>
   </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/bluestar/sonicde/7.3.7-1-2026.12.09</id>
@@ -460,20 +516,6 @@ Signature: https://download.sys.truenas.net/TrueNAS-27/27.0.0/TrueNAS-27.0.0.iso
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xC8D62DEF767C1DB0DFF4E6EC358EAA9112CF7946
 Key-fingerprint: C8D62DEF767C1DB0DFF4E6EC358EAA9112CF7946
 Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/nobara/desktop/44-2026-12-04</id>
-    <title>Nobara Desktop 44-2026-12-04 (x86_64)</title>
-    <updated>2026-12-08T18:45:34+00:00</updated>
-    <published>2026-12-08T18:45:34+00:00</published>
-    <link href="https://nobaraproject.org/" rel="alternate" type="text/html" />
-    <link href="https://nobara-images.nobaraproject.org/Nobara-44-Desktop-2026-12-04.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="nobara" label="distro" />
-    <category term="desktop" label="variant" />
-    <summary type="text">Nobara Desktop 44-2026-12-04 (x86_64)
-Filename: Nobara-44-Desktop-2026-12-04.iso
-sha256: 0d2c5426370645b6590ac785607cc9d7d858dd54385ebc4d987887af2e8124ea
-Verify: checksum</summary>
   </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/minios/ultra/6.0.3</id>
@@ -1350,20 +1392,6 @@ Signature: https://download.rockylinux.org/pub/rocky/10/isos/riscv64/CHECKSUM.as
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xFC226859C0860BF0DDB95B085B106C736FEDFC85
 Key-fingerprint: FC226859C0860BF0DDB95B085B106C736FEDFC85
 Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/freebsd/disc1/15.1</id>
-    <title>FreeBSD disc1 15.1 (x86_64)</title>
-    <updated>2026-11-19T15:50:01+00:00</updated>
-    <published>2026-11-19T15:50:01+00:00</published>
-    <link href="https://www.freebsd.org/where/" rel="alternate" type="text/html" />
-    <link href="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-disc1.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="freebsd" label="distro" />
-    <category term="disc1" label="variant" />
-    <summary type="text">FreeBSD disc1 15.1 (x86_64)
-Filename: FreeBSD-15.1-RELEASE-amd64-disc1.iso
-sha256: fa27646f05a1440fd26ffbb85e06a50bc86e128242a4e9cb7bb3ea76e1aa5fd9
-Verify: checksum</summary>
   </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/batocera/x86_64/44-20261116</id>
@@ -3135,34 +3163,6 @@ Torrent: https://releases.ubuntu.com/26.10/ubuntu-26.10-desktop-amd64.iso.torren
 Infohash: def7006974f228ca39c44c806a0fb839a0469c97
 Magnet: magnet:?xt=urn:btih:def7006974f228ca39c44c806a0fb839a0469c97&amp;dn=ubuntu-26.10-desktop-amd64.iso&amp;tr=https%3A%2F%2Ftorrent.ubuntu.com%2Fannounce&amp;tr=https%3A%2F%2Fipv6.torrent.ubuntu.com%2Fannounce
 Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/nobara/steam-handheld/44-2026-10-13</id>
-    <title>Nobara Steam Handheld 44-2026-10-13 (x86_64)</title>
-    <updated>2026-10-14T12:02:33+00:00</updated>
-    <published>2026-10-14T12:02:33+00:00</published>
-    <link href="https://nobaraproject.org/" rel="alternate" type="text/html" />
-    <link href="https://nobara-images.nobaraproject.org/Nobara-44-Steam-Handheld-2026-10-13.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="nobara" label="distro" />
-    <category term="steam-handheld" label="variant" />
-    <summary type="text">Nobara Steam Handheld 44-2026-10-13 (x86_64)
-Filename: Nobara-44-Steam-Handheld-2026-10-13.iso
-sha256: ed6e55d1fe959b9342b3f3afa561648073b8e221c44afcfe43112319cc34550f
-Verify: checksum</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/nobara/steam-htpc/44-2026-10-13</id>
-    <title>Nobara Steam HTPC 44-2026-10-13 (x86_64)</title>
-    <updated>2026-10-14T12:02:32+00:00</updated>
-    <published>2026-10-14T12:02:32+00:00</published>
-    <link href="https://nobaraproject.org/" rel="alternate" type="text/html" />
-    <link href="https://nobara-images.nobaraproject.org/Nobara-44-Steam-HTPC-2026-10-13.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="nobara" label="distro" />
-    <category term="steam-htpc" label="variant" />
-    <summary type="text">Nobara Steam HTPC 44-2026-10-13 (x86_64)
-Filename: Nobara-44-Steam-HTPC-2026-10-13.iso
-sha256: 6934483b52558fc3c09604f2f44b110ec7309ac3217fe20a22918ab5500ae872
-Verify: checksum</summary>
   </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/qubes/iso/4.3.2</id>
