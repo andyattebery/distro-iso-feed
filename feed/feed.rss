@@ -4,8 +4,314 @@
     <title>Distro ISO Feed</title>
     <link>https://github.com/andyattebery/distro-iso-feed</link>
     <description>Distro ISO Feed</description>
-    <lastBuildDate>Fri, 11 Dec 2026 23:43:24 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:21:10 +0000</lastBuildDate>
     <docs>https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/feed.xml</docs>
+    <item>
+      <title>MiniOS Ultra 6.0.4 (x86_64)</title>
+      <link>https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-xfce-ultra-amd64-6.0.4.iso</link>
+      <guid isPermaLink="false">minios:ultra:6.0.4</guid>
+      <pubDate>Sat, 12 Dec 2026 22:21:10 +0000</pubDate>
+      <description>MiniOS Ultra 6.0.4 (x86_64)
+Filename: minios-trixie-xfce-ultra-amd64-6.0.4.iso
+Size: 1916661760
+sha256: de90b83f17b0f9901689048a65d0d579d0a91dedb7fa265a617f5479844d7a11
+Verify: checksum</description>
+      <enclosure url="https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-xfce-ultra-amd64-6.0.4.iso" type="application/x-iso9660-image" length="1916661760" />
+      <category>minios</category>
+    </item>
+    <item>
+      <title>MiniOS Toolbox 6.0.4 (x86_64)</title>
+      <link>https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-xfce-toolbox-amd64-6.0.4.iso</link>
+      <guid isPermaLink="false">minios:toolbox:6.0.4</guid>
+      <pubDate>Sat, 12 Dec 2026 22:21:09 +0000</pubDate>
+      <description>MiniOS Toolbox 6.0.4 (x86_64)
+Filename: minios-trixie-xfce-toolbox-amd64-6.0.4.iso
+Size: 1311633408
+sha256: 9e3f36dda5ede8f48fe3a35718fcc6ee76470e9c90d724fd9d5afe8efeb54a4b
+Verify: checksum</description>
+      <enclosure url="https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-xfce-toolbox-amd64-6.0.4.iso" type="application/x-iso9660-image" length="1311633408" />
+      <category>minios</category>
+    </item>
+    <item>
+      <title>MiniOS Standard 6.0.4 (x86_64)</title>
+      <link>https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-xfce-standard-amd64-6.0.4.iso</link>
+      <guid isPermaLink="false">minios:standard:6.0.4</guid>
+      <pubDate>Sat, 12 Dec 2026 22:21:08 +0000</pubDate>
+      <description>MiniOS Standard 6.0.4 (x86_64)
+Filename: minios-trixie-xfce-standard-amd64-6.0.4.iso
+Size: 854011904
+sha256: 89db5fd9eab66d87cd25d004cd1895d1a4c72e4c87ead4334534882d967a2816
+Verify: checksum</description>
+      <enclosure url="https://github.com/minios-linux/minios-live/releases/download/v6.0.4/minios-trixie-xfce-standard-amd64-6.0.4.iso" type="application/x-iso9660-image" length="854011904" />
+      <category>minios</category>
+    </item>
+    <item>
+      <title>Aurora NVIDIA Open stable-20261208.1 (x86_64)</title>
+      <link>https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso</link>
+      <guid isPermaLink="false">aurora:nvidia-open:stable-20261208.1</guid>
+      <pubDate>Sat, 12 Dec 2026 22:20:46 +0000</pubDate>
+      <description>Aurora NVIDIA Open stable-20261208.1 (x86_64)
+Filename: aurora-nvidia-open-stable-x86_64.iso
+sha256: f4320a4c7dd94da53c1c57512f7c8d832977c3f6a1a7aadcfc5bbbdb439636ca
+Verify: checksum</description>
+      <enclosure url="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>aurora</category>
+    </item>
+    <item>
+      <title>Aurora stable-20261208.1 (x86_64)</title>
+      <link>https://dl.getaurora.dev/aurora-stable-x86_64.iso</link>
+      <guid isPermaLink="false">aurora:stable:stable-20261208.1</guid>
+      <pubDate>Sat, 12 Dec 2026 22:20:45 +0000</pubDate>
+      <description>Aurora stable-20261208.1 (x86_64)
+Filename: aurora-stable-x86_64.iso
+sha256: 74b209c5b2175e8b97e6468254228da0209c46face8abcb0c16ab9c187fbc40a
+Verify: checksum</description>
+      <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>aurora</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.2320.ff8c1669a92f (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.2320.ff8c1669a92f</guid>
+      <pubDate>Sat, 12 Dec 2026 22:20:43 +0000</pubDate>
+      <description>NixOS Graphical 26.11.2320.ff8c1669a92f (aarch64)
+Filename: latest-nixos-graphical-aarch64-linux.iso
+sha256: 5500698e2bb6ef479d73fcf3a23d18fb05b7c9c587d634f7c5c814f7fe611916
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.2320.ff8c1669a92f (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.2320.ff8c1669a92f</guid>
+      <pubDate>Sat, 12 Dec 2026 22:20:42 +0000</pubDate>
+      <description>NixOS Minimal 26.11.2320.ff8c1669a92f (aarch64)
+Filename: latest-nixos-minimal-aarch64-linux.iso
+sha256: eec62be2eeb9cb96eba5328bdeda56f22bc577de11b49fb349bb2b5214779cbd
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.2320.ff8c1669a92f (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:26.11.2320.ff8c1669a92f</guid>
+      <pubDate>Sat, 12 Dec 2026 22:20:42 +0000</pubDate>
+      <description>NixOS Graphical 26.11.2320.ff8c1669a92f (x86_64)
+Filename: latest-nixos-graphical-x86_64-linux.iso
+sha256: 43491db9dac69fc606c9526a996001a1f0632b4cdfc37e91dbd9c90f5f069be1
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.2320.ff8c1669a92f (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:26.11.2320.ff8c1669a92f</guid>
+      <pubDate>Sat, 12 Dec 2026 22:20:41 +0000</pubDate>
+      <description>NixOS Minimal 26.11.2320.ff8c1669a92f (x86_64)
+Filename: latest-nixos-minimal-x86_64-linux.iso
+sha256: fd87a6fb7e22d7f56a93fca665336feef74d428e08805c61f6f27fb2fb6f4533
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed Rescue CD Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-rescue-cd:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:47 +0000</pubDate>
+      <description>openSUSE Tumbleweed Rescue CD Snapshot20261210 (x86_64)
+Filename: openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso
+sha256: 4a1625706ce9620a39eb36b6444c3f7f3f97d38b90d79cf96d855b4545fa4060
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed XFCE Live Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-xfce-live:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:46 +0000</pubDate>
+      <description>openSUSE Tumbleweed XFCE Live Snapshot20261210 (x86_64)
+Filename: openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso
+sha256: dc49b35e008e1c1dd69561297e440320827ba4dbb1c6c9bb447e9d5302e32e06
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed KDE Live Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-kde-live:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:44 +0000</pubDate>
+      <description>openSUSE Tumbleweed KDE Live Snapshot20261210 (x86_64)
+Filename: openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso
+sha256: 9a4cc20903d1b2c229a992f032489e010e4cfc0c97901b08559289e7ac820933
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed GNOME Live Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-gnome-live:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:43 +0000</pubDate>
+      <description>openSUSE Tumbleweed GNOME Live Snapshot20261210 (x86_64)
+Filename: openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso
+sha256: fd96447a1736ece1c3ec2b844c377cb30379701e8651db94558c6eb16269eb9d
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE MicroOS DVD Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:microos-dvd:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:42 +0000</pubDate>
+      <description>openSUSE MicroOS DVD Snapshot20261210 (x86_64)
+Filename: openSUSE-MicroOS-DVD-x86_64-Current.iso
+sha256: d3dddd8e83029ca260a8ef64315e0a60cbd2610ba9cfca0693bfd5291b088ddd
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed NET Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-net:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:41 +0000</pubDate>
+      <description>openSUSE Tumbleweed NET Snapshot20261210 (x86_64)
+Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
+sha256: 2cc6b1ba8698f5562a01bf0d9aa54f8933a685ea56bece4711e40ea7acfd1f9b
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
+Infohash: 57cc0048d0627e7e88ebb2eea1119eab364cf1f7
+Magnet: magnet:?xt=urn:btih:57cc0048d0627e7e88ebb2eea1119eab364cf1f7&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261210-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed DVD Snapshot20261210 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-dvd:Snapshot20261210</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:39 +0000</pubDate>
+      <description>openSUSE Tumbleweed DVD Snapshot20261210 (x86_64)
+Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso
+sha256: 231a92dcbe4bf78bd4c0528c77d1532489b06fd80560c3541b9c7e5761a4a153
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso.torrent
+Infohash: e61df1840bf7fe070f8874bce98eff3b6341aa24
+Magnet: magnet:?xt=urn:btih:e61df1840bf7fe070f8874bce98eff3b6341aa24&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261210-Media.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>FreeBSD dvd1 15.2 (aarch64)</title>
+      <link>https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-dvd1.iso</link>
+      <guid isPermaLink="false">freebsd:dvd1:aarch64:15.2</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:28 +0000</pubDate>
+      <description>FreeBSD dvd1 15.2 (aarch64)
+Filename: FreeBSD-15.2-RELEASE-arm64-aarch64-dvd1.iso
+sha256: f9f3d110b7c4a8c1ee29330261e1d945d954d3a2c18be8d4003bec3f59d95d39
+Verify: checksum</description>
+      <enclosure url="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-dvd1.iso" type="application/x-iso9660-image" length="0" />
+      <category>freebsd</category>
+    </item>
+    <item>
+      <title>FreeBSD dvd1 15.2 (x86_64)</title>
+      <link>https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-dvd1.iso</link>
+      <guid isPermaLink="false">freebsd:dvd1:15.2</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:28 +0000</pubDate>
+      <description>FreeBSD dvd1 15.2 (x86_64)
+Filename: FreeBSD-15.2-RELEASE-amd64-dvd1.iso
+sha256: 224d357070e6053642c089ac040ec11c0ba7c501851004b3cdb936b0a84ea61a
+Verify: checksum</description>
+      <enclosure url="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-dvd1.iso" type="application/x-iso9660-image" length="0" />
+      <category>freebsd</category>
+    </item>
+    <item>
+      <title>FreeBSD disc1 15.2 (aarch64)</title>
+      <link>https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-disc1.iso</link>
+      <guid isPermaLink="false">freebsd:disc1:aarch64:15.2</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:28 +0000</pubDate>
+      <description>FreeBSD disc1 15.2 (aarch64)
+Filename: FreeBSD-15.2-RELEASE-arm64-aarch64-disc1.iso
+sha256: 21298e234af53f6e302dd21795e22fe08e22b51a66c1bf040a3243a480de7b7e
+Verify: checksum</description>
+      <enclosure url="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-disc1.iso" type="application/x-iso9660-image" length="0" />
+      <category>freebsd</category>
+    </item>
+    <item>
+      <title>FreeBSD bootonly 15.2 (aarch64)</title>
+      <link>https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-bootonly.iso</link>
+      <guid isPermaLink="false">freebsd:bootonly:aarch64:15.2</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:28 +0000</pubDate>
+      <description>FreeBSD bootonly 15.2 (aarch64)
+Filename: FreeBSD-15.2-RELEASE-arm64-aarch64-bootonly.iso
+sha256: b4a815bb411b90dc5a2665c3ef2370a06c753fae7e5bdda8f1f7da64a52d8dd9
+Verify: checksum</description>
+      <enclosure url="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-arm64-aarch64-bootonly.iso" type="application/x-iso9660-image" length="0" />
+      <category>freebsd</category>
+    </item>
+    <item>
+      <title>FreeBSD bootonly 15.2 (x86_64)</title>
+      <link>https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-bootonly.iso</link>
+      <guid isPermaLink="false">freebsd:bootonly:15.2</guid>
+      <pubDate>Sat, 12 Dec 2026 22:19:28 +0000</pubDate>
+      <description>FreeBSD bootonly 15.2 (x86_64)
+Filename: FreeBSD-15.2-RELEASE-amd64-bootonly.iso
+sha256: 2ca5341a068df0be1e5f29fccf558403799693eb7466da22bddceda223bd6415
+Verify: checksum</description>
+      <enclosure url="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-bootonly.iso" type="application/x-iso9660-image" length="0" />
+      <category>freebsd</category>
+    </item>
+    <item>
+      <title>Bluestar Linux SonicDE 7.3.8-1-2026.12.12 (x86_64)</title>
+      <link>https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-sonicde-7.3.8-1-2026.12.12-x86_64.iso/download</link>
+      <guid isPermaLink="false">bluestar:sonicde:7.3.8-1-2026.12.12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:35:29 +0000</pubDate>
+      <description>Bluestar Linux SonicDE 7.3.8-1-2026.12.12 (x86_64)
+Filename: bslx-sonicde-7.3.8-1-2026.12.12-x86_64.iso
+md5: 4ba7421f115d6d5f617ce4a4d72541ce
+Verify: checksum</description>
+      <enclosure url="https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-sonicde-7.3.8-1-2026.12.12-x86_64.iso/download" type="application/x-iso9660-image" length="0" />
+      <category>bluestar</category>
+    </item>
+    <item>
+      <title>Bluestar Linux Plasma 7.3.8-1-2026.12.12 (x86_64)</title>
+      <link>https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.8-1-2026.12.12-x86_64.iso/download</link>
+      <guid isPermaLink="false">bluestar:default:7.3.8-1-2026.12.12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:23:57 +0000</pubDate>
+      <description>Bluestar Linux Plasma 7.3.8-1-2026.12.12 (x86_64)
+Filename: bslx-plasma-7.3.8-1-2026.12.12-x86_64.iso
+md5: 3986a33d98bb1fa891a52f714f77dcdb
+Verify: checksum</description>
+      <enclosure url="https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.8-1-2026.12.12-x86_64.iso/download" type="application/x-iso9660-image" length="0" />
+      <category>bluestar</category>
+    </item>
     <item>
       <title>Nobara Steam HTPC 44-2026-12-11 (x86_64)</title>
       <link>https://nobara-images.nobaraproject.org/Nobara-44-Steam-HTPC-2026-12-11.iso</link>
@@ -43,117 +349,6 @@ Verify: checksum</description>
       <category>nobara</category>
     </item>
     <item>
-      <title>openSUSE Tumbleweed Rescue CD Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-rescue-cd:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:46 +0000</pubDate>
-      <description>openSUSE Tumbleweed Rescue CD Snapshot20261209 (x86_64)
-Filename: openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso
-sha256: 5fd629206e907e69af72c17d14c0e4c7269a0e524fc0ad177a12bc3de523f932
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed XFCE Live Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-xfce-live:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:45 +0000</pubDate>
-      <description>openSUSE Tumbleweed XFCE Live Snapshot20261209 (x86_64)
-Filename: openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso
-sha256: 350393e4bd35248dd19b1a82e3b7cacf0b2b9e52a2b9f169e685d6e63b9808df
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed KDE Live Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-kde-live:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:44 +0000</pubDate>
-      <description>openSUSE Tumbleweed KDE Live Snapshot20261209 (x86_64)
-Filename: openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso
-sha256: 1d5a37d9c58f8aca4acdf93e0e7354fae128b90a9c20dae7972ff6a1648c60c5
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed GNOME Live Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-gnome-live:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:43 +0000</pubDate>
-      <description>openSUSE Tumbleweed GNOME Live Snapshot20261209 (x86_64)
-Filename: openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso
-sha256: fd42aaa384c688ff8c657fcfdc1b0f34c5566d8474b86a541d0eb7cf8d6f2f3f
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE MicroOS DVD Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:microos-dvd:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:42 +0000</pubDate>
-      <description>openSUSE MicroOS DVD Snapshot20261209 (x86_64)
-Filename: openSUSE-MicroOS-DVD-x86_64-Current.iso
-sha256: 94f8183b8b53b7d8d51fd4bd0f7cfd42663ee53e4ac8bf6cc09151eaaf51388b
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed NET Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-net:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:41 +0000</pubDate>
-      <description>openSUSE Tumbleweed NET Snapshot20261209 (x86_64)
-Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
-sha256: 605141a396b760f12fc851f4b378ceb2fad04fefe329e47b001e7d45af94ea84
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
-Infohash: f61a55371f5f4b22563999cfd5a5bf26bc6b1961
-Magnet: magnet:?xt=urn:btih:f61a55371f5f4b22563999cfd5a5bf26bc6b1961&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261209-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed DVD Snapshot20261209 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-dvd:Snapshot20261209</guid>
-      <pubDate>Fri, 11 Dec 2026 23:41:40 +0000</pubDate>
-      <description>openSUSE Tumbleweed DVD Snapshot20261209 (x86_64)
-Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso
-sha256: 1d72ed6da464d279ab1a1f3e2d32957393da9369959e636d52822227ef59b02a
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso.torrent
-Infohash: 2ffb56fd23713db3152a54dd838360dd86a248ca
-Magnet: magnet:?xt=urn:btih:2ffb56fd23713db3152a54dd838360dd86a248ca&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261209-Media.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
       <title>FreeBSD disc1 15.2 (x86_64)</title>
       <link>https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-disc1.iso</link>
       <guid isPermaLink="false">freebsd:disc1:15.2</guid>
@@ -164,78 +359,6 @@ sha256: ca434b4ab155ac8d68938ef19bcbbda18041dd7b67e3c9ce2ffa5ac2d5185b7a
 Verify: checksum</description>
       <enclosure url="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.2/FreeBSD-15.2-RELEASE-amd64-disc1.iso" type="application/x-iso9660-image" length="0" />
       <category>freebsd</category>
-    </item>
-    <item>
-      <title>Bluestar Linux SonicDE 7.3.7-1-2026.12.09 (x86_64)</title>
-      <link>https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-sonicde-7.3.7-1-2026.12.09-x86_64.iso/download</link>
-      <guid isPermaLink="false">bluestar:sonicde:7.3.7-1-2026.12.09</guid>
-      <pubDate>Wed, 09 Dec 2026 23:52:45 +0000</pubDate>
-      <description>Bluestar Linux SonicDE 7.3.7-1-2026.12.09 (x86_64)
-Filename: bslx-sonicde-7.3.7-1-2026.12.09-x86_64.iso
-md5: dd4766a369906629ebf4a5aedfbb9436
-Verify: checksum</description>
-      <enclosure url="https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-sonicde-7.3.7-1-2026.12.09-x86_64.iso/download" type="application/x-iso9660-image" length="0" />
-      <category>bluestar</category>
-    </item>
-    <item>
-      <title>Bluestar Linux Plasma 7.3.7-2-2026.12.09 (x86_64)</title>
-      <link>https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.7-2-2026.12.09-x86_64.iso/download</link>
-      <guid isPermaLink="false">bluestar:default:7.3.7-2-2026.12.09</guid>
-      <pubDate>Wed, 09 Dec 2026 23:41:00 +0000</pubDate>
-      <description>Bluestar Linux Plasma 7.3.7-2-2026.12.09 (x86_64)
-Filename: bslx-plasma-7.3.7-2-2026.12.09-x86_64.iso
-md5: b13419744447d8bea6b591686ba44a16
-Verify: checksum</description>
-      <enclosure url="https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.7-2-2026.12.09-x86_64.iso/download" type="application/x-iso9660-image" length="0" />
-      <category>bluestar</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.1731.4d32be5ef474 (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.1731.4d32be5ef474</guid>
-      <pubDate>Wed, 09 Dec 2026 21:13:21 +0000</pubDate>
-      <description>NixOS Graphical 26.11.1731.4d32be5ef474 (aarch64)
-Filename: latest-nixos-graphical-aarch64-linux.iso
-sha256: ec88b7672301fb9f87e203cfe9875d341ee5a62d92ff62bfc8907230d5eef0ef
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.1731.4d32be5ef474 (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.1731.4d32be5ef474</guid>
-      <pubDate>Wed, 09 Dec 2026 21:13:20 +0000</pubDate>
-      <description>NixOS Minimal 26.11.1731.4d32be5ef474 (aarch64)
-Filename: latest-nixos-minimal-aarch64-linux.iso
-sha256: 5b25eb315180967d44c7bf1d3735597b99c5265520e79b99c031356f9e698400
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.1731.4d32be5ef474 (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:26.11.1731.4d32be5ef474</guid>
-      <pubDate>Wed, 09 Dec 2026 21:13:20 +0000</pubDate>
-      <description>NixOS Graphical 26.11.1731.4d32be5ef474 (x86_64)
-Filename: latest-nixos-graphical-x86_64-linux.iso
-sha256: 20e3a31090df159a8c467634007ae452a10e40638eefd4077b8c44b41f71db3a
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.1731.4d32be5ef474 (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:26.11.1731.4d32be5ef474</guid>
-      <pubDate>Wed, 09 Dec 2026 21:13:19 +0000</pubDate>
-      <description>NixOS Minimal 26.11.1731.4d32be5ef474 (x86_64)
-Filename: latest-nixos-minimal-x86_64-linux.iso
-sha256: 0b5e6a0e3f12fe67e144a98b8bbc6b0c6ed730c7a93785293e4d0e546a996bab
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
     </item>
     <item>
       <title>CentOS Stream DVD 20261207.0 (s390x)</title>
@@ -449,69 +572,6 @@ Key-fingerprint: C8D62DEF767C1DB0DFF4E6EC358EAA9112CF7946
 Verify: gpg</description>
       <enclosure url="https://download.sys.truenas.net/TrueNAS-27/27.0.0/TrueNAS-27.0.0.iso" type="application/x-iso9660-image" length="0" />
       <category>truenas</category>
-    </item>
-    <item>
-      <title>MiniOS Ultra 6.0.3 (x86_64)</title>
-      <link>https://github.com/minios-linux/minios-live/releases/download/v6.0.3/minios-trixie-xfce-ultra-amd64-6.0.3.iso</link>
-      <guid isPermaLink="false">minios:ultra:6.0.3</guid>
-      <pubDate>Tue, 08 Dec 2026 18:45:34 +0000</pubDate>
-      <description>MiniOS Ultra 6.0.3 (x86_64)
-Filename: minios-trixie-xfce-ultra-amd64-6.0.3.iso
-Size: 1916661760
-sha256: deb96c815660b6b0424c36c96d56fe11a71a611a7ad2a847d91903c65babd569
-Verify: checksum</description>
-      <enclosure url="https://github.com/minios-linux/minios-live/releases/download/v6.0.3/minios-trixie-xfce-ultra-amd64-6.0.3.iso" type="application/x-iso9660-image" length="1916661760" />
-      <category>minios</category>
-    </item>
-    <item>
-      <title>MiniOS Toolbox 6.0.3 (x86_64)</title>
-      <link>https://github.com/minios-linux/minios-live/releases/download/v6.0.3/minios-trixie-xfce-toolbox-amd64-6.0.3.iso</link>
-      <guid isPermaLink="false">minios:toolbox:6.0.3</guid>
-      <pubDate>Tue, 08 Dec 2026 18:45:33 +0000</pubDate>
-      <description>MiniOS Toolbox 6.0.3 (x86_64)
-Filename: minios-trixie-xfce-toolbox-amd64-6.0.3.iso
-Size: 1311633408
-sha256: ca2a30f8abcfdfc040c54b923ad28565f46229748aab370ea06c169e68aa4015
-Verify: checksum</description>
-      <enclosure url="https://github.com/minios-linux/minios-live/releases/download/v6.0.3/minios-trixie-xfce-toolbox-amd64-6.0.3.iso" type="application/x-iso9660-image" length="1311633408" />
-      <category>minios</category>
-    </item>
-    <item>
-      <title>MiniOS Standard 6.0.3 (x86_64)</title>
-      <link>https://github.com/minios-linux/minios-live/releases/download/v6.0.3/minios-trixie-xfce-standard-amd64-6.0.3.iso</link>
-      <guid isPermaLink="false">minios:standard:6.0.3</guid>
-      <pubDate>Tue, 08 Dec 2026 18:45:31 +0000</pubDate>
-      <description>MiniOS Standard 6.0.3 (x86_64)
-Filename: minios-trixie-xfce-standard-amd64-6.0.3.iso
-Size: 854011904
-sha256: 8f3dd438bbc0a164b9c726e913e06cf1cfb8b6908c20a0d60a420f5a0237adfe
-Verify: checksum</description>
-      <enclosure url="https://github.com/minios-linux/minios-live/releases/download/v6.0.3/minios-trixie-xfce-standard-amd64-6.0.3.iso" type="application/x-iso9660-image" length="854011904" />
-      <category>minios</category>
-    </item>
-    <item>
-      <title>Aurora stable-20261208.1 (x86_64)</title>
-      <link>https://dl.getaurora.dev/aurora-stable-x86_64.iso</link>
-      <guid isPermaLink="false">aurora:stable:stable-20261208.1</guid>
-      <pubDate>Tue, 08 Dec 2026 18:44:31 +0000</pubDate>
-      <description>Aurora stable-20261208.1 (x86_64)
-Filename: aurora-stable-x86_64.iso
-sha256: e2ccc64b9394bf8204886e1e72ef7bcb23437d2977dd8ebc540902362c85c0e8
-Verify: checksum</description>
-      <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>aurora</category>
-    </item>
-    <item>
-      <title>Aurora NVIDIA Open stable-20261208.1 (x86_64)</title>
-      <link>https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso</link>
-      <guid isPermaLink="false">aurora:nvidia-open:stable-20261208.1</guid>
-      <pubDate>Tue, 08 Dec 2026 18:44:31 +0000</pubDate>
-      <description>Aurora NVIDIA Open stable-20261208.1 (x86_64)
-Filename: aurora-nvidia-open-stable-x86_64.iso
-sha256: 29f653153a54c4660ffb07dab6a3543eaa86a3bd234730d6889a7ea6b90eb2e8
-Verify: checksum</description>
-      <enclosure url="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>aurora</category>
     </item>
     <item>
       <title>Bluefin stable-20261208 (x86_64)</title>
@@ -3462,42 +3522,6 @@ Verify: checksum</description>
       <category>fedora</category>
     </item>
     <item>
-      <title>FreeBSD dvd1 15.1 (aarch64)</title>
-      <link>https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-dvd1.iso</link>
-      <guid isPermaLink="false">freebsd:dvd1:aarch64:15.1</guid>
-      <pubDate>Sun, 12 Jul 2026 21:34:50 +0000</pubDate>
-      <description>FreeBSD dvd1 15.1 (aarch64)
-Filename: FreeBSD-15.1-RELEASE-arm64-aarch64-dvd1.iso
-sha256: 6542055b12b873685abdc66e990b301c863cb4efa68e00a08f50f7b7874e7417
-Verify: checksum</description>
-      <enclosure url="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-dvd1.iso" type="application/x-iso9660-image" length="0" />
-      <category>freebsd</category>
-    </item>
-    <item>
-      <title>FreeBSD disc1 15.1 (aarch64)</title>
-      <link>https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-disc1.iso</link>
-      <guid isPermaLink="false">freebsd:disc1:aarch64:15.1</guid>
-      <pubDate>Sun, 12 Jul 2026 21:34:50 +0000</pubDate>
-      <description>FreeBSD disc1 15.1 (aarch64)
-Filename: FreeBSD-15.1-RELEASE-arm64-aarch64-disc1.iso
-sha256: e17805c6e5a1323d4a31919053b7b2b25876344f2fada3762a4d8009770f1d7f
-Verify: checksum</description>
-      <enclosure url="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-disc1.iso" type="application/x-iso9660-image" length="0" />
-      <category>freebsd</category>
-    </item>
-    <item>
-      <title>FreeBSD bootonly 15.1 (aarch64)</title>
-      <link>https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-bootonly.iso</link>
-      <guid isPermaLink="false">freebsd:bootonly:aarch64:15.1</guid>
-      <pubDate>Sun, 12 Jul 2026 21:34:50 +0000</pubDate>
-      <description>FreeBSD bootonly 15.1 (aarch64)
-Filename: FreeBSD-15.1-RELEASE-arm64-aarch64-bootonly.iso
-sha256: 359136c2af73e03da6f15ad59f0c67bc561ca8b69631d78bfb8f2225e2c9a5ef
-Verify: checksum</description>
-      <enclosure url="https://download.freebsd.org/releases/arm64/aarch64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-arm64-aarch64-bootonly.iso" type="application/x-iso9660-image" length="0" />
-      <category>freebsd</category>
-    </item>
-    <item>
       <title>Proxmox Backup Server 4.2-1 (x86_64)</title>
       <link>http://download.proxmox.com/iso/proxmox-backup-server_4.2-1.iso</link>
       <guid isPermaLink="false">proxmox:backup-server:4.2-1</guid>
@@ -3560,30 +3584,6 @@ Key-fingerprint: 3B794DE6D4320FCE594F4171279E7CF5D8D56EC8
 Verify: gpg</description>
       <enclosure url="https://download.manjaro.org/cinnamon/25.0.3/manjaro-cinnamon-25.0.3-250609-linux612.iso" type="application/x-iso9660-image" length="0" />
       <category>manjaro</category>
-    </item>
-    <item>
-      <title>FreeBSD dvd1 15.1 (x86_64)</title>
-      <link>https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso</link>
-      <guid isPermaLink="false">freebsd:dvd1:15.1</guid>
-      <pubDate>Thu, 09 Jul 2026 23:40:15 +0000</pubDate>
-      <description>FreeBSD dvd1 15.1 (x86_64)
-Filename: FreeBSD-15.1-RELEASE-amd64-dvd1.iso
-sha256: 027504262c65e096d78bd345d74905a8a7216bbb3c6155d55634ae8328f76c5d
-Verify: checksum</description>
-      <enclosure url="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-dvd1.iso" type="application/x-iso9660-image" length="0" />
-      <category>freebsd</category>
-    </item>
-    <item>
-      <title>FreeBSD bootonly 15.1 (x86_64)</title>
-      <link>https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso</link>
-      <guid isPermaLink="false">freebsd:bootonly:15.1</guid>
-      <pubDate>Thu, 09 Jul 2026 23:40:15 +0000</pubDate>
-      <description>FreeBSD bootonly 15.1 (x86_64)
-Filename: FreeBSD-15.1-RELEASE-amd64-bootonly.iso
-sha256: 3e74120a59512cefc35840443bdd05087c8a010a27cf8a6fbb4f7450824f092e
-Verify: checksum</description>
-      <enclosure url="https://download.freebsd.org/releases/amd64/amd64/ISO-IMAGES/15.1/FreeBSD-15.1-RELEASE-amd64-bootonly.iso" type="application/x-iso9660-image" length="0" />
-      <category>freebsd</category>
     </item>
     <item>
       <title>Linux Mint Xfce 22.3 (x86_64)</title>
