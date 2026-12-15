@@ -4,7 +4,24 @@
   <title>Distro ISO Feed — gentoo</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/by-distro/gentoo.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-12-08T18:45:52+00:00</updated>
+  <updated>2026-12-15T02:01:22+00:00</updated>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal:aarch64/20261213T224835Z</id>
+    <title>Gentoo Minimal Install CD 20261213T224835Z (aarch64)</title>
+    <updated>2026-12-15T02:01:22+00:00</updated>
+    <published>2026-12-15T02:01:22+00:00</published>
+    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
+    <link href="https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261213T224835Z.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="gentoo" label="distro" />
+    <category term="minimal" label="variant" />
+    <summary type="text">Gentoo Minimal Install CD 20261213T224835Z (aarch64)
+Filename: install-arm64-minimal-20261213T224835Z.iso
+sha256: e33b868c76d083ec07dafc6fbebeafec2c3b4e1846686c911b1e6727141f1ffb
+Signature: https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261213T224835Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</summary>
+  </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal:x86/20261208T170055Z</id>
     <title>Gentoo Minimal Install CD 20261208T170055Z (x86)</title>
@@ -35,23 +52,6 @@ Verify: gpg</summary>
 Filename: livegui-amd64-20261206T170153Z.iso
 sha256: 5e24c02709fb1427dc5b73eace4af77e5aedd08922ac87bc8318e6359b3fed8e
 Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261206T170153Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/gentoo/minimal:aarch64/20261206T234605Z</id>
-    <title>Gentoo Minimal Install CD 20261206T234605Z (aarch64)</title>
-    <updated>2026-12-07T19:48:08+00:00</updated>
-    <published>2026-12-07T19:48:08+00:00</published>
-    <link href="https://www.gentoo.org/downloads/" rel="alternate" type="text/html" />
-    <link href="https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261206T234605Z.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="gentoo" label="distro" />
-    <category term="minimal" label="variant" />
-    <summary type="text">Gentoo Minimal Install CD 20261206T234605Z (aarch64)
-Filename: install-arm64-minimal-20261206T234605Z.iso
-sha256: 7bc1fbb8c5fb73dca8b96c6ea60176a94ae67388ea507692d0c3b5226541a2e3
-Signature: https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261206T234605Z.iso.sha256
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
 Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
 Verify: gpg</summary>
