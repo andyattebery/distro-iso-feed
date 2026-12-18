@@ -4,8 +4,248 @@
     <title>Distro ISO Feed</title>
     <link>https://github.com/andyattebery/distro-iso-feed</link>
     <description>Distro ISO Feed</description>
-    <lastBuildDate>Thu, 17 Dec 2026 13:18:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:56:09 +0000</lastBuildDate>
     <docs>https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/feed.xml</docs>
+    <item>
+      <title>Gentoo LiveGUI 20261217T134558Z (x86_64)</title>
+      <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261217T134558Z.iso</link>
+      <guid isPermaLink="false">gentoo:livegui:20261217T134558Z</guid>
+      <pubDate>Fri, 18 Dec 2026 12:56:09 +0000</pubDate>
+      <description>Gentoo LiveGUI 20261217T134558Z (x86_64)
+Filename: livegui-amd64-20261217T134558Z.iso
+sha256: c319ee15ce81ea78d7d7c9cba444d5bca5e0b60bccb960da67887d3e117bf47e
+Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261217T134558Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</description>
+      <enclosure url="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261217T134558Z.iso" type="application/x-iso9660-image" length="0" />
+      <category>gentoo</category>
+    </item>
+    <item>
+      <title>Gentoo Minimal Install CD 20261217T134558Z (x86_64)</title>
+      <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso</link>
+      <guid isPermaLink="false">gentoo:minimal:20261217T134558Z</guid>
+      <pubDate>Fri, 18 Dec 2026 12:56:07 +0000</pubDate>
+      <description>Gentoo Minimal Install CD 20261217T134558Z (x86_64)
+Filename: install-amd64-minimal-20261217T134558Z.iso
+sha256: c785ee6454deaa93165499bd65b18a3f78c73ae0b1ffa85782174102db071ca1
+Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</description>
+      <enclosure url="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso" type="application/x-iso9660-image" length="0" />
+      <category>gentoo</category>
+    </item>
+    <item>
+      <title>Aurora NVIDIA Open stable-20261217.2 (x86_64)</title>
+      <link>https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso</link>
+      <guid isPermaLink="false">aurora:nvidia-open:stable-20261217.2</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:29 +0000</pubDate>
+      <description>Aurora NVIDIA Open stable-20261217.2 (x86_64)
+Filename: aurora-nvidia-open-stable-x86_64.iso
+sha256: f4320a4c7dd94da53c1c57512f7c8d832977c3f6a1a7aadcfc5bbbdb439636ca
+Verify: checksum</description>
+      <enclosure url="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>aurora</category>
+    </item>
+    <item>
+      <title>Aurora stable-20261217.2 (x86_64)</title>
+      <link>https://dl.getaurora.dev/aurora-stable-x86_64.iso</link>
+      <guid isPermaLink="false">aurora:stable:stable-20261217.2</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:28 +0000</pubDate>
+      <description>Aurora stable-20261217.2 (x86_64)
+Filename: aurora-stable-x86_64.iso
+sha256: 74b209c5b2175e8b97e6468254228da0209c46face8abcb0c16ab9c187fbc40a
+Verify: checksum</description>
+      <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>aurora</category>
+    </item>
+    <item>
+      <title>Bluefin stable-20261218 (x86_64)</title>
+      <link>https://download.projectbluefin.io/bluefin-stable-x86_64.iso</link>
+      <guid isPermaLink="false">bluefin:stable:stable-20261218</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:27 +0000</pubDate>
+      <description>Bluefin stable-20261218 (x86_64)
+Filename: bluefin-stable-x86_64.iso
+sha256: e825e4ecc15ac099676400a0e9f7ea68e954a1ced7fb7c98357aa4afea026afe
+Verify: checksum</description>
+      <enclosure url="https://download.projectbluefin.io/bluefin-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>bluefin</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.2936.d33083e70a19 (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.2936.d33083e70a19</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:25 +0000</pubDate>
+      <description>NixOS Minimal 26.11.2936.d33083e70a19 (aarch64)
+Filename: latest-nixos-minimal-aarch64-linux.iso
+sha256: 773b45aabce9f6a5186c688a46f36cce1f402cad057921c179cadcaa8886139a
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.2936.d33083e70a19 (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:26.11.2936.d33083e70a19</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:25 +0000</pubDate>
+      <description>NixOS Minimal 26.11.2936.d33083e70a19 (x86_64)
+Filename: latest-nixos-minimal-x86_64-linux.iso
+sha256: ebc594da24955dc96c7caa236c06f639f32a4158a95d8c426d5703b7fb063cd4
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.2936.d33083e70a19 (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.2936.d33083e70a19</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:25 +0000</pubDate>
+      <description>NixOS Graphical 26.11.2936.d33083e70a19 (aarch64)
+Filename: latest-nixos-graphical-aarch64-linux.iso
+sha256: 6d581c8af1f4cc1a2eb7ad3ea7726d3d5b5a5e8dc42d3cc2bf5a9b0276eafaed
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.2936.d33083e70a19 (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:26.11.2936.d33083e70a19</guid>
+      <pubDate>Fri, 18 Dec 2026 12:55:25 +0000</pubDate>
+      <description>NixOS Graphical 26.11.2936.d33083e70a19 (x86_64)
+Filename: latest-nixos-graphical-x86_64-linux.iso
+sha256: 2cac7aedf01fb40486d83c8883f30ea495676c2f1095ff9fd151b8d25f5f6816
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>Tails 7.19.1 (x86_64)</title>
+      <link>https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.iso</link>
+      <guid isPermaLink="false">tails:iso:7.19.1</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:37 +0000</pubDate>
+      <description>Tails 7.19.1 (x86_64)
+Filename: tails-amd64-7.19.1.iso
+Signature: https://tails.net/torrents/files/tails-amd64-7.19.1.iso.sig
+Signing-key: https://tails.net/tails-signing.key
+Key-fingerprint: A490D0F4D311A4153E2BB7CADBB802B258ACD84F
+Verify: gpg
+WARNING: no published checksum — integrity unverifiable</description>
+      <enclosure url="https://download.tails.net/tails/stable/tails-amd64-7.19.1/tails-amd64-7.19.1.iso" type="application/x-iso9660-image" length="0" />
+      <category>tails</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed Rescue CD Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-rescue-cd:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:31 +0000</pubDate>
+      <description>openSUSE Tumbleweed Rescue CD Snapshot20261216 (x86_64)
+Filename: openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso
+sha256: 6b5e7d005a91d253357b3c3e0b6ac467af0fb0d1ef62bca6db8e96686212eb97
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed XFCE Live Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-xfce-live:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:30 +0000</pubDate>
+      <description>openSUSE Tumbleweed XFCE Live Snapshot20261216 (x86_64)
+Filename: openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso
+sha256: 617a8956c43f4f0f5feaf6d698b39ff124e285833805713ab384eb68718a3c3e
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed KDE Live Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-kde-live:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:29 +0000</pubDate>
+      <description>openSUSE Tumbleweed KDE Live Snapshot20261216 (x86_64)
+Filename: openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso
+sha256: 98b22b098e96bcefafb50623f3fc9c8cacb6517ab3862bdf7d07ae348126b01b
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed GNOME Live Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-gnome-live:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:28 +0000</pubDate>
+      <description>openSUSE Tumbleweed GNOME Live Snapshot20261216 (x86_64)
+Filename: openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso
+sha256: d922ffe0155cbf991b3bb267de9e30bf3c4048b77be77fa81b0b055fc769a6b4
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE MicroOS DVD Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:microos-dvd:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:27 +0000</pubDate>
+      <description>openSUSE MicroOS DVD Snapshot20261216 (x86_64)
+Filename: openSUSE-MicroOS-DVD-x86_64-Current.iso
+sha256: 1c0c1fa557b035c4af13671bc88ff7bdc2b05ed9958d17acf73ed397ac89e5c4
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed NET Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-net:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:26 +0000</pubDate>
+      <description>openSUSE Tumbleweed NET Snapshot20261216 (x86_64)
+Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
+sha256: 460e97506a9a6e87f94670cd785809cbb9960f8664acaec9a6c07c0119148e18
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
+Infohash: cb01120a8956af710a995e0fdfeb732534ce9306
+Magnet: magnet:?xt=urn:btih:cb01120a8956af710a995e0fdfeb732534ce9306&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261216-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
+    <item>
+      <title>openSUSE Tumbleweed DVD Snapshot20261216 (x86_64)</title>
+      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso</link>
+      <guid isPermaLink="false">opensuse:tumbleweed-dvd:Snapshot20261216</guid>
+      <pubDate>Fri, 18 Dec 2026 12:54:24 +0000</pubDate>
+      <description>openSUSE Tumbleweed DVD Snapshot20261216 (x86_64)
+Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso
+sha256: 496f3357d08b55857fb0b942e03b8c92c08c163736108bb95203a22fc12bb9a0
+Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso.torrent
+Infohash: 007047a231d71ee6ff628ccd2bf5b3782f81db3a
+Magnet: magnet:?xt=urn:btih:007047a231d71ee6ff628ccd2bf5b3782f81db3a&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</description>
+      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261216-Media.iso" type="application/x-iso9660-image" length="0" />
+      <category>opensuse</category>
+    </item>
     <item>
       <title>Bazzite NVIDIA Open 45.20261217 (x86_64)</title>
       <link>https://download.bazzite.gg/bazzite-nvidia-open-stable-amd64.iso</link>
@@ -115,117 +355,6 @@ Verify: checksum</description>
       <category>centos</category>
     </item>
     <item>
-      <title>openSUSE Tumbleweed Rescue CD Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-rescue-cd:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:23 +0000</pubDate>
-      <description>openSUSE Tumbleweed Rescue CD Snapshot20261215 (x86_64)
-Filename: openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso
-sha256: 3299763f505c9663133e898bbf45c3761366e61d24ebacebf25916263bca764f
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed XFCE Live Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-xfce-live:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:22 +0000</pubDate>
-      <description>openSUSE Tumbleweed XFCE Live Snapshot20261215 (x86_64)
-Filename: openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso
-sha256: 99c1625d1b9f5fe55de8e24c977351805e4309f6629d8ffe79c57b764b04ea6b
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed KDE Live Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-kde-live:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:21 +0000</pubDate>
-      <description>openSUSE Tumbleweed KDE Live Snapshot20261215 (x86_64)
-Filename: openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso
-sha256: 933051303228cbfa46fbc8e748d92bf9108d2b3ed0e531aafb29b6d59745172c
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed GNOME Live Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-gnome-live:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:20 +0000</pubDate>
-      <description>openSUSE Tumbleweed GNOME Live Snapshot20261215 (x86_64)
-Filename: openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso
-sha256: 41db93d90636e3e29763e93b3d1f92b309db5b6d699691cd68cdbf1ae15ff83f
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE MicroOS DVD Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:microos-dvd:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:19 +0000</pubDate>
-      <description>openSUSE MicroOS DVD Snapshot20261215 (x86_64)
-Filename: openSUSE-MicroOS-DVD-x86_64-Current.iso
-sha256: 97514ad664129acd67b219e47870a06d8d93c14b917d826d294e474986906a1b
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed NET Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-net:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:18 +0000</pubDate>
-      <description>openSUSE Tumbleweed NET Snapshot20261215 (x86_64)
-Filename: openSUSE-Tumbleweed-NET-x86_64-Current.iso
-sha256: 47cf6fb5ee3f3d5414f171c4b9d62c57165b0e09464b88a315b31193c09916ee
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
-Infohash: 18c5f600c793e4075cbed742fe66e026bbff5e3a
-Magnet: magnet:?xt=urn:btih:18c5f600c793e4075cbed742fe66e026bbff5e3a&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261215-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
-      <title>openSUSE Tumbleweed DVD Snapshot20261215 (x86_64)</title>
-      <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso</link>
-      <guid isPermaLink="false">opensuse:tumbleweed-dvd:Snapshot20261215</guid>
-      <pubDate>Thu, 17 Dec 2026 13:17:17 +0000</pubDate>
-      <description>openSUSE Tumbleweed DVD Snapshot20261215 (x86_64)
-Filename: openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso
-sha256: 7bd5bc0a444d8d30ff8be5cc722991352253e422893d8320b918fa6732ad24fe
-Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso.torrent
-Infohash: 9328ba3302ae6012d8844400b2c53beea55745ce
-Magnet: magnet:?xt=urn:btih:9328ba3302ae6012d8844400b2c53beea55745ce&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261215-Media.iso" type="application/x-iso9660-image" length="0" />
-      <category>opensuse</category>
-    </item>
-    <item>
       <title>Linux Mint Xfce 27 (x86_64)</title>
       <link>https://mirrors.edge.kernel.org/linuxmint/stable/27/linuxmint-27-xfce-64bit.iso</link>
       <guid isPermaLink="false">mint:xfce:27</guid>
@@ -281,54 +410,6 @@ sha256: a2565c81c1303fe46d30558ee406c45cf921f92a127cca3ed1ea54d2da89bfeb
 Verify: checksum</description>
       <enclosure url="https://www.memtest.org/download/v9.20/mt86plus_9.20_x86_64.iso.zip" type="application/zip" length="0" />
       <category>memtest</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.2683.1a164748c5d5 (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.2683.1a164748c5d5</guid>
-      <pubDate>Wed, 16 Dec 2026 17:21:43 +0000</pubDate>
-      <description>NixOS Graphical 26.11.2683.1a164748c5d5 (aarch64)
-Filename: latest-nixos-graphical-aarch64-linux.iso
-sha256: 172cc417fe6cb99b188a660a4fb3e17940281bfddd0c45eb1f5cb4d9c30cbbbb
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.2683.1a164748c5d5 (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.2683.1a164748c5d5</guid>
-      <pubDate>Wed, 16 Dec 2026 17:21:42 +0000</pubDate>
-      <description>NixOS Minimal 26.11.2683.1a164748c5d5 (aarch64)
-Filename: latest-nixos-minimal-aarch64-linux.iso
-sha256: 507708dc73e534eb781b607f8ca13c0f5e736ebe858a2d887534c1c34602b180
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.2683.1a164748c5d5 (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:26.11.2683.1a164748c5d5</guid>
-      <pubDate>Wed, 16 Dec 2026 17:21:42 +0000</pubDate>
-      <description>NixOS Graphical 26.11.2683.1a164748c5d5 (x86_64)
-Filename: latest-nixos-graphical-x86_64-linux.iso
-sha256: 026a4bb522194f6e08589ea2b4731c167ab6a57ebf65ba40e759e1d3fd0fccd5
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.2683.1a164748c5d5 (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:26.11.2683.1a164748c5d5</guid>
-      <pubDate>Wed, 16 Dec 2026 17:21:41 +0000</pubDate>
-      <description>NixOS Minimal 26.11.2683.1a164748c5d5 (x86_64)
-Filename: latest-nixos-minimal-x86_64-linux.iso
-sha256: 166135d9f23be2d40d6485a9e982b70f93c5e1b9b7e343122c276a4bbf2c723a
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
     </item>
     <item>
       <title>openSUSE Tumbleweed Rescue CD Snapshot20261214 (aarch64)</title>
@@ -470,42 +551,6 @@ Key-fingerprint: C8D62DEF767C1DB0DFF4E6EC358EAA9112CF7946
 Verify: gpg</description>
       <enclosure url="https://download.sys.truenas.net/TrueNAS-27/27.0.1/TrueNAS-27.0.1.iso" type="application/x-iso9660-image" length="0" />
       <category>truenas</category>
-    </item>
-    <item>
-      <title>Aurora NVIDIA Open stable-20261215.1 (x86_64)</title>
-      <link>https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso</link>
-      <guid isPermaLink="false">aurora:nvidia-open:stable-20261215.1</guid>
-      <pubDate>Wed, 16 Dec 2026 02:26:28 +0000</pubDate>
-      <description>Aurora NVIDIA Open stable-20261215.1 (x86_64)
-Filename: aurora-nvidia-open-stable-x86_64.iso
-sha256: f4320a4c7dd94da53c1c57512f7c8d832977c3f6a1a7aadcfc5bbbdb439636ca
-Verify: checksum</description>
-      <enclosure url="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>aurora</category>
-    </item>
-    <item>
-      <title>Bluefin stable-20261215 (x86_64)</title>
-      <link>https://download.projectbluefin.io/bluefin-stable-x86_64.iso</link>
-      <guid isPermaLink="false">bluefin:stable:stable-20261215</guid>
-      <pubDate>Wed, 16 Dec 2026 02:26:27 +0000</pubDate>
-      <description>Bluefin stable-20261215 (x86_64)
-Filename: bluefin-stable-x86_64.iso
-sha256: e825e4ecc15ac099676400a0e9f7ea68e954a1ced7fb7c98357aa4afea026afe
-Verify: checksum</description>
-      <enclosure url="https://download.projectbluefin.io/bluefin-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>bluefin</category>
-    </item>
-    <item>
-      <title>Aurora stable-20261215.1 (x86_64)</title>
-      <link>https://dl.getaurora.dev/aurora-stable-x86_64.iso</link>
-      <guid isPermaLink="false">aurora:stable:stable-20261215.1</guid>
-      <pubDate>Wed, 16 Dec 2026 02:26:27 +0000</pubDate>
-      <description>Aurora stable-20261215.1 (x86_64)
-Filename: aurora-stable-x86_64.iso
-sha256: 74b209c5b2175e8b97e6468254228da0209c46face8abcb0c16ab9c187fbc40a
-Verify: checksum</description>
-      <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>aurora</category>
     </item>
     <item>
       <title>Gentoo Minimal Install CD 20261213T224835Z (aarch64)</title>
@@ -718,21 +763,6 @@ Verify: checksum</description>
       <category>centos</category>
     </item>
     <item>
-      <title>Tails 7.19 (x86_64)</title>
-      <link>https://download.tails.net/tails/stable/tails-amd64-7.19/tails-amd64-7.19.iso</link>
-      <guid isPermaLink="false">tails:iso:7.19</guid>
-      <pubDate>Tue, 08 Dec 2026 18:43:41 +0000</pubDate>
-      <description>Tails 7.19 (x86_64)
-Filename: tails-amd64-7.19.iso
-Signature: https://tails.net/torrents/files/tails-amd64-7.19.iso.sig
-Signing-key: https://tails.net/tails-signing.key
-Key-fingerprint: A490D0F4D311A4153E2BB7CADBB802B258ACD84F
-Verify: gpg
-WARNING: no published checksum — integrity unverifiable</description>
-      <enclosure url="https://download.tails.net/tails/stable/tails-amd64-7.19/tails-amd64-7.19.iso" type="application/x-iso9660-image" length="0" />
-      <category>tails</category>
-    </item>
-    <item>
       <title>Parrot Xfce 7.5 (x86_64)</title>
       <link>https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-xfce-7.5_amd64.iso</link>
       <guid isPermaLink="false">parrot:spin-xfce:7.5</guid>
@@ -776,36 +806,6 @@ Key-fingerprint: B711822346552E4D92DA02DF7A8286AF0E81EE4A
 Verify: gpg</description>
       <enclosure url="https://deb.parrot.sh/parrot/iso/7.5/Parrot-spin-ewm-7.5_amd64.iso" type="application/x-iso9660-image" length="0" />
       <category>parrot</category>
-    </item>
-    <item>
-      <title>Gentoo LiveGUI 20261206T170153Z (x86_64)</title>
-      <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261206T170153Z.iso</link>
-      <guid isPermaLink="false">gentoo:livegui:20261206T170153Z</guid>
-      <pubDate>Mon, 07 Dec 2026 19:48:10 +0000</pubDate>
-      <description>Gentoo LiveGUI 20261206T170153Z (x86_64)
-Filename: livegui-amd64-20261206T170153Z.iso
-sha256: 5e24c02709fb1427dc5b73eace4af77e5aedd08922ac87bc8318e6359b3fed8e
-Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261206T170153Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Verify: gpg</description>
-      <enclosure url="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261206T170153Z.iso" type="application/x-iso9660-image" length="0" />
-      <category>gentoo</category>
-    </item>
-    <item>
-      <title>Gentoo Minimal Install CD 20261206T170153Z (x86_64)</title>
-      <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso</link>
-      <guid isPermaLink="false">gentoo:minimal:20261206T170153Z</guid>
-      <pubDate>Mon, 07 Dec 2026 19:48:07 +0000</pubDate>
-      <description>Gentoo Minimal Install CD 20261206T170153Z (x86_64)
-Filename: install-amd64-minimal-20261206T170153Z.iso
-sha256: 24259e1f329bdd9d6d2efd0dd342bbedfc7b0810c793887196910f7c16ed4322
-Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Verify: gpg</description>
-      <enclosure url="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261206T170153Z.iso" type="application/x-iso9660-image" length="0" />
-      <category>gentoo</category>
     </item>
     <item>
       <title>Parrot Security Tuned 7.5 (x86_64)</title>
