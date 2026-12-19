@@ -4,33 +4,33 @@
   <title>Distro ISO Feed — aurora</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/by-distro/aurora.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-12-18T12:55:29+00:00</updated>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/aurora/nvidia-open/stable-20261217.2</id>
-    <title>Aurora NVIDIA Open stable-20261217.2 (x86_64)</title>
-    <updated>2026-12-18T12:55:29+00:00</updated>
-    <published>2026-12-18T12:55:29+00:00</published>
-    <link href="https://getaurora.dev/" rel="alternate" type="text/html" />
-    <link href="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" rel="enclosure" type="application/x-iso9660-image" />
-    <category term="aurora" label="distro" />
-    <category term="nvidia-open" label="variant" />
-    <summary type="text">Aurora NVIDIA Open stable-20261217.2 (x86_64)
-Filename: aurora-nvidia-open-stable-x86_64.iso
-sha256: f4320a4c7dd94da53c1c57512f7c8d832977c3f6a1a7aadcfc5bbbdb439636ca
-Verify: checksum</summary>
-  </entry>
+  <updated>2026-12-19T12:22:37+00:00</updated>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/aurora/stable/stable-20261217.2</id>
     <title>Aurora stable-20261217.2 (x86_64)</title>
-    <updated>2026-12-18T12:55:28+00:00</updated>
-    <published>2026-12-18T12:55:28+00:00</published>
+    <updated>2026-12-19T12:22:37+00:00</updated>
+    <published>2026-12-19T12:22:37+00:00</published>
     <link href="https://getaurora.dev/" rel="alternate" type="text/html" />
     <link href="https://dl.getaurora.dev/aurora-stable-x86_64.iso" rel="enclosure" type="application/x-iso9660-image" />
     <category term="aurora" label="distro" />
     <category term="stable" label="variant" />
     <summary type="text">Aurora stable-20261217.2 (x86_64)
 Filename: aurora-stable-x86_64.iso
-sha256: 74b209c5b2175e8b97e6468254228da0209c46face8abcb0c16ab9c187fbc40a
+sha256: 9784528288d8e23157b55b450c71b3c0555486bddbc6cb63a8e228a6f2c5f8cd
+Verify: checksum</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/aurora/nvidia-open/stable-20261217.2</id>
+    <title>Aurora NVIDIA Open stable-20261217.2 (x86_64)</title>
+    <updated>2026-12-19T12:22:37+00:00</updated>
+    <published>2026-12-19T12:22:37+00:00</published>
+    <link href="https://getaurora.dev/" rel="alternate" type="text/html" />
+    <link href="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" rel="enclosure" type="application/x-iso9660-image" />
+    <category term="aurora" label="distro" />
+    <category term="nvidia-open" label="variant" />
+    <summary type="text">Aurora NVIDIA Open stable-20261217.2 (x86_64)
+Filename: aurora-nvidia-open-stable-x86_64.iso
+sha256: ef7fa899bc3e7b93b774206bf3abe9d0eb581033f2419703ae02c9d818d16661
 Verify: checksum</summary>
   </entry>
 </feed>

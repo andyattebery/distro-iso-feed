@@ -570,10 +570,10 @@
     "version": "2026.12.01"
   },
   "aurora:nvidia-open": {
-    "hash": "f4320a4c7dd94da53c1c57512f7c8d832977c3f6a1a7aadcfc5bbbdb439636ca",
+    "hash": "ef7fa899bc3e7b93b774206bf3abe9d0eb581033f2419703ae02c9d818d16661",
     "release": {
       "arch": "x86_64",
-      "checksum": "f4320a4c7dd94da53c1c57512f7c8d832977c3f6a1a7aadcfc5bbbdb439636ca",
+      "checksum": "ef7fa899bc3e7b93b774206bf3abe9d0eb581033f2419703ae02c9d818d16661",
       "checksum_algo": "sha256",
       "distro": "aurora",
       "download_url": "https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso",
@@ -596,14 +596,14 @@
       "variant": "nvidia-open",
       "version": "stable-20261217.2"
     },
-    "seen": "2026-12-18T12:55:29+00:00",
+    "seen": "2026-12-19T12:22:37+00:00",
     "version": "stable-20261217.2"
   },
   "aurora:stable": {
-    "hash": "74b209c5b2175e8b97e6468254228da0209c46face8abcb0c16ab9c187fbc40a",
+    "hash": "9784528288d8e23157b55b450c71b3c0555486bddbc6cb63a8e228a6f2c5f8cd",
     "release": {
       "arch": "x86_64",
-      "checksum": "74b209c5b2175e8b97e6468254228da0209c46face8abcb0c16ab9c187fbc40a",
+      "checksum": "9784528288d8e23157b55b450c71b3c0555486bddbc6cb63a8e228a6f2c5f8cd",
       "checksum_algo": "sha256",
       "distro": "aurora",
       "download_url": "https://dl.getaurora.dev/aurora-stable-x86_64.iso",
@@ -626,7 +626,7 @@
       "variant": "stable",
       "version": "stable-20261217.2"
     },
-    "seen": "2026-12-18T12:55:28+00:00",
+    "seen": "2026-12-19T12:22:37+00:00",
     "version": "stable-20261217.2"
   },
   "batocera:x86_64": {
@@ -900,14 +900,14 @@
     "version": "260628"
   },
   "centos:boot": {
-    "hash": "8e5039139c0021ee8397bde9b232571acc648a8243360ee156cfdec846235a34",
+    "hash": "311620accec40721b3e3d57f2feec2d7c782c8581d13091db2f946c6d9438c26",
     "release": {
       "arch": "x86_64",
-      "checksum": "8e5039139c0021ee8397bde9b232571acc648a8243360ee156cfdec846235a34",
+      "checksum": "311620accec40721b3e3d57f2feec2d7c782c8581d13091db2f946c6d9438c26",
       "checksum_algo": "sha256",
       "distro": "centos",
-      "download_url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-boot.iso",
-      "filename": "CentOS-Stream-10-20261207.0-x86_64-boot.iso",
+      "download_url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-boot.iso",
+      "filename": "CentOS-Stream-10-20261215.0-x86_64-boot.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
@@ -918,16 +918,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "CentOS Stream boot 20261207.0 (x86_64)",
+      "title": "CentOS Stream boot 20261215.0 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "boot",
-      "version": "20261207.0"
+      "version": "20261215.0"
     },
-    "seen": "2026-12-08T18:44:22+00:00",
-    "version": "20261207.0"
+    "seen": "2026-12-19T12:22:32+00:00",
+    "version": "20261215.0"
   },
   "centos:boot:aarch64": {
     "hash": "a9b0422e02d78f4c03266e54c851ef15de8939f46f96f9330aea4d1815296666",
@@ -1020,14 +1020,14 @@
     "version": "20261215.0"
   },
   "centos:dvd": {
-    "hash": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c",
+    "hash": "644e0a870f81a7f133b54399ba9eba159c33e53dc3bd6aa3e093d73e63810427",
     "release": {
       "arch": "x86_64",
-      "checksum": "108b8940f2dd2fb307237b74da3f27e293714c3a1147f41728fad9f6a334640c",
+      "checksum": "644e0a870f81a7f133b54399ba9eba159c33e53dc3bd6aa3e093d73e63810427",
       "checksum_algo": "sha256",
       "distro": "centos",
-      "download_url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
-      "filename": "CentOS-Stream-10-20261207.0-x86_64-dvd1.iso",
+      "download_url": "https://mirror.stream.centos.org/10-stream/BaseOS/x86_64/iso/CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
+      "filename": "CentOS-Stream-10-20261215.0-x86_64-dvd1.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
@@ -1038,16 +1038,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "CentOS Stream DVD 20261207.0 (x86_64)",
+      "title": "CentOS Stream DVD 20261215.0 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "dvd",
-      "version": "20261207.0"
+      "version": "20261215.0"
     },
-    "seen": "2026-12-08T18:44:23+00:00",
-    "version": "20261207.0"
+    "seen": "2026-12-19T12:22:32+00:00",
+    "version": "20261215.0"
   },
   "centos:dvd:aarch64": {
     "hash": "3ecb0bfdf8f3988a39969622898fd295f4b507c13ad1b9a5b878ea936004b615",
@@ -5040,10 +5040,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:microos-dvd:aarch64": {
-    "hash": "e6ba4cad20b92479dcd8d777514637c41736c0d8556e09817bbef5471cc4dd6d",
+    "hash": "ee94ecef66ecacebb5ba8126e5816d1a25fa08bb462106e6acb2d666ab6ab533",
     "release": {
       "arch": "aarch64",
-      "checksum": "e6ba4cad20b92479dcd8d777514637c41736c0d8556e09817bbef5471cc4dd6d",
+      "checksum": "ee94ecef66ecacebb5ba8126e5816d1a25fa08bb462106e6acb2d666ab6ab533",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-MicroOS-DVD-aarch64-Current.iso",
@@ -5058,16 +5058,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE MicroOS DVD Snapshot20261214 (aarch64)",
+      "title": "openSUSE MicroOS DVD Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "microos-dvd",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:39+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:44+00:00",
+    "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-dvd": {
     "hash": "496f3357d08b55857fb0b942e03b8c92c08c163736108bb95203a22fc12bb9a0",
@@ -5100,34 +5100,34 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-dvd:aarch64": {
-    "hash": "f8aacd723fe725659a0c1c17cd4a16f2ecae9eff611fd0d887f9ff7e31760fb1",
+    "hash": "682750d5c30ee058c5abc03940d86a4768ff9333795f04d3819adcb43e062f70",
     "release": {
       "arch": "aarch64",
-      "checksum": "f8aacd723fe725659a0c1c17cd4a16f2ecae9eff611fd0d887f9ff7e31760fb1",
+      "checksum": "682750d5c30ee058c5abc03940d86a4768ff9333795f04d3819adcb43e062f70",
       "checksum_algo": "sha256",
       "distro": "opensuse",
-      "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261214-Media.iso",
-      "filename": "openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261214-Media.iso",
-      "info_hash": "4b02d2b78e73f5c2510a7c98776563f0c12eaf49",
-      "magnet_uri": "magnet:?xt=urn:btih:4b02d2b78e73f5c2510a7c98776563f0c12eaf49&dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261214-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso",
+      "filename": "openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso",
+      "info_hash": "f016e6afe2db3e0e7b701158d3c9056654693513",
+      "magnet_uri": "magnet:?xt=urn:btih:f016e6afe2db3e0e7b701158d3c9056654693513&dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261214-Media.iso.sha256.asc",
+      "signature_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.sha256.asc",
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed DVD Snapshot20261214 (aarch64)",
+      "title": "openSUSE Tumbleweed DVD Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 20828,
-      "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261214-Media.iso.torrent",
+      "torrent_size": 20827,
+      "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.torrent",
       "variant": "tumbleweed-dvd",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:36+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:42+00:00",
+    "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-gnome-live": {
     "hash": "d922ffe0155cbf991b3bb267de9e30bf3c4048b77be77fa81b0b055fc769a6b4",
@@ -5160,10 +5160,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-gnome-live:aarch64": {
-    "hash": "9308657458d67ffe211cf4051f24c128bbffe0a43f26de0857d07bbf184f7b20",
+    "hash": "ec29f2a81c307d64e6c2c4a51f5b38e1c9d508b744824c1af1eec66e4b2b1063",
     "release": {
       "arch": "aarch64",
-      "checksum": "9308657458d67ffe211cf4051f24c128bbffe0a43f26de0857d07bbf184f7b20",
+      "checksum": "ec29f2a81c307d64e6c2c4a51f5b38e1c9d508b744824c1af1eec66e4b2b1063",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-aarch64-Current.iso",
@@ -5178,16 +5178,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261214 (aarch64)",
+      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-gnome-live",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:41+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:45+00:00",
+    "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-kde-live": {
     "hash": "98b22b098e96bcefafb50623f3fc9c8cacb6517ab3862bdf7d07ae348126b01b",
@@ -5220,10 +5220,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-kde-live:aarch64": {
-    "hash": "f4af705325f7a84317ead3009a640baa7bce789e3ac150812203802797e412cf",
+    "hash": "3af2903f00aa04a3e99f8a1ef81448f55f58eecd194867c2ea1f9f97c42fef8a",
     "release": {
       "arch": "aarch64",
-      "checksum": "f4af705325f7a84317ead3009a640baa7bce789e3ac150812203802797e412cf",
+      "checksum": "3af2903f00aa04a3e99f8a1ef81448f55f58eecd194867c2ea1f9f97c42fef8a",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-aarch64-Current.iso",
@@ -5238,16 +5238,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed KDE Live Snapshot20261214 (aarch64)",
+      "title": "openSUSE Tumbleweed KDE Live Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-kde-live",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:42+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:46+00:00",
+    "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-net": {
     "hash": "460e97506a9a6e87f94670cd785809cbb9960f8664acaec9a6c07c0119148e18",
@@ -5280,16 +5280,16 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-net:aarch64": {
-    "hash": "cf425b119d1047d71433eca3d3c025c09af9d058cad5bdcca8d107ad1ebfbd69",
+    "hash": "97cb77622a1ac45ba09b4beeeb8bc9c0d7a2f846d10a5a17b297d01fed7c0625",
     "release": {
       "arch": "aarch64",
-      "checksum": "cf425b119d1047d71433eca3d3c025c09af9d058cad5bdcca8d107ad1ebfbd69",
+      "checksum": "97cb77622a1ac45ba09b4beeeb8bc9c0d7a2f846d10a5a17b297d01fed7c0625",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso",
       "filename": "openSUSE-Tumbleweed-NET-aarch64-Current.iso",
-      "info_hash": "c6829b5c7f1b7c8883e908d58cc3d0138a2f8a69",
-      "magnet_uri": "magnet:?xt=urn:btih:c6829b5c7f1b7c8883e908d58cc3d0138a2f8a69&dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261214-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "info_hash": "8090c36bbb746e776a4c38c4a78e11f69c453433",
+      "magnet_uri": "magnet:?xt=urn:btih:8090c36bbb746e776a4c38c4a78e11f69c453433&dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261216-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
@@ -5298,16 +5298,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed NET Snapshot20261214 (aarch64)",
+      "title": "openSUSE Tumbleweed NET Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 2826,
+      "torrent_size": 2825,
       "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent",
       "variant": "tumbleweed-net",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:38+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:43+00:00",
+    "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-rescue-cd": {
     "hash": "6b5e7d005a91d253357b3c3e0b6ac467af0fb0d1ef62bca6db8e96686212eb97",
@@ -5340,10 +5340,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-rescue-cd:aarch64": {
-    "hash": "472983226ad26b149a202fc197aad9ea3e693a2c4c3aeb20c2d901ccb3009ec8",
+    "hash": "299d97d51728d12b373d8232e4cb9751234df189bb6c34a1c710dcd6aeafd85e",
     "release": {
       "arch": "aarch64",
-      "checksum": "472983226ad26b149a202fc197aad9ea3e693a2c4c3aeb20c2d901ccb3009ec8",
+      "checksum": "299d97d51728d12b373d8232e4cb9751234df189bb6c34a1c710dcd6aeafd85e",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-aarch64-Current.iso",
@@ -5358,16 +5358,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261214 (aarch64)",
+      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-rescue-cd",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:44+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:47+00:00",
+    "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-xfce-live": {
     "hash": "617a8956c43f4f0f5feaf6d698b39ff124e285833805713ab384eb68718a3c3e",
@@ -5400,10 +5400,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-xfce-live:aarch64": {
-    "hash": "90f9f91b2c9137009303e9020ecec24f88a84814b900f103b97e99f45be99999",
+    "hash": "ad57f6b74a53fe86033a0b3d0f814d6fe129d6543049c111b7059216b0272b2a",
     "release": {
       "arch": "aarch64",
-      "checksum": "90f9f91b2c9137009303e9020ecec24f88a84814b900f103b97e99f45be99999",
+      "checksum": "ad57f6b74a53fe86033a0b3d0f814d6fe129d6543049c111b7059216b0272b2a",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-aarch64-Current.iso",
@@ -5418,16 +5418,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261214 (aarch64)",
+      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261216 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-xfce-live",
-      "version": "Snapshot20261214"
+      "version": "Snapshot20261216"
     },
-    "seen": "2026-12-16T17:20:43+00:00",
-    "version": "Snapshot20261214"
+    "seen": "2026-12-19T12:21:47+00:00",
+    "version": "Snapshot20261216"
   },
   "opnsense:dvd": {
     "hash": "95cafedda6d5b22ce832e249dc2309110fbee19f813ad78cf28bb3d387186bfb",
