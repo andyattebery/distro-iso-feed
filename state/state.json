@@ -678,16 +678,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "Bazzite Deck 45.20261217 (x86_64)",
+      "title": "Bazzite Deck 45.20261221 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "deck",
-      "version": "45.20261217"
+      "version": "45.20261221"
     },
-    "seen": "2026-12-17T13:18:14+00:00",
-    "version": "45.20261217"
+    "seen": "2026-12-21T15:36:16+00:00",
+    "version": "45.20261221"
   },
   "bazzite:desktop": {
     "hash": "9c8d06cd8e57f2274678edeb14b4b13a79b8117c70571a65199919a66305b5c7",
@@ -708,16 +708,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "Bazzite Desktop 45.20261217 (x86_64)",
+      "title": "Bazzite Desktop 45.20261221 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "desktop",
-      "version": "45.20261217"
+      "version": "45.20261221"
     },
-    "seen": "2026-12-17T13:18:14+00:00",
-    "version": "45.20261217"
+    "seen": "2026-12-21T15:36:16+00:00",
+    "version": "45.20261221"
   },
   "bazzite:nvidia-open": {
     "hash": "85e701c0f53189b0fa32797ffe8144202dcaa8db6c7692fd4677f615537b24b8",
@@ -738,16 +738,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "Bazzite NVIDIA Open 45.20261217 (x86_64)",
+      "title": "Bazzite NVIDIA Open 45.20261221 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "nvidia-open",
-      "version": "45.20261217"
+      "version": "45.20261221"
     },
-    "seen": "2026-12-17T13:18:14+00:00",
-    "version": "45.20261217"
+    "seen": "2026-12-21T15:36:16+00:00",
+    "version": "45.20261221"
   },
   "bluefin:stable": {
     "hash": "e825e4ecc15ac099676400a0e9f7ea68e954a1ced7fb7c98357aa4afea026afe",
@@ -3180,34 +3180,34 @@
     "version": "260819"
   },
   "gentoo:livegui": {
-    "hash": "c319ee15ce81ea78d7d7c9cba444d5bca5e0b60bccb960da67887d3e117bf47e",
+    "hash": "a28f5a13ce04133b74342998b3be3b5aba9b5a9cbf475208825e795fc61fa461",
     "release": {
       "arch": "x86_64",
-      "checksum": "c319ee15ce81ea78d7d7c9cba444d5bca5e0b60bccb960da67887d3e117bf47e",
+      "checksum": "a28f5a13ce04133b74342998b3be3b5aba9b5a9cbf475208825e795fc61fa461",
       "checksum_algo": "sha256",
       "distro": "gentoo",
-      "download_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261217T134558Z.iso",
-      "filename": "livegui-amd64-20261217T134558Z.iso",
+      "download_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261220T170102Z.iso",
+      "filename": "livegui-amd64-20261220T170102Z.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.gentoo.org/downloads/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261217T134558Z.iso.sha256",
+      "signature_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261220T170102Z.iso.sha256",
       "signing_key_fingerprint": "13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "size": null,
-      "title": "Gentoo LiveGUI 20261217T134558Z (x86_64)",
+      "title": "Gentoo LiveGUI 20261220T170102Z (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "livegui",
-      "version": "20261217T134558Z"
+      "version": "20261220T170102Z"
     },
-    "seen": "2026-12-18T12:56:09+00:00",
-    "version": "20261217T134558Z"
+    "seen": "2026-12-21T15:37:05+00:00",
+    "version": "20261220T170102Z"
   },
   "gentoo:minimal": {
     "hash": "6bef4fe43d80b0c05db6c120553fdb3a2e7e92814a95b53454544bfe19b01ab1",
@@ -4410,10 +4410,10 @@
     "version": "11.1"
   },
   "nixos:graphical": {
-    "hash": "331a44c4875fa9604679e937d6aa7009d4e9c428c55cf1e59192b00c0012134b",
+    "hash": "9eda39050cafe22f9dbed1d3a71da730abff5d95469a5459d33071b5b29f6fa4",
     "release": {
       "arch": "x86_64",
-      "checksum": "331a44c4875fa9604679e937d6aa7009d4e9c428c55cf1e59192b00c0012134b",
+      "checksum": "9eda39050cafe22f9dbed1d3a71da730abff5d95469a5459d33071b5b29f6fa4",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso",
@@ -4428,22 +4428,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Graphical 26.11.3145.278fc0985ac9 (x86_64)",
+      "title": "NixOS Graphical 26.11.3221.1fbe61b5b277 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "graphical",
-      "version": "26.11.3145.278fc0985ac9"
+      "version": "26.11.3221.1fbe61b5b277"
     },
-    "seen": "2026-12-20T12:29:39+00:00",
-    "version": "26.11.3145.278fc0985ac9"
+    "seen": "2026-12-21T15:36:15+00:00",
+    "version": "26.11.3221.1fbe61b5b277"
   },
   "nixos:graphical:aarch64": {
-    "hash": "d027fda7035088c678c6e799beb8bb53cf80075516a4e0114d940258fcda0ba3",
+    "hash": "fa474291e28ea5a7dcd3f02ec4911235415036d56c956c07e5e5e1db6bc2d802",
     "release": {
       "arch": "aarch64",
-      "checksum": "d027fda7035088c678c6e799beb8bb53cf80075516a4e0114d940258fcda0ba3",
+      "checksum": "fa474291e28ea5a7dcd3f02ec4911235415036d56c956c07e5e5e1db6bc2d802",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso",
@@ -4458,22 +4458,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Graphical 26.11.3145.278fc0985ac9 (aarch64)",
+      "title": "NixOS Graphical 26.11.3221.1fbe61b5b277 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "graphical",
-      "version": "26.11.3145.278fc0985ac9"
+      "version": "26.11.3221.1fbe61b5b277"
     },
-    "seen": "2026-12-20T12:29:40+00:00",
-    "version": "26.11.3145.278fc0985ac9"
+    "seen": "2026-12-21T15:36:15+00:00",
+    "version": "26.11.3221.1fbe61b5b277"
   },
   "nixos:minimal": {
-    "hash": "3d00283f656aa9617b4352c0d18f61ee23670832a3ef9c7a52534445517c47bb",
+    "hash": "a7f6ac0e498c54217e32f2f7a661a1eb5ee4722e907c45942a7832a8712a95ac",
     "release": {
       "arch": "x86_64",
-      "checksum": "3d00283f656aa9617b4352c0d18f61ee23670832a3ef9c7a52534445517c47bb",
+      "checksum": "a7f6ac0e498c54217e32f2f7a661a1eb5ee4722e907c45942a7832a8712a95ac",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso",
@@ -4488,22 +4488,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Minimal 26.11.3145.278fc0985ac9 (x86_64)",
+      "title": "NixOS Minimal 26.11.3221.1fbe61b5b277 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "26.11.3145.278fc0985ac9"
+      "version": "26.11.3221.1fbe61b5b277"
     },
-    "seen": "2026-12-20T12:29:38+00:00",
-    "version": "26.11.3145.278fc0985ac9"
+    "seen": "2026-12-21T15:36:14+00:00",
+    "version": "26.11.3221.1fbe61b5b277"
   },
   "nixos:minimal:aarch64": {
-    "hash": "4728d807862b65537a01741e4fa5a08921a1f43f0fee854ceb3f5008957d5e94",
+    "hash": "81ee462fc7a3732d19692247d744646daf74f05f0a780339bed2202ca4e9921b",
     "release": {
       "arch": "aarch64",
-      "checksum": "4728d807862b65537a01741e4fa5a08921a1f43f0fee854ceb3f5008957d5e94",
+      "checksum": "81ee462fc7a3732d19692247d744646daf74f05f0a780339bed2202ca4e9921b",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso",
@@ -4518,16 +4518,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Minimal 26.11.3145.278fc0985ac9 (aarch64)",
+      "title": "NixOS Minimal 26.11.3221.1fbe61b5b277 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "26.11.3145.278fc0985ac9"
+      "version": "26.11.3221.1fbe61b5b277"
     },
-    "seen": "2026-12-20T12:29:39+00:00",
-    "version": "26.11.3145.278fc0985ac9"
+    "seen": "2026-12-21T15:36:15+00:00",
+    "version": "26.11.3221.1fbe61b5b277"
   },
   "nobara:desktop": {
     "hash": "a52d86db184c71b3ad8e407ee26019b12af4866f00691668213ad8c13d7542af",

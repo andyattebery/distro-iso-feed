@@ -30,9 +30,9 @@ Torrents only: [`torrent.xml`](https://raw.githubusercontent.com/andyattebery/di
 | aurora | nvidia-open | x86_64 | stable-20261217.2 | checksum | — |
 | aurora | stable | x86_64 | stable-20261217.2 | checksum | — |
 | batocera | x86_64 | x86_64 | 44-20261116 | checksum | — |
-| bazzite | deck | x86_64 | 45.20261217 | checksum | — |
-| bazzite | desktop | x86_64 | 45.20261217 | checksum | — |
-| bazzite | nvidia-open | x86_64 | 45.20261217 | checksum | — |
+| bazzite | deck | x86_64 | 45.20261221 | checksum | — |
+| bazzite | desktop | x86_64 | 45.20261221 | checksum | — |
+| bazzite | nvidia-open | x86_64 | 45.20261221 | checksum | — |
 | bluefin | stable | x86_64 | stable-20261218 | checksum | — |
 | bluestar | default | x86_64 | 7.3.8-1-2026.12.12 | checksum | — |
 | bluestar | sonicde | x86_64 | 7.3.8-1-2026.12.12 | checksum | — |
@@ -114,7 +114,7 @@ Torrents only: [`torrent.xml`](https://raw.githubusercontent.com/andyattebery/di
 | garuda | mokka | x86_64 | 260819 | checksum | — |
 | garuda | sway | x86_64 | 260819 | checksum | — |
 | garuda | xfce | x86_64 | 260819 | checksum | — |
-| gentoo | livegui | x86_64 | 20261217T134558Z | gpg | — |
+| gentoo | livegui | x86_64 | 20261220T170102Z | gpg | — |
 | gentoo | minimal | x86_64 | 20261220T170102Z | gpg | — |
 | gentoo | minimal | aarch64 | 20261220T234601Z | gpg | — |
 | gentoo | minimal | hppa | 20230418T174657Z | gpg | — |
@@ -155,10 +155,10 @@ Torrents only: [`torrent.xml`](https://raw.githubusercontent.com/andyattebery/di
 | mx | xfce-ahs | x86_64 | 25.3 | gpg | — |
 | netbsd | install | x86_64 | 11.1 | checksum | ✓ |
 | netbsd | install | aarch64 | 11.1 | checksum | ✓ |
-| nixos | graphical | x86_64 | 26.11.3145.278fc0985ac9 | checksum | — |
-| nixos | graphical | aarch64 | 26.11.3145.278fc0985ac9 | checksum | — |
-| nixos | minimal | x86_64 | 26.11.3145.278fc0985ac9 | checksum | — |
-| nixos | minimal | aarch64 | 26.11.3145.278fc0985ac9 | checksum | — |
+| nixos | graphical | x86_64 | 26.11.3221.1fbe61b5b277 | checksum | — |
+| nixos | graphical | aarch64 | 26.11.3221.1fbe61b5b277 | checksum | — |
+| nixos | minimal | x86_64 | 26.11.3221.1fbe61b5b277 | checksum | — |
+| nixos | minimal | aarch64 | 26.11.3221.1fbe61b5b277 | checksum | — |
 | nobara | desktop | x86_64 | 44-2026-12-11 | checksum | — |
 | nobara | steam-handheld | x86_64 | 44-2026-12-11 | checksum | — |
 | nobara | steam-htpc | x86_64 | 44-2026-12-11 | checksum | — |
