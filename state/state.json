@@ -1170,34 +1170,34 @@
     "version": "2025.02.13"
   },
   "clonezilla:default": {
-    "hash": "5a148cfee2ced0b99664802b66c4e7f224a9e861a02470c87d023b4ef9b2158c6d4d1df7d1e394089b66ff98a6126053b163faa73fb95f7f18d4519afa51422d",
+    "hash": "0148e38b374b7199d81a3d7090e59051e3b0b1d543055ee3510c96f796789554d5271f0b7da3ab518fa395e7cb706962f0c5eb19f45ecfcef4355265f4c3c155",
     "release": {
       "arch": "x86_64",
-      "checksum": "5a148cfee2ced0b99664802b66c4e7f224a9e861a02470c87d023b4ef9b2158c6d4d1df7d1e394089b66ff98a6126053b163faa73fb95f7f18d4519afa51422d",
+      "checksum": "0148e38b374b7199d81a3d7090e59051e3b0b1d543055ee3510c96f796789554d5271f0b7da3ab518fa395e7cb706962f0c5eb19f45ecfcef4355265f4c3c155",
       "checksum_algo": "sha512",
       "distro": "clonezilla",
-      "download_url": "https://sourceforge.net/projects/clonezilla/files/clonezilla_live_stable/3.3.5-7/clonezilla-live-3.3.5-7-amd64.iso/download",
-      "filename": "clonezilla-live-3.3.5-7-amd64.iso",
+      "download_url": "https://downloads.sourceforge.net/clonezilla/clonezilla-live-3.3.5-11-amd64.iso",
+      "filename": "clonezilla-live-3.3.5-11-amd64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://clonezilla.org/downloads.php",
-      "published": "2026-12-03T11:16:03+00:00",
+      "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://clonezilla.org/downloads/stable/data/CHECKSUMS.TXT.gpg",
+      "signature_url": "https://free.nchc.org.tw/clonezilla-live/stable/SHA512SUMS.gpg",
       "signing_key_fingerprint": "54C0821A48715DAFD61BFCAF667857D045599AFD",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x54C0821A48715DAFD61BFCAF667857D045599AFD",
       "size": null,
-      "title": "Clonezilla Live 3.3.5-7 (x86_64)",
+      "title": "Clonezilla Live 3.3.5-11 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "default",
-      "version": "3.3.5-7"
+      "version": "3.3.5-11"
     },
-    "seen": "2026-12-09T21:13:49+00:00",
-    "version": "3.3.5-7"
+    "seen": "2026-12-21T08:19:35+00:00",
+    "version": "3.3.5-11"
   },
   "debian:live-cinnamon": {
     "hash": "d63c0237199241f16cd7776ee20e2316b322814143bd5b90630c8c0b50e58e0a0d82e3c21dc37568aa4b352d2dd73767cd1ed31ccef30cb986ee5d8d36c3e541",
@@ -3210,64 +3210,64 @@
     "version": "20261217T134558Z"
   },
   "gentoo:minimal": {
-    "hash": "c785ee6454deaa93165499bd65b18a3f78c73ae0b1ffa85782174102db071ca1",
+    "hash": "6bef4fe43d80b0c05db6c120553fdb3a2e7e92814a95b53454544bfe19b01ab1",
     "release": {
       "arch": "x86_64",
-      "checksum": "c785ee6454deaa93165499bd65b18a3f78c73ae0b1ffa85782174102db071ca1",
+      "checksum": "6bef4fe43d80b0c05db6c120553fdb3a2e7e92814a95b53454544bfe19b01ab1",
       "checksum_algo": "sha256",
       "distro": "gentoo",
-      "download_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso",
-      "filename": "install-amd64-minimal-20261217T134558Z.iso",
+      "download_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso",
+      "filename": "install-amd64-minimal-20261220T170102Z.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.gentoo.org/downloads/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261217T134558Z.iso.sha256",
+      "signature_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-install-amd64-minimal/install-amd64-minimal-20261220T170102Z.iso.sha256",
       "signing_key_fingerprint": "13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "size": null,
-      "title": "Gentoo Minimal Install CD 20261217T134558Z (x86_64)",
+      "title": "Gentoo Minimal Install CD 20261220T170102Z (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "20261217T134558Z"
+      "version": "20261220T170102Z"
     },
-    "seen": "2026-12-18T12:56:07+00:00",
-    "version": "20261217T134558Z"
+    "seen": "2026-12-21T08:19:42+00:00",
+    "version": "20261220T170102Z"
   },
   "gentoo:minimal:aarch64": {
-    "hash": "e33b868c76d083ec07dafc6fbebeafec2c3b4e1846686c911b1e6727141f1ffb",
+    "hash": "b37e7a111466c8890823f989efa7471bec1c667d4ce572978c0e961613758b74",
     "release": {
       "arch": "aarch64",
-      "checksum": "e33b868c76d083ec07dafc6fbebeafec2c3b4e1846686c911b1e6727141f1ffb",
+      "checksum": "b37e7a111466c8890823f989efa7471bec1c667d4ce572978c0e961613758b74",
       "checksum_algo": "sha256",
       "distro": "gentoo",
-      "download_url": "https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261213T224835Z.iso",
-      "filename": "install-arm64-minimal-20261213T224835Z.iso",
+      "download_url": "https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261220T234601Z.iso",
+      "filename": "install-arm64-minimal-20261220T234601Z.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.gentoo.org/downloads/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261213T224835Z.iso.sha256",
+      "signature_url": "https://distfiles.gentoo.org/releases/arm64/autobuilds/current-install-arm64-minimal/install-arm64-minimal-20261220T234601Z.iso.sha256",
       "signing_key_fingerprint": "13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "size": null,
-      "title": "Gentoo Minimal Install CD 20261213T224835Z (aarch64)",
+      "title": "Gentoo Minimal Install CD 20261220T234601Z (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "20261213T224835Z"
+      "version": "20261220T234601Z"
     },
-    "seen": "2026-12-15T02:01:22+00:00",
-    "version": "20261213T224835Z"
+    "seen": "2026-12-21T08:19:42+00:00",
+    "version": "20261220T234601Z"
   },
   "gentoo:minimal:hppa": {
     "hash": "d5a125fca449a68a0dbc43485e288ca9504364ef96fb2621dcbe395868549fd4",
@@ -5010,10 +5010,10 @@
     "version": "16.1-60.2"
   },
   "opensuse:microos-dvd": {
-    "hash": "75585c8a29ea6808ba1a0bd6b5d3b109fb7575049576827252a3ffad2a4f5f11",
+    "hash": "4ce6fc8ca3fcd850c5d7148f74ef9d0962490a40149c0891c022c1f4e20f1224",
     "release": {
       "arch": "x86_64",
-      "checksum": "75585c8a29ea6808ba1a0bd6b5d3b109fb7575049576827252a3ffad2a4f5f11",
+      "checksum": "4ce6fc8ca3fcd850c5d7148f74ef9d0962490a40149c0891c022c1f4e20f1224",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso",
@@ -5028,16 +5028,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE MicroOS DVD Snapshot20261218 (x86_64)",
+      "title": "openSUSE MicroOS DVD Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "microos-dvd",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:39+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:44+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:microos-dvd:aarch64": {
     "hash": "ee94ecef66ecacebb5ba8126e5816d1a25fa08bb462106e6acb2d666ab6ab533",
@@ -5070,34 +5070,34 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-dvd": {
-    "hash": "dd18001021e966edc133d1a05c3a6a260ee939237f9064375ee0829d873722ff",
+    "hash": "7f7f9b957fcf782e424f8577db23d80053df04a524e32d8bd9c4d99743a2076f",
     "release": {
       "arch": "x86_64",
-      "checksum": "dd18001021e966edc133d1a05c3a6a260ee939237f9064375ee0829d873722ff",
+      "checksum": "7f7f9b957fcf782e424f8577db23d80053df04a524e32d8bd9c4d99743a2076f",
       "checksum_algo": "sha256",
       "distro": "opensuse",
-      "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
-      "filename": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso",
-      "info_hash": "b5a9da0b15424b6a1495abce2159bbf9cb2f5068",
-      "magnet_uri": "magnet:?xt=urn:btih:b5a9da0b15424b6a1495abce2159bbf9cb2f5068&dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
+      "filename": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso",
+      "info_hash": "8d531d720aff700316e97551c77aaaa139f4cfee",
+      "magnet_uri": "magnet:?xt=urn:btih:8d531d720aff700316e97551c77aaaa139f4cfee&dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso.sha256.asc",
+      "signature_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso.sha256.asc",
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed DVD Snapshot20261218 (x86_64)",
+      "title": "openSUSE Tumbleweed DVD Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": 22910,
-      "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261218-Media.iso.torrent",
+      "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261219-Media.iso.torrent",
       "variant": "tumbleweed-dvd",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:35+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:41+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:tumbleweed-dvd:aarch64": {
     "hash": "682750d5c30ee058c5abc03940d86a4768ff9333795f04d3819adcb43e062f70",
@@ -5130,10 +5130,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-gnome-live": {
-    "hash": "5c403bc2198969fe58d0dcdcb9f6d2d902edd4e52d8946ff2f9026edc45d3124",
+    "hash": "f44d46238b585a0a01c6331e333e4930451040415ebe25c54b91e3884b00862d",
     "release": {
       "arch": "x86_64",
-      "checksum": "5c403bc2198969fe58d0dcdcb9f6d2d902edd4e52d8946ff2f9026edc45d3124",
+      "checksum": "f44d46238b585a0a01c6331e333e4930451040415ebe25c54b91e3884b00862d",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
@@ -5148,16 +5148,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261218 (x86_64)",
+      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-gnome-live",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:40+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:46+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:tumbleweed-gnome-live:aarch64": {
     "hash": "ec29f2a81c307d64e6c2c4a51f5b38e1c9d508b744824c1af1eec66e4b2b1063",
@@ -5190,10 +5190,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-kde-live": {
-    "hash": "a12920a09da6587ffc79b852d8204f4463d070ec7e9737931f0dcde2bc05eae8",
+    "hash": "c6652ad7756dcc92c5a903b69dbc2fd31b40adcd97dda8d845db5aa4d5d1b032",
     "release": {
       "arch": "x86_64",
-      "checksum": "a12920a09da6587ffc79b852d8204f4463d070ec7e9737931f0dcde2bc05eae8",
+      "checksum": "c6652ad7756dcc92c5a903b69dbc2fd31b40adcd97dda8d845db5aa4d5d1b032",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
@@ -5208,16 +5208,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed KDE Live Snapshot20261218 (x86_64)",
+      "title": "openSUSE Tumbleweed KDE Live Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-kde-live",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:41+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:47+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:tumbleweed-kde-live:aarch64": {
     "hash": "3af2903f00aa04a3e99f8a1ef81448f55f58eecd194867c2ea1f9f97c42fef8a",
@@ -5250,16 +5250,16 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-net": {
-    "hash": "efa31b0e6a8c27f847a733b9484116a0655fc82a342a81a44caf18d9253c3b27",
+    "hash": "0227861cac196c87a0cf1843a00afed1c56aea9c33fe20854937f89cbce69f86",
     "release": {
       "arch": "x86_64",
-      "checksum": "efa31b0e6a8c27f847a733b9484116a0655fc82a342a81a44caf18d9253c3b27",
+      "checksum": "0227861cac196c87a0cf1843a00afed1c56aea9c33fe20854937f89cbce69f86",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
       "filename": "openSUSE-Tumbleweed-NET-x86_64-Current.iso",
-      "info_hash": "934213686f668583615d9433f6378e0c8a6be820",
-      "magnet_uri": "magnet:?xt=urn:btih:934213686f668583615d9433f6378e0c8a6be820&dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261218-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "info_hash": "0c50e60aea7d6c3ff611a8f06b90fc5c7b9129ef",
+      "magnet_uri": "magnet:?xt=urn:btih:0c50e60aea7d6c3ff611a8f06b90fc5c7b9129ef&dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261219-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
@@ -5268,16 +5268,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed NET Snapshot20261218 (x86_64)",
+      "title": "openSUSE Tumbleweed NET Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": 2628,
       "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent",
       "variant": "tumbleweed-net",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:37+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:43+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:tumbleweed-net:aarch64": {
     "hash": "97cb77622a1ac45ba09b4beeeb8bc9c0d7a2f846d10a5a17b297d01fed7c0625",
@@ -5310,10 +5310,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-rescue-cd": {
-    "hash": "ce18760c813076fbf91c98e66177bac816a2b0c10b6aeeda82ba859ecbf277dc",
+    "hash": "3d18539d1e0571398a6cb7c18bdc47e61345f8fbb2c0c62e35f5bea8fd4773e7",
     "release": {
       "arch": "x86_64",
-      "checksum": "ce18760c813076fbf91c98e66177bac816a2b0c10b6aeeda82ba859ecbf277dc",
+      "checksum": "3d18539d1e0571398a6cb7c18bdc47e61345f8fbb2c0c62e35f5bea8fd4773e7",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
@@ -5328,16 +5328,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261218 (x86_64)",
+      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-rescue-cd",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:43+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:49+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:tumbleweed-rescue-cd:aarch64": {
     "hash": "299d97d51728d12b373d8232e4cb9751234df189bb6c34a1c710dcd6aeafd85e",
@@ -5370,10 +5370,10 @@
     "version": "Snapshot20261216"
   },
   "opensuse:tumbleweed-xfce-live": {
-    "hash": "6d26a5665429a726e2798b68f51689a4dd90a28dcc588030b02aa563ee751623",
+    "hash": "5dde4f6a6ec3c72f9b75dfa02214e266e189107433bb1741a05f0349a3bce088",
     "release": {
       "arch": "x86_64",
-      "checksum": "6d26a5665429a726e2798b68f51689a4dd90a28dcc588030b02aa563ee751623",
+      "checksum": "5dde4f6a6ec3c72f9b75dfa02214e266e189107433bb1741a05f0349a3bce088",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
@@ -5388,16 +5388,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261218 (x86_64)",
+      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261219 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-xfce-live",
-      "version": "Snapshot20261218"
+      "version": "Snapshot20261219"
     },
-    "seen": "2026-12-20T12:28:42+00:00",
-    "version": "Snapshot20261218"
+    "seen": "2026-12-21T08:16:48+00:00",
+    "version": "Snapshot20261219"
   },
   "opensuse:tumbleweed-xfce-live:aarch64": {
     "hash": "ad57f6b74a53fe86033a0b3d0f814d6fe129d6543049c111b7059216b0272b2a",
