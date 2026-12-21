@@ -235,6 +235,28 @@ def _validate_version_page(distro: str, variant: str, params: dict) -> None:
         )
 
 
+def _validate_download_url(distro: str, variant: str, strategy: str, params: dict) -> None:
+    """`download_url` links the ISO on a different host from the listing that names it (Clonezilla).
+
+    Only `directory_index` reads it: every other strategy already takes its link from the listing or
+    from a fixed `url`, so here it would be dead config that reads as if it decided the link. And a
+    template that names no release links the same file forever, however the listing moves.
+    """
+    link = params.get("download_url")
+    if link is None:
+        return
+    if strategy != "directory_index":
+        raise ConfigError(
+            f"{distro}:{variant}: `download_url` needs `strategy: directory_index`; "
+            f"{strategy} finds its own link"
+        )
+    if not any(field in str(link) for field in ("{filename}", "{stem}", "{version}")):
+        raise ConfigError(
+            f"{distro}:{variant}: `download_url` links one release forever without a "
+            f"`{{filename}}`, `{{stem}}` or `{{version}}`; got {link!r}"
+        )
+
+
 def _validate_signing_surface(distro: str, variant: str, params: dict) -> None:
     """A `signing_key` with nothing to verify is a lie the feed tells about itself.
 
@@ -444,6 +466,7 @@ def load(path: Path, known_strategies: set[str]) -> tuple[dict, list[Source]]:
             _validate_token(distro, name, params)
             _validate_channel(distro, name, params)
             _validate_version_page(distro, name, params)
+            _validate_download_url(distro, name, strategy, params)
             _validate_signing_surface(distro, name, params)
 
             if arches is not None:

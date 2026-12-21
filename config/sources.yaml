@@ -1122,7 +1122,7 @@ distros:
       match: '\.iso$'
       group: '^aurora-(?:(.+)-)?stable(?:-webui)?-x86_64\.iso$'
 
-  # --------------------------------------------------------------- sourceforge (8)
+  # --------------------------------------------------------------- sourceforge (7)
   # Every RSS <item> appears TWICE, and <title> is a CDATA full path, not a filename.
 
   mx:
@@ -1286,33 +1286,6 @@ distros:
     discover:
       match: '\.iso$'
       group: 'openmediavault_[0-9.-]+-amd64-([a-z]+)\.iso$'
-
-  # Clonezilla Live -- disk imaging. SourceForge project `clonezilla`, stable channel. The
-  # `alternative` channel uses date+codename names (20260525-resolute) that out-sort the
-  # dotted stable versions, so `path` pins stable and `match` requires the dotted shape.
-  # Checksums are NOT on SourceForge -- they live off-host at a fixed clonezilla.org path, so
-  # `sums`/`sig` are absolute URLs used verbatim. CHECKSUMS.TXT is multi-section (MD5/SHA256/
-  # SHA512); `checksums.parse` keeps the strongest per name. Detached CHECKSUMS.TXT.gpg (the
-  # DRBL project key) -> covers: checksums. One amd64 edition, so the group catches a future one.
-  clonezilla:
-    strategy: sourceforge
-    page_url: "https://clonezilla.org/downloads.php"
-    params:
-      project: "clonezilla"
-      path: "/clonezilla_live_stable"
-      sums: "https://clonezilla.org/downloads/stable/data/CHECKSUMS.TXT"
-      sig: "https://clonezilla.org/downloads/stable/data/CHECKSUMS.TXT.gpg"
-      version_pattern: 'clonezilla-live-([0-9.-]+)-amd64\.iso$'
-      ignore: ['\.zip$', 'i686', 'i386']
-      signing_key:
-        url: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x54C0821A48715DAFD61BFCAF667857D045599AFD
-        fingerprint: 54C0821A48715DAFD61BFCAF667857D045599AFD
-        covers: checksums
-    variants:
-      default: {label: "Clonezilla Live", params: {match: '/clonezilla-live-[0-9.-]+-amd64\.iso$'}}
-    discover:
-      match: '\.iso$'
-      group: 'clonezilla-live-[0-9.-]+-amd64-([a-z]+)\.iso$'
 
   # ----------------------------------------------------------- github_releases (2)
   # GitHub *assets*. The ublue projects are NOT here; they only borrow a version tag.
@@ -1493,6 +1466,40 @@ distros:
     discover:
       match: '\.iso$'
       group: '^GhostBSD-[0-9.]+[-.]R[0-9.]+(?:p[0-9]+)?-([A-Za-z]+)\.iso$'
+
+  # Clonezilla Live -- disk imaging. Listed at NCHC, the developers' own server: `stable/` holds
+  # one release with its checksums and signature, so they cannot name different releases. (The
+  # pinned DRBL key's user IDs are drbl@clonezilla.org and drbl@nchc.org.tw.) It replaced two
+  # hosts that could and did disagree:
+  # * SourceForge's `clonezilla_live_stable/` is not the stable release. Upstream usually moves a
+  #   folder there from `clonezilla_live_testing/`, and 3.3.5-11 (2026-12-17) stayed behind.
+  # * clonezilla.org serves the same signed files, but often not to GitHub runners: its CDN answers
+  #   403 (#38, #39, #42, #64), and was unreachable from them on 2026-12-17 and 12-19.
+  clonezilla:
+    strategy: directory_index
+    page_url: "https://clonezilla.org/downloads.php"
+    params:
+      index: "https://free.nchc.org.tw/clonezilla-live/stable/"
+      # The link behind upstream's own Download button. SourceForge finds the file by name in
+      # whichever folder holds it, and keeps it after NCHC moves on to the next release.
+      download_url: "https://downloads.sourceforge.net/clonezilla/{filename}"
+      # Not CHECKSUMS.TXT: it also lists BLAKE2, 128 hex like sha512, so only the order of its
+      # sections would decide which one is published as sha512 (Gentoo's DIGESTS trap).
+      sums: "SHA512SUMS"
+      sig: "SHA512SUMS.gpg"
+      match: '^clonezilla-live-[0-9.-]+-amd64\.iso$'
+      version_pattern: 'clonezilla-live-([0-9.-]+)-amd64\.iso$'
+      ignore: ['\.zip$']
+      signing_key:
+        url: https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x54C0821A48715DAFD61BFCAF667857D045599AFD
+        fingerprint: 54C0821A48715DAFD61BFCAF667857D045599AFD
+        covers: checksums
+    variants:
+      default: {label: "Clonezilla Live"}
+    discover:
+      # One amd64 edition, so the group yields nothing today and would catch a future one.
+      match: '\.iso$'
+      group: '^clonezilla-live-[0-9.-]+-amd64-([a-z]+)\.iso$'
 
   xcp-ng:
     strategy: directory_index

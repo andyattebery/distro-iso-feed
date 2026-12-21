@@ -47,9 +47,10 @@ from .strategies.torrent import TorrentMissing, attach_torrent
 # Params that name *what gets fetched*. A release literal here freezes the source.
 # `version_pattern` is excluded on purpose: EndeavourOS's `(\d{4}\.\d{2}\.\d{2})`
 # and Batocera's `([0-9.]+-\d{8})` are token *extractors*, not locations. `torrent`
-# is a fetched artifact location like `url`; `torrent_sums` parallels `sums` (a
-# checksum file, not the artifact) and is not audited, same as `sums`.
-LOCATION_PARAMS = ("url", "index", "path", "match", "torrent")
+# is a fetched artifact location like `url`, and `download_url` is the one the feed links;
+# `torrent_sums` parallels `sums` (a checksum file, not the artifact) and is not audited,
+# same as `sums`.
+LOCATION_PARAMS = ("url", "index", "path", "match", "torrent", "download_url")
 
 # A release-shaped literal: `24.04`, `13.5`, `antiX-26`.
 #

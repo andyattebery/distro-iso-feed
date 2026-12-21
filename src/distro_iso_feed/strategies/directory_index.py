@@ -1,6 +1,6 @@
 """Autoindex-backed sources: the largest family.
 
-Four capabilities §7 never mentions, all forced by real upstreams:
+Five capabilities §7 never mentions, all forced by real upstreams:
 
 * a **version-dir listing** (FreeBSD, Leap, Batocera, Ubuntu, Mint)
 * an **announced release** instead (`version_page`, Parrot): the release the project's own
@@ -8,6 +8,8 @@ Four capabilities §7 never mentions, all forced by real upstreams:
 * a **templated `sums`** -- FreeBSD's is ``CHECKSUM.SHA256-FreeBSD-{version}-RELEASE-amd64``
 * **torrent-only artifacts** -- Kali's `live` images are in its signed `SHA256SUMS`
   but 404 as direct downloads; the index offers only the `.torrent`
+* a **download link on another host** (`download_url`, Clonezilla): the listing host holds only the
+  current release, with its checksums and signature, and the other keeps the ISO after that
 """
 
 from __future__ import annotations
@@ -30,7 +32,7 @@ from ..select import (
 from ..tokens import from_filename
 from .base import Strategy
 from .build import build_release, choose_artifact
-from .integrity import fetch_integrity
+from .integrity import _expand, fetch_integrity
 from .torrent import resolve_torrent_only
 
 # What counts as a release's artifact when deciding whether a dir was really skipped. Deliberately
@@ -229,6 +231,16 @@ class DirectoryIndex(Strategy):
         if not version:
             return None
 
+        download_url = urljoin(index, filename)
+        if template := params.get("download_url"):
+            # Another host, so the listing has not shown that the file is there: ask. None keeps the
+            # old entry, whose link still works, and the trace says whether the link was dead or the
+            # host was sick. Before the checksum fetch, never after: `run_refresh._missing_proof`
+            # reads a resolve's last fetch as the checksum file.
+            download_url = _expand(template, filename=filename, version=version)
+            if not client.serves(download_url):
+                return None
+
         # `sums` templating usually wants the version-DIR name (FreeBSD's
         # `CHECKSUM.SHA256-FreeBSD-{version}-RELEASE-amd64`). OPNsense inverts this: the
         # `26.7/` dir holds `OPNsense-26.7.r1-…`, so its checksums file is named from the
@@ -248,7 +260,7 @@ class DirectoryIndex(Strategy):
             variant,
             version,
             filename=filename,
-            download_url=urljoin(index, filename),
+            download_url=download_url,
             params=params,
             checksum=checksum,
             checksum_algo=algo,

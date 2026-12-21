@@ -150,6 +150,10 @@ class Report:
     failures: list[Failure] = field(default_factory=list)
     pins: list[Pin] = field(default_factory=list)
     signing_key_failures: list[SigningFailure] = field(default_factory=list)
+    # Keys that resolved while something the config names could not be checked: a torrent or key
+    # that timed out, a signature gpg could not read, a host refusing the runner. That is no
+    # evidence of a problem, so nothing opens, and none of a fix, so nothing closes.
+    unchecked: list[str] = field(default_factory=list)
 
     def to_json(self) -> dict:
         return asdict(self)
@@ -424,7 +428,10 @@ def plan_escalation(report: dict, open_issues: list[dict]) -> dict:
     """Decide the gate, purely. Returns `{exit_code, to_open, to_close, mass_outage}`.
 
     - `to_open`: `{label, title, body}` for each currently-broken thing with no open issue yet.
-    - `to_close`: `{number, title}` for each open `refresh-*` issue whose thing recovered this run.
+    - `to_close`: `{number, title}` for each open `refresh-*` issue whose thing recovered this run:
+      its key was checked and passed. Dropping out of `desired` is not enough. A timeout checked
+      nothing (#70 closed on one and came back as #71), and a mass outage reports the same failure
+      under another title (#49-52).
     - `exit_code`: 1 iff there is an *acute* regression this run (a structural resolve regression or
       a signing-key failure). Pins open a ticket but never fail the job. The exit is authoritative
       and independent of whether the issue API calls succeed.
@@ -477,6 +484,11 @@ def plan_escalation(report: dict, open_issues: list[dict]) -> dict:
     for p in pins:
         desired[f"refresh pin: {p['key']}"] = (LABEL_PIN, _pin_body(p))
 
+    unresolved = {f["key"] for f in report.get("failures", [])} | set(report.get("unchecked", []))
+    unverified = unresolved | {s["key"] for s in signing}
+    still_broken = {f"refresh failure: {key}" for key in unresolved}
+    still_broken |= {f"refresh signing-key: {key}" for key in unverified}
+
     ours = {LABEL_RESOLVE, LABEL_SIGNING, LABEL_PIN, LABEL_MASS}
     open_by_title = {
         i["title"]: i
@@ -492,7 +504,7 @@ def plan_escalation(report: dict, open_issues: list[dict]) -> dict:
     to_close = [
         {"number": i["number"], "title": title}
         for title, i in open_by_title.items()
-        if title not in desired
+        if title not in desired and title not in still_broken
     ]
     return {
         "exit_code": 1 if (regressions or signing) else 0,

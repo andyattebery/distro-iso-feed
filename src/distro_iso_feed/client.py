@@ -5,7 +5,8 @@ Two rules from the spec that are easy to get wrong:
 * A ``304`` is an optimization, never the changed/unchanged verdict (§11). This
   client returns bodies and hashes; `state.py` decides what changed.
 * Detection never fetches the artifact. No ISO is downloaded, and no ``HEAD`` is
-  issued just to fill in an optional enclosure ``length``.
+  issued just to fill in an optional enclosure ``length``. `serves` is the one ``HEAD`` of an
+  artifact, and it answers a different question: does a link the listing never showed us work?
 
 Two more, learned the hard way from a night when cdimage.debian.org read-timed out for 18
 minutes and the run re-asked it 35 times (~100% of the run blocked on one sick host):
@@ -119,27 +120,46 @@ class Client:
 
         `probe` marks a URL expected to miss, so its 4xx does not bury a real one in the log.
         """
+        r = self._request("GET", url, headers=headers, probe=probe)
+        if r is None:
+            return None
+        self.last = Response(str(r.url), r.status_code, r.content)
+        return self.last
+
+    def serves(self, url: str) -> bool:
+        """Does this link answer? For a `download_url` on a host the listing says nothing about.
+
+        A HEAD, so the ISO is never downloaded, through the same retries, budget and trace as
+        `get`: a 404 and a timeout must classify as they do for any other fetch. `exists` records
+        neither, which is fine for a probe that is expected to miss and wrong here.
+        """
+        return self._request("HEAD", url) is not None
+
+    def _request(
+        self, method: str, url: str, headers: dict[str, str] | None = None, probe: bool = False
+    ) -> httpx.Response | None:
+        """One fetch: retried, budgeted, and recorded in `trace`. None if it never succeeded."""
         host = urlsplit(url).netloc
         if self._host_failures[host] >= self.host_budget:
             # This host already burned its budget on transient failures. Skip without asking:
             # the trace entry keeps it classified TRANSIENT, so callers leave entries untouched
             # and retry tomorrow rather than escalating.
             self.trace.append((url, BUDGET_EXHAUSTED))
-            log.info("GET %s skipped: %s over its failure budget this run", url, host)
+            log.info("%s %s skipped: %s over its failure budget this run", method, url, host)
             return None
 
         for attempt in range(self.retries):
             try:
-                r = self._http.get(url, headers=headers)
+                r = self._http.request(method, url, headers=headers)
             except httpx.HTTPError as exc:
-                log.warning("GET %s failed: %s", url, exc)
+                log.warning("%s %s failed: %s", method, url, exc)
                 self.trace.append((url, type(exc).__name__))  # network error -> transient
                 self._wait(attempt, None)
                 continue
 
             self.trace.append((url, r.status_code))
             if r.status_code in RETRY_STATUS:
-                log.warning("GET %s -> %s", url, r.status_code)
+                log.warning("%s %s -> %s", method, url, r.status_code)
                 self._wait(attempt, r.headers.get("Retry-After"))
                 continue
 
@@ -148,11 +168,10 @@ class Client:
                 # against the budget: that says one file is missing, not that the host is sick,
                 # and charging it would skip a perfectly healthy mirror.
                 level = logging.DEBUG if probe else logging.INFO
-                log.log(level, "GET %s -> %s", url, r.status_code)
+                log.log(level, "%s %s -> %s", method, url, r.status_code)
                 return None
 
-            self.last = Response(str(r.url), r.status_code, r.content)
-            return self.last
+            return r
 
         # Every attempt failed transiently (network error, or a retry-status that never cleared).
         self._host_failures[host] += 1

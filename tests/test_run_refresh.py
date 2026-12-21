@@ -11,6 +11,8 @@ from __future__ import annotations
 import json
 from dataclasses import replace
 
+import pytest
+
 from conftest import FakeClient, autoindex_html
 from distro_iso_feed import escalate, run_gate, run_refresh
 from distro_iso_feed.audit import Reason
@@ -206,6 +208,56 @@ def test_gate_closes_a_recovered_issue_on_a_clean_run():
     )
     assert plan["exit_code"] == 0
     assert [c["number"] for c in plan["to_close"]] == [7]  # ours recovered; the unrelated one untouched
+
+
+def _open(number: int, title: str, label: str) -> dict:
+    return {"number": number, "title": title, "labels": [{"name": label}]}
+
+
+def test_gate_keeps_an_issue_open_when_its_key_only_timed_out():
+    """#70: clonezilla.org was unreachable on 2026-12-19, so the gate closed it as "Resolved" and
+    the same problem came back a day later as #71. A timeout says nothing about a fix."""
+    report = _report(
+        total=1,
+        failures=[Failure("x:y", "timeout", "transient", "unreachable", regression=True)],
+    )
+    plan = plan_escalation(report, [_open(70, "refresh failure: x:y", "refresh-failure")])
+    assert plan == {"exit_code": 0, "to_open": [], "to_close": [], "mass_outage": False}
+
+
+def test_gate_keeps_each_issue_open_when_a_mass_outage_takes_over():
+    """#49-52: three more sources failed and tipped 4 into 7, so all four closed as "Resolved" and
+    were filed again the next day. Collapsing changes how a failure is reported, not that it is."""
+    fails = [
+        Failure(f"d{i}:v", "none matched", "structural", "none-matched", regression=True)
+        for i in range(7)
+    ]
+    signing = [
+        SigningFailure(f"s{i}:v", "no signature", "unsigned", pinned_fpr="A" * 40) for i in range(7)
+    ]
+    plan = plan_escalation(
+        _report(total=20, failures=fails, signing_key_failures=signing),
+        [
+            _open(49, "refresh failure: d0:v", "refresh-failure"),
+            _open(50, "refresh signing-key: s0:v", "refresh-signing-key"),
+            _open(51, "refresh failure: fixed:v", "refresh-failure"),
+        ],
+    )
+    assert [c["number"] for c in plan["to_close"]] == [51]  # only the one that really recovered
+    assert plan["mass_outage"] is True and len(plan["to_open"]) == 2
+
+
+def test_gate_closes_a_resolve_issue_once_only_the_signature_fails():
+    """The file arrived, so that issue is over; what is wrong now has its own."""
+    plan = plan_escalation(
+        _report(
+            total=1,
+            signing_key_failures=[SigningFailure("x:y", "no signature", "unsigned", pinned_fpr="A" * 40)],
+        ),
+        [_open(7, "refresh failure: x:y", "refresh-failure")],
+    )
+    assert [c["number"] for c in plan["to_close"]] == [7]
+    assert [i["title"] for i in plan["to_open"]] == ["refresh signing-key: x:y"]
 
 
 def test_gate_does_not_reopen_an_already_open_issue():
@@ -704,6 +756,73 @@ def test_a_timed_out_torrent_stays_quiet(tmp_path, monkeypatch):
     assert plan["exit_code"] == 0 and plan["to_open"] == []
 
 
+LINK = 'download_url: "https://dl.example/{filename}"'
+LINK_URL = f"https://dl.example/{SIDE_ISO}"
+
+
+def test_a_download_url_is_what_the_feed_links(tmp_path, monkeypatch):
+    """Clonezilla: listed and verified on one host, downloaded from another."""
+    data, _, rec = _sidecar_run(
+        tmp_path, monkeypatch, params=[*SUMS, LINK], pages={**GOOD_SUMS, LINK_URL: ""}
+    )
+    assert rec.version == "2.0" and rec.release.download_url == LINK_URL
+    assert rec.release.checksum == SIDE_SHA  # still read beside the listing
+    assert data["failures"] == []
+
+
+def test_a_dead_download_url_keeps_the_entry_and_names_the_link(tmp_path, monkeypatch):
+    """The listing shows nothing about another host. A release nobody can download is not published:
+    the old entry still works, and the issue names the link rather than the listing."""
+    data, plan, rec = _sidecar_run(
+        tmp_path, monkeypatch, params=[*SUMS, LINK], pages=GOOD_SUMS
+    )
+    assert rec.version == "1.0"
+    [f] = data["failures"]
+    assert f["failure_class"] == "structural"
+    assert (f["endpoint"], f["status"]) == (LINK_URL, 404)
+    assert [i["title"] for i in plan["to_open"]] == ["refresh failure: thing:iso"]
+
+
+def test_a_download_url_that_timed_out_stays_quiet(tmp_path, monkeypatch):
+    data, plan, rec = _sidecar_run(
+        tmp_path, monkeypatch, params=[*SUMS, LINK], pages=GOOD_SUMS, fail={LINK_URL: "ReadTimeout"}
+    )
+    assert rec.version == "1.0"
+    assert data["failures"][0]["failure_class"] == "transient"
+    assert plan["exit_code"] == 0 and plan["to_open"] == []
+
+
+def test_a_missing_checksum_is_still_the_file_named_beside_a_download_url(tmp_path, monkeypatch):
+    """`_missing_proof` reads the resolve's last fetch as the checksum file. Checking the link after
+    it would report a working link as the file that did not arrive."""
+    data, _, _ = _sidecar_run(
+        tmp_path, monkeypatch, params=[*SUMS, LINK], pages={LINK_URL: ""}
+    )
+    [f] = data["failures"]
+    assert f["cause"] == escalate.CAUSE_SIDECAR_MISSING
+    assert (f["endpoint"], f["status"]) == (f"{SIDE_IDX}{SIDE_ISO}.sha256", 404)
+
+
+@pytest.mark.parametrize("param", ["torrent", "sig"])
+def test_a_timed_out_file_leaves_its_issue_open(tmp_path, monkeypatch, param):
+    """Quiet is not resolved. The file its issue is about was never seen this run, so closing on it
+    would file the same issue again tomorrow."""
+    data, _, _ = _sidecar_run(
+        tmp_path, monkeypatch, pages=GOOD_SUMS,
+        params=[*SUMS, f'{param}: "{{filename}}.{param}"'],
+        fail={f"{SIDE_IDX}{SIDE_ISO}.{param}": "ReadTimeout"},
+    )  # fmt: skip
+    plan = plan_escalation(data, [_open(9, "refresh failure: thing:iso", "refresh-failure")])
+    assert plan == {"exit_code": 0, "to_open": [], "to_close": [], "mass_outage": False}
+
+
+def test_a_file_that_arrives_on_a_retry_was_checked():
+    """The trace keeps every attempt, so one that lands second must not hold an issue open."""
+    assert not run_refresh._timed_out([("https://x/a", "ReadTimeout"), ("https://x/a", 200)])
+    assert not run_refresh._timed_out([("https://x/a", 404)])
+    assert run_refresh._timed_out([("https://x/a", 200), ("https://x/b", 503)])
+
+
 def test_an_unpinned_signature_that_404s_fails(tmp_path, monkeypatch):
     """MX: `sig` with no pin, so nothing ever fetched the URL the feed publishes."""
     params = [*SUMS, 'sig: "{filename}.sig"']
@@ -1008,6 +1127,30 @@ def test_a_deferred_check_of_the_same_release_keeps_its_pin(tmp_path, monkeypatc
     data, state = _run(tmp_path, monkeypatch, client, DEFERRED)
     assert state.records["parrot:home"].release.signing_key_fingerprint == PIN
     assert data["signing_key_failures"] == []  # couldn't-check stays silent
+
+
+@pytest.mark.parametrize(
+    ("verdict", "status", "fail"),
+    [
+        (DEFERRED, None, {}),  # a keyserver blip
+        (REJECTED, 403, {IDX + "signed-hashes.txt": 403}),  # the host refused the runner
+    ],
+    ids=["deferred", "refused"],
+)
+@pytest.mark.parametrize("title", ["refresh signing-key: parrot:home", "refresh failure: parrot:home"])
+def test_a_signature_nobody_checked_leaves_its_issue_open(
+    tmp_path, monkeypatch, verdict, status, fail, title
+):
+    """Neither is evidence, so neither opens an issue. Neither proves a fix, so neither closes one."""
+    iso = "Parrot-home-7.3_amd64.iso"
+    _verified_73(tmp_path / "state.json", url=IDX + iso)
+    pages = {IDX: autoindex_html([iso]), IDX + "signed-hashes.txt": f"{'c' * 128}  {iso}\n"}
+    client = FakeClient(pages, fail=fail)
+    data, _ = _run(tmp_path, monkeypatch, client, verdict, status=status)
+    label = "refresh-signing-key" if "signing" in title else "refresh-failure"
+    plan = plan_escalation(data, [_open(8, title, label)])
+    assert plan["exit_code"] == 0 and plan["to_open"] == []
+    assert plan["to_close"] == []
 
 
 def test_a_deferred_new_release_waits_silently(tmp_path, monkeypatch):

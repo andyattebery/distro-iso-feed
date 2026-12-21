@@ -563,38 +563,6 @@ def test_sourceforge_dedupes_doubled_items_and_rejects_zsync():
     assert rel.checksum == SHA256
 
 
-def test_sourceforge_absolute_foreign_sums_and_sig_url_clonezilla():
-    """Clonezilla keeps its signed CHECKSUMS.TXT off SourceForge; an absolute `sums`/`sig`
-    URL must be used verbatim, not wrapped in the SourceForge download template. The
-    multi-section file resolves to its strongest hash."""
-    iso_path = "/clonezilla_live_stable/3.3.2-31/clonezilla-live-3.3.2-31-amd64.iso"
-    feed = "https://sourceforge.net/projects/clonezilla/rss?path=/clonezilla_live_stable"
-    foreign = "https://clonezilla.org/downloads/stable/data/CHECKSUMS.TXT"
-    client = FakeClient(
-        {
-            feed: sf_rss([iso_path]),
-            foreign: f"### MD5SUMS:\n{MD5}  clonezilla-live-3.3.2-31-amd64.iso\n"
-            f"### SHA256SUMS:\n{SHA256}  clonezilla-live-3.3.2-31-amd64.iso\n",
-        }
-    )
-    rel = REGISTRY["sourceforge"]().resolve(
-        "clonezilla",
-        "default",
-        {
-            "project": "clonezilla",
-            "path": "/clonezilla_live_stable",
-            "match": r"/clonezilla-live-[0-9.-]+-amd64\.iso$",
-            "version_pattern": r"clonezilla-live-([0-9.-]+)-amd64\.iso$",
-            "sums": foreign,
-            "sig": foreign + ".gpg",
-        },
-        client,
-    )
-    assert rel.version == "3.3.2-31"
-    assert rel.checksum == SHA256  # off-host file fetched verbatim; sha256 beats the co-listed md5
-    assert rel.signature_url == foreign + ".gpg"  # absolute, not SourceForge-wrapped
-
-
 def test_sourceforge_token_from_filename_not_directory_cachyos():
     """dir says 250626, file says 260426. The filename is authoritative."""
     paths = ["/gui-installer/handheld/250626/cachyos-handheld-linux-260426.iso"]

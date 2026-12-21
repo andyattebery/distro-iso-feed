@@ -821,6 +821,41 @@ def test_ghostbsd_config_and_resolve_bare_iso_bsd_sidecar_no_signature():
     assert r.verify == "checksum"  # no GPG signature published
 
 
+CLONEZILLA_DIR = "https://free.nchc.org.tw/clonezilla-live/stable/"
+CLONEZILLA_ISO = "clonezilla-live-3.3.5-11-amd64.iso"
+CLONEZILLA_ZIP = "clonezilla-live-3.3.5-11-amd64.zip"
+CLONEZILLA_LINK = f"https://downloads.sourceforge.net/clonezilla/{CLONEZILLA_ISO}"
+CLONEZILLA_PAGES = {
+    CLONEZILLA_DIR: autoindex_html(
+        ["CHECKSUMS.TXT", "CHECKSUMS.TXT.gpg", "SHA512SUMS", "SHA512SUMS.gpg", CLONEZILLA_ISO, CLONEZILLA_ZIP]
+    ),
+    # BLAKE2 is 128 hex too, so this file is one reordering away from being read as sha512.
+    CLONEZILLA_DIR + "CHECKSUMS.TXT": f"### B2SUMS:\n{'b' * 128}  {CLONEZILLA_ISO}\n"
+    f"### SHA512SUMS:\n{'a' * 128}  {CLONEZILLA_ISO}\n",
+    CLONEZILLA_DIR + "SHA512SUMS": f"{'a' * 128}  {CLONEZILLA_ISO}\n{'c' * 128}  {CLONEZILLA_ZIP}\n",
+}
+
+
+def test_clonezilla_is_verified_beside_its_listing_and_linked_on_sourceforge():
+    """#70, #71: 3.3.5-11 was stable for days while SourceForge's `clonezilla_live_stable/` still
+    ended at 3.3.5-7, because upstream never moved the folder there. The listing now comes from the
+    directory that also holds the checksums, so the two cannot name different releases."""
+    v = _variants("clonezilla")["clonezilla:default"]
+    client = FakeClient({**CLONEZILLA_PAGES, CLONEZILLA_LINK: ""})
+    rel = REGISTRY[v.strategy]().resolve("clonezilla", v.name, dict(v.params), client)
+    assert (rel.version, rel.filename) == ("3.3.5-11", CLONEZILLA_ISO)
+    assert (rel.checksum_algo, rel.checksum) == ("sha512", "a" * 128)
+    assert rel.signature_url == CLONEZILLA_DIR + "SHA512SUMS.gpg"
+    assert rel.download_url == CLONEZILLA_LINK
+
+
+def test_clonezilla_without_a_sourceforge_file_is_not_a_release():
+    v = _variants("clonezilla")["clonezilla:default"]
+    client = FakeClient(CLONEZILLA_PAGES)  # the link is unmapped -> 404
+    assert REGISTRY[v.strategy]().resolve("clonezilla", v.name, dict(v.params), client) is None
+    assert (CLONEZILLA_LINK, 404) in client.trace
+
+
 def test_xcp_ng_resolves_the_dot2_refresh_not_the_older_decoy():
     """The review bug: with a single-group version_pattern the clean `…20250606` parses as a higher
     Version tier than `…20250606.2` and the STALE ISO wins. The shipped two-group pattern picks .2."""

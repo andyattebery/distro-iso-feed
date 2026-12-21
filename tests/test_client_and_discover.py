@@ -286,6 +286,39 @@ def test_non_consecutive_failures_still_exhaust_the_budget():
     assert len(calls) == before
 
 
+# ------------------------------------------------------------------- serves
+
+
+def test_serves_asks_with_head_so_no_iso_is_downloaded():
+    calls: list = []
+
+    def handler(request: httpx.Request) -> httpx.Response:
+        calls.append(request.method)
+        return httpx.Response(200, headers={"Content-Length": "526385152"})
+
+    assert _client_with(handler).serves("https://x/a.iso") is True
+    assert calls == ["HEAD"]
+
+
+def test_serves_reports_a_dead_link_as_structural_and_the_host_as_healthy():
+    c = _client_with(lambda request: httpx.Response(404), host_budget=1)
+    assert c.serves("https://x/a.iso") is False
+    assert escalate.classify_outcomes([o for _, o in c.trace]) == escalate.STRUCTURAL
+    assert c.serves("https://x/b.iso") is False
+    assert c.trace == [("https://x/a.iso", 404), ("https://x/b.iso", 404)]  # still asked
+
+
+def test_serves_reports_a_timeout_as_transient_and_charges_the_host():
+    """`exists` swallows a network error without a trace, so its caller cannot tell a sick mirror
+    from a dead link. This is what keeps a timeout from opening an issue."""
+    calls: list = []
+    c = _client_with(_timeout_handler(calls), retries=1, host_budget=1)
+    assert c.serves("https://sick/a.iso") is False
+    assert escalate.classify_outcomes([o for _, o in c.trace]) == escalate.TRANSIENT
+    assert c.serves("https://sick/b.iso") is False
+    assert calls == ["https://sick/a.iso"], "the budget is spent, so the second is not asked"
+
+
 # ------------------------------------------------------------------- get_cached
 
 

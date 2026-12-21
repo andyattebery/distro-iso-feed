@@ -31,12 +31,8 @@ def _download_url(project: str, path: str) -> str:
 
 
 def _sidecar_url(project: str, template: str, fmt: dict) -> str:
-    """A checksum/signature URL. Usually a SourceForge file derived from the artifact's
-    path, but Clonezilla keeps its signed `CHECKSUMS.TXT` off-site, so an absolute URL in
-    the config is used verbatim rather than wrapped in the SourceForge download template.
-    """
-    value = template.format(**fmt)
-    return value if value.startswith(("http://", "https://")) else _download_url(project, value)
+    """A checksum/signature URL: a SourceForge file beside the artifact, derived from its path."""
+    return _download_url(project, template.format(**fmt))
 
 
 class SourceForge(Strategy):

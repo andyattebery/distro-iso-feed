@@ -23,7 +23,14 @@ from .escalate import Failure, Pin, Report, SigningFailure
 from .gpgverify import gpg_available
 from .listers import _HREF, autoindex
 from .models import Release, Variant
-from .signing import REJECTED, VERIFIED, SigningOutcome, pinned_fingerprint, verify_signing_key
+from .signing import (
+    DEFERRED,
+    REJECTED,
+    VERIFIED,
+    SigningOutcome,
+    pinned_fingerprint,
+    verify_signing_key,
+)
 from .state import Record, State
 from .strategies import REGISTRY
 from .strategies.integrity import SumsUnavailable, expects_checksum
@@ -173,6 +180,12 @@ def diagnose(
 def _last_miss(attempt: list) -> tuple[str, int] | None:
     """The last `(url, status)` in a trace slice that came back 4xx or worse."""
     return next((e for e in reversed(attempt) if isinstance(e[1], int) and e[1] >= 400), None)
+
+
+def _timed_out(attempt: list) -> bool:
+    """Did any fetch in this trace slice end in a network failure? The last outcome per URL: the
+    trace keeps every attempt, and a file that landed on its second try did arrive."""
+    return escalate.classify_outcomes(list(dict(attempt).values())) == escalate.TRANSIENT
 
 
 def _beside(
@@ -400,6 +413,7 @@ def _write_report(
     selected_distros: set[str],
     failures: list[Failure],
     signing_failures: list[SigningFailure],
+    unchecked: list[str],
     total: int,
 ) -> None:
     """The machine-readable failure inventory the workflow's escalation gate consumes. Pins come
@@ -421,6 +435,7 @@ def _write_report(
         failures=failures,
         pins=pins,
         signing_key_failures=signing_failures,
+        unchecked=unchecked,
     )
     path.write_text(
         json.dumps(report.to_json(), indent=2, ensure_ascii=False) + "\n", encoding="utf-8"
@@ -457,6 +472,7 @@ def main(argv: list[str] | None = None) -> int:
         log.info("retired, no longer configured: %s", ", ".join(retired))
     failures: list[Failure] = []
     signing_failures: list[SigningFailure] = []
+    unchecked: set[str] = set()  # resolved, but something could not be checked (`escalate.Report`)
     changed: list[str] = []
     held: list[tuple[str, str, str, str | None]] = []  # (key, kept, not published, why)
 
@@ -559,7 +575,10 @@ def main(argv: list[str] | None = None) -> int:
             kept = None
             if signing is not None:
                 kept = _verified_to_keep(state, release, payload, signing, params["signing_key"])
+                if signing.verdict == DEFERRED:
+                    unchecked.add(variant.key)
                 if _refused_recheck(release, kept, signing):
+                    unchecked.add(variant.key)
                     log.warning(
                         "%s: %s -- %s is unchanged and gpg-verified; left as it is",
                         variant.key, signing.reason, kept.version,
@@ -598,6 +617,10 @@ def main(argv: list[str] | None = None) -> int:
                 f = _sidecar_failure(strategy, variant, params, client, release, *missing)
                 log.warning("%s: %s", variant.key, f.reason)
                 failures.append(_enrich(f, variant, state))
+
+            # A torrent or signature that timed out is skipped without a failure, and unseen.
+            if _timed_out(client.trace[attempt_mark:]):
+                unchecked.add(variant.key)
 
             if kept is not None:
                 # The record stays exactly as it is. Only a *new* release left unpublished makes
@@ -649,6 +672,7 @@ def main(argv: list[str] | None = None) -> int:
             {v.distro for v in variants},
             failures,
             signing_failures,
+            sorted(unchecked),
             len(variants),
         )
 

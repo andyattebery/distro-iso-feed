@@ -285,7 +285,10 @@ once: **feed committed, job red, issue opened.**
 - **Auto-close on recovery.** List open `refresh-failure` issues, extract their keys, and **close**
   any whose key is *not* in this run's failures (it resolved cleanly), with a comment
   "resolved as of <run>, now serving <version>". This makes the open-issue set == the currently-broken
-  set, self-maintaining.
+  set, self-maintaining. Failures of **any class** count, since a timeout is not a recovery. So does
+  the report's `unchecked` list: keys that resolved while something the config names timed out or was
+  refused. Until 2026-12-21 the gate only asked whether it would open the same title again, so a
+  timeout closed #70 and a mass outage closed #49-52, all as "Resolved".
 - **Mass-outage:** if the regression count trips the §2 threshold, open/append a single
   "multiple sources regressed" issue instead of one per key.
 - **Transient failures:** no issue, no per-source red. (They remain visible in the step summary.)

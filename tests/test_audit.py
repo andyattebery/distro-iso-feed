@@ -424,8 +424,9 @@ def test_the_real_config_pins_nothing():
         {"url": "https://api.pop-os.org/builds/24.04/intel"},
         {"match": r"/antiX-26/antiX-26_x64-full\.iso$"},
         {"index": "https://cdimage.example/13.5/"},
+        {"index": "https://x/latest/", "download_url": "https://dl.example/13.5/{filename}"},
     ],
-    ids=["pop-os", "antix", "index"],
+    ids=["pop-os", "antix", "index", "download_url"],
 )
 def test_a_release_literal_in_a_location_param_is_a_pin(params):
     assert [f.reason for f in pins(_source("d", **params))] == [Reason.PINNED]

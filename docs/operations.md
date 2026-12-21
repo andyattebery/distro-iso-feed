@@ -33,7 +33,8 @@ issues + the job's pass/fail. The classification is the whole false-alarm filter
 out, as Tails does with `sums`. If one is missing or wrong, the run fails with a `sidecar-missing`
 regression and an issue. A new release publishes anyway, and a torrent problem never holds back the ISO,
 but a release that already has its checksum keeps it, so nobody is re-notified, and a gpg-verified
-entry holds rather than take a release it cannot verify. Quiet exceptions: a
+entry holds rather than take a release it cannot verify. A dead `download_url` is stricter, because
+nobody could download that release: it is not published, and the old entry stays. Quiet exceptions: a
 transient failure, and a torrent that exists but still names the previous release, as Tumbleweed's does
 for a while. A pinned signature has this rule already, through the signing gate.
 
@@ -48,7 +49,9 @@ resolve and draw the same line: a variant that never resolved has no record to r
 are how a config mistake gets caught on its push.
 
 **Issues are the state.** There is no committed health file. An open `refresh-*` issue *is* the record
-that something is broken; the gate auto-closes it when the source recovers. The report lives in
+that something is broken; the gate auto-closes it when the source recovers. Recovered means checked
+and passed. While the key is still failing, or something it names timed out or was refused, the issue
+stays open (until 2026-12-21 a timeout closed it, so #70 came back as #71). The report lives in
 `$RUNNER_TEMP`, never committed, so a nothing-moved day still makes no commit.
 
 ## The issues, and the fix each one wants
@@ -104,8 +107,7 @@ distro nothing will, so the comment is all that is left.
   release. clonezilla.org sits on Hostinger's CDN, which refused GitHub runners for #38, #39 and
   #64, each time over the release the feed already carried. The record stays exactly as it is,
   with a `left as it is` warning in the log. A refused *new* release still escalates (#42), and
-  so does a 404. Clonezilla has no other copy to fall back to: SourceForge carries no
-  `CHECKSUMS.TXT`, and NCHC's `stable/` lags new releases.
+  so does a 404. Clonezilla left that host on 2026-12-21; the rule holds for any other.
 - **All sources failed** — the run already fails (a broken runner/network/deploy); no per-source
   issue. A partial mass-regression (> 5 sources at once) opens a single `refresh-mass-outage` issue
   instead of flooding the tracker. Signing failures collapse the same way, into one

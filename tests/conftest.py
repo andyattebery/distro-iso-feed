@@ -39,7 +39,7 @@ class FakeClient:
 
     NOT a `Client` subclass -- an independent duck-type, so anything added to the real client has
     to be mirrored here or every strategy test dies on AttributeError. Mirrored so far: the
-    per-host failure budget, `get_cached` and `last`.
+    per-host failure budget, `get_cached`, `last` and `serves`.
     """
 
     def __init__(
@@ -97,6 +97,9 @@ class FakeClient:
     ) -> str | None:
         r = self.get(url, headers=headers, probe=probe)
         return r.text if r else None
+
+    def serves(self, url: str) -> bool:
+        return self.get(url) is not None
 
     def exists(self, url: str) -> bool:
         self.requested.append(url)

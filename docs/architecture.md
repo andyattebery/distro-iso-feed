@@ -32,7 +32,7 @@ strategies are *presets*, and the real structure is a product of five orthogonal
 | **Selector** — pick the right one | `select.py` | anchored match, decoy `ignore`, prerelease reject, max-version, dedupe |
 | **Token** — where `version` comes from | `tokens.py` | filename, sidecar filename column, JSON field, atom tag |
 | **Integrity** — checksum + signature | `checksums.py` (parse), `strategies/integrity.py` (fetch), `signing.py` (GPG policy) | GNU / BSD / bare-hash; algo-by-length; aggregate vs sidecar; the `covers` dispatch |
-| **URL** — how to build `download_url` | strategies | from listing, template, `/download` redirector, fixed, JSON field |
+| **URL** — how to build `download_url` | strategies | from listing, template (`download_url`, for a link on another host), `/download` redirector, fixed, JSON field |
 
 Every seeded source is a point in that space. `strategy:` in `sources.yaml` names a
 preset over it, so **adding a distro stays a config edit**.
@@ -216,9 +216,8 @@ signature covers:
   over a small `SHA*SUMS`/`CHECKSUM`): `gpgv` the file under *only* the pinned key and confirm
   the feed's published `checksum` is inside it. This authenticates the checksum the feed
   ships — the one place the feed proves its own integrity data, not just forwards it.
-  (Clonezilla keeps its signed `CHECKSUMS.TXT` off-host on `clonezilla.org`, not SourceForge —
-  hence the absolute-URL `sums_url`/`sig_url` overrides on `fetch_integrity`, used by the
-  SourceForge and GitHub-asset strategies whose sidecars are not `urljoin`-relative.)
+  (`fetch_integrity` also takes absolute `sums_url`/`sig_url`, for the SourceForge and GitHub-asset
+  strategies, whose sidecars are not `urljoin`-relative.)
 - **`image`** (arch, tails, manjaro, endeavouros, kde-neon, antix, cachyos, proxmox,
   openmediavault, truenas — the sig signs the multi-GB ISO the build never downloads): confirm
   the signature's *issuer* is the pinned key (primary **or a subkey** — Tails signs with a
@@ -272,6 +271,12 @@ is `image` instead — the per-ISO `.asc` is checked by *issuer* (Trixie is list
 which never runs `gpgv` over the file. (`download.proxmox.com` is also the feed's one
 `http://` source: its TLS cert covers only the CDN hosts it redirects to, not the apex,
 which serves directly over http; the ISO is GPG-signed regardless.)
+
+**List and verify on one host.** Two hosts publish at different times. Clonezilla was listed on
+SourceForge and verified on clonezilla.org until upstream moved only the second to 3.3.5-11. The
+feed stayed on 3.3.5-7, and its checksum file no longer listed that release (#70, #71). Both now come
+from one directory. A *link* may live elsewhere (`download_url`), because the resolver asks whether
+it works: a dead one keeps the old entry and opens an issue.
 
 **RSS 2.0 permits one `<enclosure>` per item.** Atom permits several. That asymmetry,
 not preference, is why torrents get their own `feed/torrent.rss` instead of riding

@@ -113,6 +113,24 @@ def test_version_pattern_is_load_bearing_not_decoration():
     assert select.newest(names, r"(\d{4}\.\d{2}\.\d{2})") == "bslx-7.1.3-3-2026.07.08-x86_64.iso"
 
 
+@pytest.mark.parametrize(
+    ("older", "newer", "pattern"),
+    [
+        (
+            "clonezilla-live-3.3.5-7-amd64.iso",
+            "clonezilla-live-3.3.5-11-amd64.iso",
+            r"clonezilla-live-([0-9.-]+)-amd64\.iso$",
+        ),
+        ("proxmox-ve_9.3-9.iso", "proxmox-ve_9.3-10.iso", r"_([0-9.]+-[0-9]+)\.iso$"),
+    ],
+)
+def test_a_build_number_past_nine_is_newer(older, newer, pattern):
+    """`3.3.5-11` parses as post-release 11 of 3.3.5, and keeping only `.release` tied it with
+    `3.3.5-7`. The tie-break compares names as text, where 7 beats 11, so the older build won."""
+    assert select.newest([older, newer], pattern) == newer
+    assert select.newest([newer, older], pattern) == newer
+
+
 def test_ubuntu_lts_is_even_year_dot_04():
     assert select.is_lts("24.04")
     assert select.is_lts("26.04.1")

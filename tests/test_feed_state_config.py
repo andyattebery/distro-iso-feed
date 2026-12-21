@@ -280,6 +280,24 @@ def test_sums_list_is_a_load_error_where_it_cannot_work(tmp_path, strategy, sums
         load(p, set(REGISTRY))
 
 
+@pytest.mark.parametrize(
+    ("strategy", "link"),
+    [
+        ("sourceforge", "https://dl.example/{filename}"),  # only directory_index reads it
+        ("directory_index", "https://dl.example/thing-1.0.iso"),  # links 1.0 forever
+    ],
+)
+def test_download_url_is_a_load_error_where_it_cannot_work(tmp_path, strategy, link):
+    p = write(
+        tmp_path,
+        f"distros:\n  d:\n    strategy: {strategy}\n"
+        + NOT_ENUMERABLE
+        + f"    variants:\n      v: {{params: {{download_url: '{link}'}}}}\n",
+    )
+    with pytest.raises(ConfigError, match="download_url"):
+        load(p, set(REGISTRY))
+
+
 def test_sums_list_is_a_load_error_in_an_arch_override(tmp_path):
     p = write(
         tmp_path,

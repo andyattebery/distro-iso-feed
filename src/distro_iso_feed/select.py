@@ -83,9 +83,13 @@ def version_key(text: str, pattern: str | None = None) -> tuple:
         token = m.group(m.lastindex or 0)
 
     try:
-        return (2, Version(token.replace("_", ".")).release)
+        version = Version(token.replace("_", "."))
     except InvalidVersion:
         pass
+    else:
+        # `.release` alone drops a build number: `3.3.5-11` is post-release 11 of 3.3.5, so it tied
+        # with `3.3.5-7`, and the name tie-break in `newest` is text, where 7 beats 11.
+        return (2, version.release, version.post or 0)
 
     nums = _VERSION_TOKEN.findall(token)
     if nums:
