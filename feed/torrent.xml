@@ -4,14 +4,142 @@
   <title>Distro ISO Feed — torrents</title>
   <link href="https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/torrent.xml" rel="self" type="application/atom+xml" />
   <link href="https://github.com/andyattebery/distro-iso-feed" rel="alternate" type="text/html" />
-  <updated>2026-12-22T14:12:20+00:00</updated>
+  <updated>2026-12-23T13:56:33+00:00</updated>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net:aarch64/Snapshot20261221</id>
+    <title>openSUSE Tumbleweed NET Snapshot20261221 (aarch64)</title>
+    <updated>2026-12-23T13:56:33+00:00</updated>
+    <published>2026-12-23T13:56:33+00:00</published>
+    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
+    <link href="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2825" />
+    <category term="opensuse" label="distro" />
+    <category term="tumbleweed-net" label="variant" />
+    <summary type="text">openSUSE Tumbleweed NET Snapshot20261221 (aarch64)
+Filename: openSUSE-Tumbleweed-NET-aarch64-Current.iso
+sha256: 9493f2ab3bbc59f7ccd8e82cfc826d334b873b3d321c24d1552961ad310d3c51
+Signature: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent
+Infohash: 2bcde9a6df2471892f183860f9b2221ccbf028ce
+Magnet: magnet:?xt=urn:btih:2bcde9a6df2471892f183860f9b2221ccbf028ce&amp;dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261221-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd:aarch64/Snapshot20261221</id>
+    <title>openSUSE Tumbleweed DVD Snapshot20261221 (aarch64)</title>
+    <updated>2026-12-23T13:56:31+00:00</updated>
+    <published>2026-12-23T13:56:31+00:00</published>
+    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
+    <link href="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="20847" />
+    <category term="opensuse" label="distro" />
+    <category term="tumbleweed-dvd" label="variant" />
+    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261221 (aarch64)
+Filename: openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso
+sha256: 0a5c366e7db841b442e16ff4e02758731f3d5039abf0ae8e9241fc5b8370ec44
+Signature: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso.sha256.asc
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
+Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso.torrent
+Infohash: ead50156cb47f6367b51d171224352ea461e48a0
+Magnet: magnet:?xt=urn:btih:ead50156cb47f6367b51d171224352ea461e48a0&amp;dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/live-everything/2026.4</id>
+    <title>Kali Live (everything) 2026.4 (x86_64)</title>
+    <updated>2026-12-23T13:55:45+00:00</updated>
+    <published>2026-12-23T13:55:45+00:00</published>
+    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
+    <link href="https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-everything-amd64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="1336744" />
+    <category term="kali" label="distro" />
+    <category term="live-everything" label="variant" />
+    <summary type="text">Kali Live (everything) 2026.4 (x86_64)
+Filename: kali-linux-2026.4-live-everything-amd64.iso
+Size: 17514498048
+sha256: a41cd47a266022abd40e0b8415e3a44ef7c384c886ac260b178a2585e182a9fe
+Signature: https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Torrent: https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-everything-amd64.iso.torrent
+torrent-sha256: b7ea008b012045b5597ad8fe847f5b4b24fd2fb8601a1732d23106a12894dcfa
+Infohash: c4eb8404b06e7305fbea81bcceaf2b8ba4f59506
+Magnet: magnet:?xt=urn:btih:c4eb8404b06e7305fbea81bcceaf2b8ba4f59506&amp;dn=kali-linux-2026.4-live-everything-amd64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/installer-everything/2026.4</id>
+    <title>Kali Installer (everything) 2026.4 (x86_64)</title>
+    <updated>2026-12-23T13:55:45+00:00</updated>
+    <published>2026-12-23T13:55:45+00:00</published>
+    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
+    <link href="https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-everything-amd64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="1173234" />
+    <category term="kali" label="distro" />
+    <category term="installer-everything" label="variant" />
+    <summary type="text">Kali Installer (everything) 2026.4 (x86_64)
+Filename: kali-linux-2026.4-installer-everything-amd64.iso
+Size: 15371180032
+sha256: 456814f1425500932c934c8d2476cecdff85b73803461b1b6bee50fa0fe8dd42
+Signature: https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Torrent: https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-everything-amd64.iso.torrent
+torrent-sha256: 25f931646bed467e1db8c8a081b1ae09db94d7a966726ffce4537948515db18a
+Infohash: 028c112068a5d0d601bfc4ef18dac46a58126ac1
+Magnet: magnet:?xt=urn:btih:028c112068a5d0d601bfc4ef18dac46a58126ac1&amp;dn=kali-linux-2026.4-installer-everything-amd64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/live:aarch64/2026.4</id>
+    <title>Kali Live 2026.4 (aarch64)</title>
+    <updated>2026-12-23T13:55:44+00:00</updated>
+    <published>2026-12-23T13:55:44+00:00</published>
+    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
+    <link href="https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-arm64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="327920" />
+    <category term="kali" label="distro" />
+    <category term="live" label="variant" />
+    <summary type="text">Kali Live 2026.4 (aarch64)
+Filename: kali-linux-2026.4-live-arm64.iso
+Size: 4291895296
+sha256: 2056cc27d995ea16cd9ce8924f6c5282ed2db117c267fb866eb8b6233bb6ec2b
+Signature: https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Torrent: https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-arm64.iso.torrent
+torrent-sha256: 7550ea7ae44b8da745cc856415c15119577c0c816e2233d442766b426155d5f9
+Infohash: b6c62d7ffab3e9f8114b8e1cd40cc7e007e12687
+Magnet: magnet:?xt=urn:btih:b6c62d7ffab3e9f8114b8e1cd40cc7e007e12687&amp;dn=kali-linux-2026.4-live-arm64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
+Verify: gpg</summary>
+  </entry>
+  <entry>
+    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/live/2026.4</id>
+    <title>Kali Live 2026.4 (x86_64)</title>
+    <updated>2026-12-23T13:55:44+00:00</updated>
+    <published>2026-12-23T13:55:44+00:00</published>
+    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
+    <link href="https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-amd64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="452660" />
+    <category term="kali" label="distro" />
+    <category term="live" label="variant" />
+    <summary type="text">Kali Live 2026.4 (x86_64)
+Filename: kali-linux-2026.4-live-amd64.iso
+Size: 5926998016
+sha256: 4e0eaf7b2db2a4c229a4e1c67a4e8883374c596a5646fb013b2d776a50923600
+Signature: https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
+Torrent: https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-amd64.iso.torrent
+torrent-sha256: 62192f38b1387a5e3746ea2f7729767a93c5b6f9120f8a1fac0700dbd2e2b108
+Infohash: a6240d36bab53632803f494110fdfa4febfc0e18
+Magnet: magnet:?xt=urn:btih:a6240d36bab53632803f494110fdfa4febfc0e18&amp;dn=kali-linux-2026.4-live-amd64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
+Verify: gpg</summary>
+  </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net/Snapshot20261221</id>
     <title>openSUSE Tumbleweed NET Snapshot20261221 (x86_64)</title>
     <updated>2026-12-22T14:12:20+00:00</updated>
     <published>2026-12-22T14:12:20+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2635" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2628" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-net" label="variant" />
     <summary type="text">openSUSE Tumbleweed NET Snapshot20261221 (x86_64)
@@ -31,7 +159,7 @@ Verify: gpg</summary>
     <updated>2026-12-22T14:12:17+00:00</updated>
     <published>2026-12-22T14:12:17+00:00</published>
     <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22917" />
+    <link href="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="22910" />
     <category term="opensuse" label="distro" />
     <category term="tumbleweed-dvd" label="variant" />
     <summary type="text">openSUSE Tumbleweed DVD Snapshot20261221 (x86_64)
@@ -43,46 +171,6 @@ Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
 Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso.torrent
 Infohash: e81c975c356c86a60af75c4427a71e868014ca93
 Magnet: magnet:?xt=urn:btih:e81c975c356c86a60af75c4427a71e868014ca93&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-net:aarch64/Snapshot20261216</id>
-    <title>openSUSE Tumbleweed NET Snapshot20261216 (aarch64)</title>
-    <updated>2026-12-19T12:21:43+00:00</updated>
-    <published>2026-12-19T12:21:43+00:00</published>
-    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="2825" />
-    <category term="opensuse" label="distro" />
-    <category term="tumbleweed-net" label="variant" />
-    <summary type="text">openSUSE Tumbleweed NET Snapshot20261216 (aarch64)
-Filename: openSUSE-Tumbleweed-NET-aarch64-Current.iso
-sha256: 97cb77622a1ac45ba09b4beeeb8bc9c0d7a2f846d10a5a17b297d01fed7c0625
-Signature: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent
-Infohash: 8090c36bbb746e776a4c38c4a78e11f69c453433
-Magnet: magnet:?xt=urn:btih:8090c36bbb746e776a4c38c4a78e11f69c453433&amp;dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261216-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/opensuse/tumbleweed-dvd:aarch64/Snapshot20261216</id>
-    <title>openSUSE Tumbleweed DVD Snapshot20261216 (aarch64)</title>
-    <updated>2026-12-19T12:21:42+00:00</updated>
-    <published>2026-12-19T12:21:42+00:00</published>
-    <link href="https://get.opensuse.org/" rel="alternate" type="text/html" />
-    <link href="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="20827" />
-    <category term="opensuse" label="distro" />
-    <category term="tumbleweed-dvd" label="variant" />
-    <summary type="text">openSUSE Tumbleweed DVD Snapshot20261216 (aarch64)
-Filename: openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso
-sha256: 682750d5c30ee058c5abc03940d86a4768ff9333795f04d3819adcb43e062f70
-Signature: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.sha256.asc
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
-Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
-Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.torrent
-Infohash: f016e6afe2db3e0e7b701158d3c9056654693513
-Magnet: magnet:?xt=urn:btih:f016e6afe2db3e0e7b701158d3c9056654693513&amp;dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</summary>
   </entry>
   <entry>
@@ -510,94 +598,6 @@ Infohash: 312f3b000d493d39f66ab613810613f895e34d74
 Magnet: magnet:?xt=urn:btih:312f3b000d493d39f66ab613810613f895e34d74&amp;dn=NetBSD-11.1-amd64.iso&amp;tr=http%3A%2F%2Ftracker.NetBSD.org%3A6969%2Fannounce
 Verify: checksum
 NOTE: infohash is unsigned — trust on first use</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/live-everything/2026.3</id>
-    <title>Kali Live (everything) 2026.3 (x86_64)</title>
-    <updated>2026-10-20T11:44:47+00:00</updated>
-    <published>2026-10-20T11:44:47+00:00</published>
-    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
-    <link href="https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-everything-amd64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="1285724" />
-    <category term="kali" label="distro" />
-    <category term="live-everything" label="variant" />
-    <summary type="text">Kali Live (everything) 2026.3 (x86_64)
-Filename: kali-linux-2026.3-live-everything-amd64.iso
-Size: 16845643776
-sha256: 2bb56c92380945ce3e7c2b2706886bb323d1f7123028839dc818e0a83afb8ddf
-Signature: https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Torrent: https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-everything-amd64.iso.torrent
-torrent-sha256: 127b4c1cec00de135ec612a7f73a93f68bce35a92d6ad41fa9fc84fca3a29c64
-Infohash: 1f5dcaea18196d3937c434a2c5b789b63358e54b
-Magnet: magnet:?xt=urn:btih:1f5dcaea18196d3937c434a2c5b789b63358e54b&amp;dn=kali-linux-2026.3-live-everything-amd64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/installer-everything/2026.3</id>
-    <title>Kali Installer (everything) 2026.3 (x86_64)</title>
-    <updated>2026-10-20T11:44:47+00:00</updated>
-    <published>2026-10-20T11:44:47+00:00</published>
-    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
-    <link href="https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-everything-amd64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="1131594" />
-    <category term="kali" label="distro" />
-    <category term="installer-everything" label="variant" />
-    <summary type="text">Kali Installer (everything) 2026.3 (x86_64)
-Filename: kali-linux-2026.3-installer-everything-amd64.iso
-Size: 14825484288
-sha256: 21c449d46873dd74d644c32d7752230475f39315084f1ee7e8e38f375a4724a1
-Signature: https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Torrent: https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-everything-amd64.iso.torrent
-torrent-sha256: a14d70840f0058cc14a112f0ff8c4dd21d56637f69172cc9f6a755f21e1756c8
-Infohash: 15f5b2b696b6ca346babc6baed95c5b4ff844f1b
-Magnet: magnet:?xt=urn:btih:15f5b2b696b6ca346babc6baed95c5b4ff844f1b&amp;dn=kali-linux-2026.3-installer-everything-amd64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/live:aarch64/2026.3</id>
-    <title>Kali Live 2026.3 (aarch64)</title>
-    <updated>2026-10-20T11:44:46+00:00</updated>
-    <published>2026-10-20T11:44:46+00:00</published>
-    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
-    <link href="https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-arm64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="339980" />
-    <category term="kali" label="distro" />
-    <category term="live" label="variant" />
-    <summary type="text">Kali Live 2026.3 (aarch64)
-Filename: kali-linux-2026.3-live-arm64.iso
-Size: 4450045952
-sha256: 4206885a661ed8a55d6bea660506f5d67c1f84e6ece52d8079e338993b20813f
-Signature: https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Torrent: https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-arm64.iso.torrent
-torrent-sha256: 24e175cbf9f03145c0610ecc4e632faef7cef58a6f79bb3cc937703d77936621
-Infohash: ee5334aa99ae373da86bac7bf37317ef3a71fab8
-Magnet: magnet:?xt=urn:btih:ee5334aa99ae373da86bac7bf37317ef3a71fab8&amp;dn=kali-linux-2026.3-live-arm64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
-Verify: gpg</summary>
-  </entry>
-  <entry>
-    <id>https://github.com/andyattebery/distro-iso-feed/id/kali/live/2026.3</id>
-    <title>Kali Live 2026.3 (x86_64)</title>
-    <updated>2026-10-20T11:44:46+00:00</updated>
-    <published>2026-10-20T11:44:46+00:00</published>
-    <link href="https://www.kali.org/get-kali/" rel="alternate" type="text/html" />
-    <link href="https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-amd64.iso.torrent" rel="enclosure" type="application/x-bittorrent" length="453540" />
-    <category term="kali" label="distro" />
-    <category term="live" label="variant" />
-    <summary type="text">Kali Live 2026.3 (x86_64)
-Filename: kali-linux-2026.3-live-amd64.iso
-Size: 5938610176
-sha256: 93a40ef53936719119824c3f0f0742ab50a045e2e082b95e382cf9f2f1f8acbb
-Signature: https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Key-fingerprint: 827C8569F2518CC677FECA1AED65462EC8D5E4C5
-Torrent: https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-amd64.iso.torrent
-torrent-sha256: 6afcd708b7f1c56fa1d2a751f2868295fc9bcc1b141efc8e5c97e5b76849be6d
-Infohash: 32765844ad2436f2ad5574f2a36885489d35a983
-Magnet: magnet:?xt=urn:btih:32765844ad2436f2ad5574f2a36885489d35a983&amp;dn=kali-linux-2026.3-live-amd64.iso&amp;tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&amp;tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&amp;tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969
-Verify: gpg</summary>
   </entry>
   <entry>
     <id>https://github.com/andyattebery/distro-iso-feed/id/ubuntu/live-server-latest:aarch64/26.10</id>

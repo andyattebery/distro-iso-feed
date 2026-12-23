@@ -3330,34 +3330,34 @@
     "version": "20240404T093405Z"
   },
   "gentoo:minimal:x86": {
-    "hash": "d1bd8493ba630ee10bc573694a522b303c91003e75a470776c25a291a9e996b3",
+    "hash": "7c5916a6c28e1542d8abd35f46fc31bcf2462423d938db0f41c33dca532d2931",
     "release": {
       "arch": "x86",
-      "checksum": "d1bd8493ba630ee10bc573694a522b303c91003e75a470776c25a291a9e996b3",
+      "checksum": "7c5916a6c28e1542d8abd35f46fc31bcf2462423d938db0f41c33dca532d2931",
       "checksum_algo": "sha256",
       "distro": "gentoo",
-      "download_url": "https://distfiles.gentoo.org/releases/x86/autobuilds/current-install-x86-minimal/install-x86-minimal-20261215T170122Z.iso",
-      "filename": "install-x86-minimal-20261215T170122Z.iso",
+      "download_url": "https://distfiles.gentoo.org/releases/x86/autobuilds/current-install-x86-minimal/install-x86-minimal-20261222T170057Z.iso",
+      "filename": "install-x86-minimal-20261222T170057Z.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.gentoo.org/downloads/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://distfiles.gentoo.org/releases/x86/autobuilds/current-install-x86-minimal/install-x86-minimal-20261215T170122Z.iso.sha256",
+      "signature_url": "https://distfiles.gentoo.org/releases/x86/autobuilds/current-install-x86-minimal/install-x86-minimal-20261222T170057Z.iso.sha256",
       "signing_key_fingerprint": "13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "size": null,
-      "title": "Gentoo Minimal Install CD 20261215T170122Z (x86)",
+      "title": "Gentoo Minimal Install CD 20261222T170057Z (x86)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "20261215T170122Z"
+      "version": "20261222T170057Z"
     },
-    "seen": "2026-12-16T02:27:14+00:00",
-    "version": "20261215T170122Z"
+    "seen": "2026-12-23T13:58:17+00:00",
+    "version": "20261222T170057Z"
   },
   "ghostbsd:mate": {
     "hash": "2d1b46e7d0d9339ef04d2ee386783a2431f43eecb873b8f11b7109a43c577f7f",
@@ -3420,274 +3420,274 @@
     "version": "26.3.R15.1p6"
   },
   "kali:installer": {
-    "hash": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f",
+    "hash": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e",
     "release": {
       "arch": "x86_64",
-      "checksum": "db9cbed33edb45727d16911813c2434fcd1419585007884153be22a03b30ec2f",
+      "checksum": "d5adef136e9d94ab207dd4d12418907b839692ceb759516cd2eeb65bef7da56e",
       "checksum_algo": "sha256",
       "distro": "kali",
-      "download_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-amd64.iso",
-      "filename": "kali-linux-2026.3-installer-amd64.iso",
+      "download_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-amd64.iso",
+      "filename": "kali-linux-2026.4-installer-amd64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "size": null,
-      "title": "Kali Installer 2026.3 (x86_64)",
+      "title": "Kali Installer 2026.4 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "installer",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:43+00:00",
+    "version": "2026.4"
   },
   "kali:installer-everything": {
-    "hash": "21c449d46873dd74d644c32d7752230475f39315084f1ee7e8e38f375a4724a1",
+    "hash": "456814f1425500932c934c8d2476cecdff85b73803461b1b6bee50fa0fe8dd42",
     "release": {
       "arch": "x86_64",
-      "checksum": "21c449d46873dd74d644c32d7752230475f39315084f1ee7e8e38f375a4724a1",
+      "checksum": "456814f1425500932c934c8d2476cecdff85b73803461b1b6bee50fa0fe8dd42",
       "checksum_algo": "sha256",
       "distro": "kali",
       "download_url": null,
-      "filename": "kali-linux-2026.3-installer-everything-amd64.iso",
-      "info_hash": "15f5b2b696b6ca346babc6baed95c5b4ff844f1b",
-      "magnet_uri": "magnet:?xt=urn:btih:15f5b2b696b6ca346babc6baed95c5b4ff844f1b&dn=kali-linux-2026.3-installer-everything-amd64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
+      "filename": "kali-linux-2026.4-installer-everything-amd64.iso",
+      "info_hash": "028c112068a5d0d601bfc4ef18dac46a58126ac1",
+      "magnet_uri": "magnet:?xt=urn:btih:028c112068a5d0d601bfc4ef18dac46a58126ac1&dn=kali-linux-2026.4-installer-everything-amd64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
-      "size": 14825484288,
-      "title": "Kali Installer (everything) 2026.3 (x86_64)",
-      "torrent_checksum": "a14d70840f0058cc14a112f0ff8c4dd21d56637f69172cc9f6a755f21e1756c8",
+      "size": 15371180032,
+      "title": "Kali Installer (everything) 2026.4 (x86_64)",
+      "torrent_checksum": "25f931646bed467e1db8c8a081b1ae09db94d7a966726ffce4537948515db18a",
       "torrent_checksum_algo": "sha256",
-      "torrent_size": 1131594,
-      "torrent_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-everything-amd64.iso.torrent",
+      "torrent_size": 1173234,
+      "torrent_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-everything-amd64.iso.torrent",
       "variant": "installer-everything",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:47+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:45+00:00",
+    "version": "2026.4"
   },
   "kali:installer-netinst": {
-    "hash": "0dd3e70f2e0b092286b29355450bc79a034a13fb1d5b4bf83c297149115258cd",
+    "hash": "8ea71439566a95a8eee88ee169ecef7e2b570c96d9298ee49a891c5256980006",
     "release": {
       "arch": "x86_64",
-      "checksum": "0dd3e70f2e0b092286b29355450bc79a034a13fb1d5b4bf83c297149115258cd",
+      "checksum": "8ea71439566a95a8eee88ee169ecef7e2b570c96d9298ee49a891c5256980006",
       "checksum_algo": "sha256",
       "distro": "kali",
-      "download_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-netinst-amd64.iso",
-      "filename": "kali-linux-2026.3-installer-netinst-amd64.iso",
+      "download_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-netinst-amd64.iso",
+      "filename": "kali-linux-2026.4-installer-netinst-amd64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "size": null,
-      "title": "Kali NetInstaller 2026.3 (x86_64)",
+      "title": "Kali NetInstaller 2026.4 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "installer-netinst",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:43+00:00",
+    "version": "2026.4"
   },
   "kali:installer-netinst:aarch64": {
-    "hash": "a986c7fe0f8e887a77e7ea9f868da88eae04e7ac780ae75e6b702f243b63bf8d",
+    "hash": "7093eb60074304067c3e50a0b44dfea146970846b055355d9ed3348d7c266eda",
     "release": {
       "arch": "aarch64",
-      "checksum": "a986c7fe0f8e887a77e7ea9f868da88eae04e7ac780ae75e6b702f243b63bf8d",
+      "checksum": "7093eb60074304067c3e50a0b44dfea146970846b055355d9ed3348d7c266eda",
       "checksum_algo": "sha256",
       "distro": "kali",
-      "download_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-netinst-arm64.iso",
-      "filename": "kali-linux-2026.3-installer-netinst-arm64.iso",
+      "download_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-netinst-arm64.iso",
+      "filename": "kali-linux-2026.4-installer-netinst-arm64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "size": null,
-      "title": "Kali NetInstaller 2026.3 (aarch64)",
+      "title": "Kali NetInstaller 2026.4 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "installer-netinst",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:43+00:00",
+    "version": "2026.4"
   },
   "kali:installer-purple": {
-    "hash": "9b2b39174d9ed447c36ee1d7dd09b6efc2453e99dec8d239b4f69b263b0d5ecb",
+    "hash": "7b9a47c79f755b5b62d57e8c8e445a226c6e54b66feaabd9cf3ef3d64cae7fc9",
     "release": {
       "arch": "x86_64",
-      "checksum": "9b2b39174d9ed447c36ee1d7dd09b6efc2453e99dec8d239b4f69b263b0d5ecb",
+      "checksum": "7b9a47c79f755b5b62d57e8c8e445a226c6e54b66feaabd9cf3ef3d64cae7fc9",
       "checksum_algo": "sha256",
       "distro": "kali",
-      "download_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-purple-amd64.iso",
-      "filename": "kali-linux-2026.3-installer-purple-amd64.iso",
+      "download_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-purple-amd64.iso",
+      "filename": "kali-linux-2026.4-installer-purple-amd64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "size": null,
-      "title": "Kali Purple 2026.3 (x86_64)",
+      "title": "Kali Purple 2026.4 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "installer-purple",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:44+00:00",
+    "version": "2026.4"
   },
   "kali:installer:aarch64": {
-    "hash": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072",
+    "hash": "5a3119d57adec751e2ab017983ad1fa924e5369339ac20012d78665d81a67ddc",
     "release": {
       "arch": "aarch64",
-      "checksum": "c4a7f9bf3a0ff07c8263fe9e9b0edba0cc3d9b408f1d8f06c066df0afce23072",
+      "checksum": "5a3119d57adec751e2ab017983ad1fa924e5369339ac20012d78665d81a67ddc",
       "checksum_algo": "sha256",
       "distro": "kali",
-      "download_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-installer-arm64.iso",
-      "filename": "kali-linux-2026.3-installer-arm64.iso",
+      "download_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-installer-arm64.iso",
+      "filename": "kali-linux-2026.4-installer-arm64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "size": null,
-      "title": "Kali Installer 2026.3 (aarch64)",
+      "title": "Kali Installer 2026.4 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "installer",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:43+00:00",
+    "version": "2026.4"
   },
   "kali:live": {
-    "hash": "93a40ef53936719119824c3f0f0742ab50a045e2e082b95e382cf9f2f1f8acbb",
+    "hash": "4e0eaf7b2db2a4c229a4e1c67a4e8883374c596a5646fb013b2d776a50923600",
     "release": {
       "arch": "x86_64",
-      "checksum": "93a40ef53936719119824c3f0f0742ab50a045e2e082b95e382cf9f2f1f8acbb",
+      "checksum": "4e0eaf7b2db2a4c229a4e1c67a4e8883374c596a5646fb013b2d776a50923600",
       "checksum_algo": "sha256",
       "distro": "kali",
       "download_url": null,
-      "filename": "kali-linux-2026.3-live-amd64.iso",
-      "info_hash": "32765844ad2436f2ad5574f2a36885489d35a983",
-      "magnet_uri": "magnet:?xt=urn:btih:32765844ad2436f2ad5574f2a36885489d35a983&dn=kali-linux-2026.3-live-amd64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
+      "filename": "kali-linux-2026.4-live-amd64.iso",
+      "info_hash": "a6240d36bab53632803f494110fdfa4febfc0e18",
+      "magnet_uri": "magnet:?xt=urn:btih:a6240d36bab53632803f494110fdfa4febfc0e18&dn=kali-linux-2026.4-live-amd64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
-      "size": 5938610176,
-      "title": "Kali Live 2026.3 (x86_64)",
-      "torrent_checksum": "6afcd708b7f1c56fa1d2a751f2868295fc9bcc1b141efc8e5c97e5b76849be6d",
+      "size": 5926998016,
+      "title": "Kali Live 2026.4 (x86_64)",
+      "torrent_checksum": "62192f38b1387a5e3746ea2f7729767a93c5b6f9120f8a1fac0700dbd2e2b108",
       "torrent_checksum_algo": "sha256",
-      "torrent_size": 453540,
-      "torrent_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-amd64.iso.torrent",
+      "torrent_size": 452660,
+      "torrent_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-amd64.iso.torrent",
       "variant": "live",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:44+00:00",
+    "version": "2026.4"
   },
   "kali:live-everything": {
-    "hash": "2bb56c92380945ce3e7c2b2706886bb323d1f7123028839dc818e0a83afb8ddf",
+    "hash": "a41cd47a266022abd40e0b8415e3a44ef7c384c886ac260b178a2585e182a9fe",
     "release": {
       "arch": "x86_64",
-      "checksum": "2bb56c92380945ce3e7c2b2706886bb323d1f7123028839dc818e0a83afb8ddf",
+      "checksum": "a41cd47a266022abd40e0b8415e3a44ef7c384c886ac260b178a2585e182a9fe",
       "checksum_algo": "sha256",
       "distro": "kali",
       "download_url": null,
-      "filename": "kali-linux-2026.3-live-everything-amd64.iso",
-      "info_hash": "1f5dcaea18196d3937c434a2c5b789b63358e54b",
-      "magnet_uri": "magnet:?xt=urn:btih:1f5dcaea18196d3937c434a2c5b789b63358e54b&dn=kali-linux-2026.3-live-everything-amd64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
+      "filename": "kali-linux-2026.4-live-everything-amd64.iso",
+      "info_hash": "c4eb8404b06e7305fbea81bcceaf2b8ba4f59506",
+      "magnet_uri": "magnet:?xt=urn:btih:c4eb8404b06e7305fbea81bcceaf2b8ba4f59506&dn=kali-linux-2026.4-live-everything-amd64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
-      "size": 16845643776,
-      "title": "Kali Live (everything) 2026.3 (x86_64)",
-      "torrent_checksum": "127b4c1cec00de135ec612a7f73a93f68bce35a92d6ad41fa9fc84fca3a29c64",
+      "size": 17514498048,
+      "title": "Kali Live (everything) 2026.4 (x86_64)",
+      "torrent_checksum": "b7ea008b012045b5597ad8fe847f5b4b24fd2fb8601a1732d23106a12894dcfa",
       "torrent_checksum_algo": "sha256",
-      "torrent_size": 1285724,
-      "torrent_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-everything-amd64.iso.torrent",
+      "torrent_size": 1336744,
+      "torrent_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-everything-amd64.iso.torrent",
       "variant": "live-everything",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:47+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:45+00:00",
+    "version": "2026.4"
   },
   "kali:live:aarch64": {
-    "hash": "4206885a661ed8a55d6bea660506f5d67c1f84e6ece52d8079e338993b20813f",
+    "hash": "2056cc27d995ea16cd9ce8924f6c5282ed2db117c267fb866eb8b6233bb6ec2b",
     "release": {
       "arch": "aarch64",
-      "checksum": "4206885a661ed8a55d6bea660506f5d67c1f84e6ece52d8079e338993b20813f",
+      "checksum": "2056cc27d995ea16cd9ce8924f6c5282ed2db117c267fb866eb8b6233bb6ec2b",
       "checksum_algo": "sha256",
       "distro": "kali",
       "download_url": null,
-      "filename": "kali-linux-2026.3-live-arm64.iso",
-      "info_hash": "ee5334aa99ae373da86bac7bf37317ef3a71fab8",
-      "magnet_uri": "magnet:?xt=urn:btih:ee5334aa99ae373da86bac7bf37317ef3a71fab8&dn=kali-linux-2026.3-live-arm64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
+      "filename": "kali-linux-2026.4-live-arm64.iso",
+      "info_hash": "b6c62d7ffab3e9f8114b8e1cd40cc7e007e12687",
+      "magnet_uri": "magnet:?xt=urn:btih:b6c62d7ffab3e9f8114b8e1cd40cc7e007e12687&dn=kali-linux-2026.4-live-arm64.iso&tr=http%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=https%3A%2F%2Fbittorrent.kali.org%2Fannounce&tr=http%3A%2F%2Fbittorrent.kali.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fbittorrent.kali.org%3A6969",
       "notes": null,
       "page_url": "https://www.kali.org/get-kali/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://cdimage.kali.org/kali-2026.3/SHA256SUMS.gpg",
+      "signature_url": "https://cdimage.kali.org/kali-2026.4/SHA256SUMS.gpg",
       "signing_key_fingerprint": "827C8569F2518CC677FECA1AED65462EC8D5E4C5",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x827C8569F2518CC677FECA1AED65462EC8D5E4C5",
-      "size": 4450045952,
-      "title": "Kali Live 2026.3 (aarch64)",
-      "torrent_checksum": "24e175cbf9f03145c0610ecc4e632faef7cef58a6f79bb3cc937703d77936621",
+      "size": 4291895296,
+      "title": "Kali Live 2026.4 (aarch64)",
+      "torrent_checksum": "7550ea7ae44b8da745cc856415c15119577c0c816e2233d442766b426155d5f9",
       "torrent_checksum_algo": "sha256",
-      "torrent_size": 339980,
-      "torrent_url": "https://cdimage.kali.org/kali-2026.3/kali-linux-2026.3-live-arm64.iso.torrent",
+      "torrent_size": 327920,
+      "torrent_url": "https://cdimage.kali.org/kali-2026.4/kali-linux-2026.4-live-arm64.iso.torrent",
       "variant": "live",
-      "version": "2026.3"
+      "version": "2026.4"
     },
-    "seen": "2026-10-20T11:44:46+00:00",
-    "version": "2026.3"
+    "seen": "2026-12-23T13:55:44+00:00",
+    "version": "2026.4"
   },
   "kde-neon:desktop": {
     "hash": "0ed36989556a7a27bb88296c198f305d5629a294d38f5f1b704047265be31015",
@@ -5040,10 +5040,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:microos-dvd:aarch64": {
-    "hash": "ee94ecef66ecacebb5ba8126e5816d1a25fa08bb462106e6acb2d666ab6ab533",
+    "hash": "abb6a5d38db5efce0c8d0597409efade34f8931b6368f88e7cc80e0340ecbcfb",
     "release": {
       "arch": "aarch64",
-      "checksum": "ee94ecef66ecacebb5ba8126e5816d1a25fa08bb462106e6acb2d666ab6ab533",
+      "checksum": "abb6a5d38db5efce0c8d0597409efade34f8931b6368f88e7cc80e0340ecbcfb",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-MicroOS-DVD-aarch64-Current.iso",
@@ -5058,16 +5058,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE MicroOS DVD Snapshot20261216 (aarch64)",
+      "title": "openSUSE MicroOS DVD Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "microos-dvd",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:44+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:34+00:00",
+    "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-dvd": {
     "hash": "ec8b8047754b9e361330d90de8e07f56abca253f3c6a1a139a2c13188f757dd5",
@@ -5091,7 +5091,7 @@
       "title": "openSUSE Tumbleweed DVD Snapshot20261221 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 22917,
+      "torrent_size": 22910,
       "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso.torrent",
       "variant": "tumbleweed-dvd",
       "version": "Snapshot20261221"
@@ -5100,34 +5100,34 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-dvd:aarch64": {
-    "hash": "682750d5c30ee058c5abc03940d86a4768ff9333795f04d3819adcb43e062f70",
+    "hash": "0a5c366e7db841b442e16ff4e02758731f3d5039abf0ae8e9241fc5b8370ec44",
     "release": {
       "arch": "aarch64",
-      "checksum": "682750d5c30ee058c5abc03940d86a4768ff9333795f04d3819adcb43e062f70",
+      "checksum": "0a5c366e7db841b442e16ff4e02758731f3d5039abf0ae8e9241fc5b8370ec44",
       "checksum_algo": "sha256",
       "distro": "opensuse",
-      "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso",
-      "filename": "openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso",
-      "info_hash": "f016e6afe2db3e0e7b701158d3c9056654693513",
-      "magnet_uri": "magnet:?xt=urn:btih:f016e6afe2db3e0e7b701158d3c9056654693513&dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso",
+      "filename": "openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso",
+      "info_hash": "ead50156cb47f6367b51d171224352ea461e48a0",
+      "magnet_uri": "magnet:?xt=urn:btih:ead50156cb47f6367b51d171224352ea461e48a0&dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.sha256.asc",
+      "signature_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso.sha256.asc",
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed DVD Snapshot20261216 (aarch64)",
+      "title": "openSUSE Tumbleweed DVD Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 20827,
-      "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261216-Media.iso.torrent",
+      "torrent_size": 20847,
+      "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261221-Media.iso.torrent",
       "variant": "tumbleweed-dvd",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:42+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:31+00:00",
+    "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-gnome-live": {
     "hash": "986f146ef1a8ae6fcf8d7ca9c71c8ba07ee9787c7c8a0b69d4dab5d01f3d43b5",
@@ -5160,10 +5160,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-gnome-live:aarch64": {
-    "hash": "ec29f2a81c307d64e6c2c4a51f5b38e1c9d508b744824c1af1eec66e4b2b1063",
+    "hash": "4ef133282bb700cd5d2101934ef45676b1808f718f4514e1d6b661d93d2f31f0",
     "release": {
       "arch": "aarch64",
-      "checksum": "ec29f2a81c307d64e6c2c4a51f5b38e1c9d508b744824c1af1eec66e4b2b1063",
+      "checksum": "4ef133282bb700cd5d2101934ef45676b1808f718f4514e1d6b661d93d2f31f0",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-aarch64-Current.iso",
@@ -5178,16 +5178,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261216 (aarch64)",
+      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-gnome-live",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:45+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:35+00:00",
+    "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-kde-live": {
     "hash": "eb26046b7523dbca2e6514c581fdb10a2a93f3f400c52892ef0a0aee118d2e5c",
@@ -5220,10 +5220,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-kde-live:aarch64": {
-    "hash": "3af2903f00aa04a3e99f8a1ef81448f55f58eecd194867c2ea1f9f97c42fef8a",
+    "hash": "d361bbd31ad1341174453455e1c7200ef41c0bc7a5ffa6686f3fd6f7c565b166",
     "release": {
       "arch": "aarch64",
-      "checksum": "3af2903f00aa04a3e99f8a1ef81448f55f58eecd194867c2ea1f9f97c42fef8a",
+      "checksum": "d361bbd31ad1341174453455e1c7200ef41c0bc7a5ffa6686f3fd6f7c565b166",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-aarch64-Current.iso",
@@ -5238,16 +5238,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed KDE Live Snapshot20261216 (aarch64)",
+      "title": "openSUSE Tumbleweed KDE Live Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-kde-live",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:46+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:36+00:00",
+    "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-net": {
     "hash": "b25a7d4a5a9d119c60a8aecee7eaa2ee843e2012a834f19dba251e111bc5ddf4",
@@ -5271,7 +5271,7 @@
       "title": "openSUSE Tumbleweed NET Snapshot20261221 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 2635,
+      "torrent_size": 2628,
       "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent",
       "variant": "tumbleweed-net",
       "version": "Snapshot20261221"
@@ -5280,16 +5280,16 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-net:aarch64": {
-    "hash": "97cb77622a1ac45ba09b4beeeb8bc9c0d7a2f846d10a5a17b297d01fed7c0625",
+    "hash": "9493f2ab3bbc59f7ccd8e82cfc826d334b873b3d321c24d1552961ad310d3c51",
     "release": {
       "arch": "aarch64",
-      "checksum": "97cb77622a1ac45ba09b4beeeb8bc9c0d7a2f846d10a5a17b297d01fed7c0625",
+      "checksum": "9493f2ab3bbc59f7ccd8e82cfc826d334b873b3d321c24d1552961ad310d3c51",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso",
       "filename": "openSUSE-Tumbleweed-NET-aarch64-Current.iso",
-      "info_hash": "8090c36bbb746e776a4c38c4a78e11f69c453433",
-      "magnet_uri": "magnet:?xt=urn:btih:8090c36bbb746e776a4c38c4a78e11f69c453433&dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261216-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "info_hash": "2bcde9a6df2471892f183860f9b2221ccbf028ce",
+      "magnet_uri": "magnet:?xt=urn:btih:2bcde9a6df2471892f183860f9b2221ccbf028ce&dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261221-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
@@ -5298,16 +5298,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed NET Snapshot20261216 (aarch64)",
+      "title": "openSUSE Tumbleweed NET Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": 2825,
       "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent",
       "variant": "tumbleweed-net",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:43+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:33+00:00",
+    "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-rescue-cd": {
     "hash": "508317537db1b56f4328ede8a01f510db35fd5b9c4cc2173fa364b0c44f25e88",
@@ -5340,10 +5340,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-rescue-cd:aarch64": {
-    "hash": "299d97d51728d12b373d8232e4cb9751234df189bb6c34a1c710dcd6aeafd85e",
+    "hash": "6cb3ee8f111a7dab08dd7d5df9a360ecdb6e9d35b494961ad946bd864dfd88af",
     "release": {
       "arch": "aarch64",
-      "checksum": "299d97d51728d12b373d8232e4cb9751234df189bb6c34a1c710dcd6aeafd85e",
+      "checksum": "6cb3ee8f111a7dab08dd7d5df9a360ecdb6e9d35b494961ad946bd864dfd88af",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-aarch64-Current.iso",
@@ -5358,16 +5358,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261216 (aarch64)",
+      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-rescue-cd",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:47+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:38+00:00",
+    "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-xfce-live": {
     "hash": "e34eef7d01edc73d0a989710524912cd0a725db0fd7ef12b5ea2bd52e39a659f",
@@ -5400,10 +5400,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-xfce-live:aarch64": {
-    "hash": "ad57f6b74a53fe86033a0b3d0f814d6fe129d6543049c111b7059216b0272b2a",
+    "hash": "48a2bd98cba4d58a8a7e538e12b99d260755be52cefadb9851c20a9cc50fa435",
     "release": {
       "arch": "aarch64",
-      "checksum": "ad57f6b74a53fe86033a0b3d0f814d6fe129d6543049c111b7059216b0272b2a",
+      "checksum": "48a2bd98cba4d58a8a7e538e12b99d260755be52cefadb9851c20a9cc50fa435",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-aarch64-Current.iso",
@@ -5418,16 +5418,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261216 (aarch64)",
+      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261221 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-xfce-live",
-      "version": "Snapshot20261216"
+      "version": "Snapshot20261221"
     },
-    "seen": "2026-12-19T12:21:47+00:00",
-    "version": "Snapshot20261216"
+    "seen": "2026-12-23T13:56:37+00:00",
+    "version": "Snapshot20261221"
   },
   "opnsense:dvd": {
     "hash": "95cafedda6d5b22ce832e249dc2309110fbee19f813ad78cf28bb3d387186bfb",
