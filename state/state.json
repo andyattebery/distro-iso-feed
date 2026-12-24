@@ -570,10 +570,10 @@
     "version": "2026.12.01"
   },
   "aurora:nvidia-open": {
-    "hash": "ef7fa899bc3e7b93b774206bf3abe9d0eb581033f2419703ae02c9d818d16661",
+    "hash": "af4da488ef6fd2845609f801ad897c7bda2aea5f3187051e6948043fd3dd4d74",
     "release": {
       "arch": "x86_64",
-      "checksum": "ef7fa899bc3e7b93b774206bf3abe9d0eb581033f2419703ae02c9d818d16661",
+      "checksum": "af4da488ef6fd2845609f801ad897c7bda2aea5f3187051e6948043fd3dd4d74",
       "checksum_algo": "sha256",
       "distro": "aurora",
       "download_url": "https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso",
@@ -596,14 +596,14 @@
       "variant": "nvidia-open",
       "version": "stable-20261222.1"
     },
-    "seen": "2026-12-22T14:13:27+00:00",
+    "seen": "2026-12-24T14:00:32+00:00",
     "version": "stable-20261222.1"
   },
   "aurora:stable": {
-    "hash": "9784528288d8e23157b55b450c71b3c0555486bddbc6cb63a8e228a6f2c5f8cd",
+    "hash": "8472a96f1765e57ace3221c7ae70a72cbbbb8db19e8963a28f7e62747d2d7055",
     "release": {
       "arch": "x86_64",
-      "checksum": "9784528288d8e23157b55b450c71b3c0555486bddbc6cb63a8e228a6f2c5f8cd",
+      "checksum": "8472a96f1765e57ace3221c7ae70a72cbbbb8db19e8963a28f7e62747d2d7055",
       "checksum_algo": "sha256",
       "distro": "aurora",
       "download_url": "https://dl.getaurora.dev/aurora-stable-x86_64.iso",
@@ -626,7 +626,7 @@
       "variant": "stable",
       "version": "stable-20261222.1"
     },
-    "seen": "2026-12-22T14:13:26+00:00",
+    "seen": "2026-12-24T14:00:32+00:00",
     "version": "stable-20261222.1"
   },
   "batocera:x86_64": {
@@ -780,64 +780,64 @@
     "version": "stable-20261222"
   },
   "bluestar:default": {
-    "hash": "3986a33d98bb1fa891a52f714f77dcdb",
+    "hash": "92d056ed6d1491833b7922c91f3dfb76",
     "release": {
       "arch": "x86_64",
-      "checksum": "3986a33d98bb1fa891a52f714f77dcdb",
+      "checksum": "92d056ed6d1491833b7922c91f3dfb76",
       "checksum_algo": "md5",
       "distro": "bluestar",
-      "download_url": "https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.8-1-2026.12.12-x86_64.iso/download",
-      "filename": "bslx-plasma-7.3.8-1-2026.12.12-x86_64.iso",
+      "download_url": "https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-plasma-7.3.10-1-2026.12.23-x86_64.iso/download",
+      "filename": "bslx-plasma-7.3.10-1-2026.12.23-x86_64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://bluestarlinux.sourceforge.net/",
-      "published": "2026-12-12T07:23:57+00:00",
+      "published": "2026-12-24T04:34:49+00:00",
       "signature_target": null,
       "signature_url": null,
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "Bluestar Linux Plasma 7.3.8-1-2026.12.12 (x86_64)",
+      "title": "Bluestar Linux Plasma 7.3.10-1-2026.12.23 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "default",
-      "version": "7.3.8-1-2026.12.12"
+      "version": "7.3.10-1-2026.12.23"
     },
-    "seen": "2026-12-12T22:21:01+00:00",
-    "version": "7.3.8-1-2026.12.12"
+    "seen": "2026-12-24T14:00:59+00:00",
+    "version": "7.3.10-1-2026.12.23"
   },
   "bluestar:sonicde": {
-    "hash": "4ba7421f115d6d5f617ce4a4d72541ce",
+    "hash": "9c74f88c82f422e243485e779da56d1d",
     "release": {
       "arch": "x86_64",
-      "checksum": "4ba7421f115d6d5f617ce4a4d72541ce",
+      "checksum": "9c74f88c82f422e243485e779da56d1d",
       "checksum_algo": "md5",
       "distro": "bluestar",
-      "download_url": "https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-sonicde-7.3.8-1-2026.12.12-x86_64.iso/download",
-      "filename": "bslx-sonicde-7.3.8-1-2026.12.12-x86_64.iso",
+      "download_url": "https://sourceforge.net/projects/bluestarlinux/files/distro/bslx-sonicde-7.3.10-1-2026.12.23-x86_64.iso/download",
+      "filename": "bslx-sonicde-7.3.10-1-2026.12.23-x86_64.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://bluestarlinux.sourceforge.net/",
-      "published": "2026-12-12T07:35:29+00:00",
+      "published": "2026-12-24T04:25:06+00:00",
       "signature_target": null,
       "signature_url": null,
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "Bluestar Linux SonicDE 7.3.8-1-2026.12.12 (x86_64)",
+      "title": "Bluestar Linux SonicDE 7.3.10-1-2026.12.23 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "sonicde",
-      "version": "7.3.8-1-2026.12.12"
+      "version": "7.3.10-1-2026.12.23"
     },
-    "seen": "2026-12-12T22:21:01+00:00",
-    "version": "7.3.8-1-2026.12.12"
+    "seen": "2026-12-24T14:01:00+00:00",
+    "version": "7.3.10-1-2026.12.23"
   },
   "cachyos:desktop": {
     "hash": "d9472167efbfa45a0600aa03e6e60c3a919092d6ee7a0f256c8b92ae6a767376",
@@ -4410,10 +4410,10 @@
     "version": "11.1"
   },
   "nixos:graphical": {
-    "hash": "9eda39050cafe22f9dbed1d3a71da730abff5d95469a5459d33071b5b29f6fa4",
+    "hash": "a652e88abd756fc503a8b3447891da182cbab778306ed82142157ac94fc0578f",
     "release": {
       "arch": "x86_64",
-      "checksum": "9eda39050cafe22f9dbed1d3a71da730abff5d95469a5459d33071b5b29f6fa4",
+      "checksum": "a652e88abd756fc503a8b3447891da182cbab778306ed82142157ac94fc0578f",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso",
@@ -4428,22 +4428,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Graphical 26.11.3221.1fbe61b5b277 (x86_64)",
+      "title": "NixOS Graphical 26.11.3468.a70507a5bf7d (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "graphical",
-      "version": "26.11.3221.1fbe61b5b277"
+      "version": "26.11.3468.a70507a5bf7d"
     },
-    "seen": "2026-12-21T15:36:15+00:00",
-    "version": "26.11.3221.1fbe61b5b277"
+    "seen": "2026-12-24T14:00:29+00:00",
+    "version": "26.11.3468.a70507a5bf7d"
   },
   "nixos:graphical:aarch64": {
-    "hash": "fa474291e28ea5a7dcd3f02ec4911235415036d56c956c07e5e5e1db6bc2d802",
+    "hash": "4d39071ece8f927a0924ac121db79bc3a123cf18dae8bce288f7e9347b801852",
     "release": {
       "arch": "aarch64",
-      "checksum": "fa474291e28ea5a7dcd3f02ec4911235415036d56c956c07e5e5e1db6bc2d802",
+      "checksum": "4d39071ece8f927a0924ac121db79bc3a123cf18dae8bce288f7e9347b801852",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso",
@@ -4458,22 +4458,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Graphical 26.11.3221.1fbe61b5b277 (aarch64)",
+      "title": "NixOS Graphical 26.11.3468.a70507a5bf7d (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "graphical",
-      "version": "26.11.3221.1fbe61b5b277"
+      "version": "26.11.3468.a70507a5bf7d"
     },
-    "seen": "2026-12-21T15:36:15+00:00",
-    "version": "26.11.3221.1fbe61b5b277"
+    "seen": "2026-12-24T14:00:29+00:00",
+    "version": "26.11.3468.a70507a5bf7d"
   },
   "nixos:minimal": {
-    "hash": "a7f6ac0e498c54217e32f2f7a661a1eb5ee4722e907c45942a7832a8712a95ac",
+    "hash": "0187f41bb375c8afe0d307d71a3e3ba5677f4526a4004a426328949abb706389",
     "release": {
       "arch": "x86_64",
-      "checksum": "a7f6ac0e498c54217e32f2f7a661a1eb5ee4722e907c45942a7832a8712a95ac",
+      "checksum": "0187f41bb375c8afe0d307d71a3e3ba5677f4526a4004a426328949abb706389",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso",
@@ -4488,22 +4488,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Minimal 26.11.3221.1fbe61b5b277 (x86_64)",
+      "title": "NixOS Minimal 26.11.3468.a70507a5bf7d (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "26.11.3221.1fbe61b5b277"
+      "version": "26.11.3468.a70507a5bf7d"
     },
-    "seen": "2026-12-21T15:36:14+00:00",
-    "version": "26.11.3221.1fbe61b5b277"
+    "seen": "2026-12-24T14:00:29+00:00",
+    "version": "26.11.3468.a70507a5bf7d"
   },
   "nixos:minimal:aarch64": {
-    "hash": "81ee462fc7a3732d19692247d744646daf74f05f0a780339bed2202ca4e9921b",
+    "hash": "74d04f766b017742a11ec5317dcd896c27359b05dce73bb2224cfbe14c2f6bff",
     "release": {
       "arch": "aarch64",
-      "checksum": "81ee462fc7a3732d19692247d744646daf74f05f0a780339bed2202ca4e9921b",
+      "checksum": "74d04f766b017742a11ec5317dcd896c27359b05dce73bb2224cfbe14c2f6bff",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso",
@@ -4518,16 +4518,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Minimal 26.11.3221.1fbe61b5b277 (aarch64)",
+      "title": "NixOS Minimal 26.11.3468.a70507a5bf7d (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "26.11.3221.1fbe61b5b277"
+      "version": "26.11.3468.a70507a5bf7d"
     },
-    "seen": "2026-12-21T15:36:15+00:00",
-    "version": "26.11.3221.1fbe61b5b277"
+    "seen": "2026-12-24T14:00:29+00:00",
+    "version": "26.11.3468.a70507a5bf7d"
   },
   "nobara:desktop": {
     "hash": "a52d86db184c71b3ad8e407ee26019b12af4866f00691668213ad8c13d7542af",
@@ -5010,10 +5010,10 @@
     "version": "16.1-60.2"
   },
   "opensuse:microos-dvd": {
-    "hash": "680d1cd2b469777018ef48df8417ac524b476d2f070ac601b8b998b1df7791f3",
+    "hash": "1d518668f0097ee0f015bf2f53abe4051d401431b112a768a7d140ab5c0fcf4f",
     "release": {
       "arch": "x86_64",
-      "checksum": "680d1cd2b469777018ef48df8417ac524b476d2f070ac601b8b998b1df7791f3",
+      "checksum": "1d518668f0097ee0f015bf2f53abe4051d401431b112a768a7d140ab5c0fcf4f",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-MicroOS-DVD-x86_64-Current.iso",
@@ -5028,16 +5028,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE MicroOS DVD Snapshot20261221 (x86_64)",
+      "title": "openSUSE MicroOS DVD Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "microos-dvd",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:22+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:37+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:microos-dvd:aarch64": {
     "hash": "abb6a5d38db5efce0c8d0597409efade34f8931b6368f88e7cc80e0340ecbcfb",
@@ -5070,34 +5070,34 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-dvd": {
-    "hash": "ec8b8047754b9e361330d90de8e07f56abca253f3c6a1a139a2c13188f757dd5",
+    "hash": "39673f197e1f801b9fa7eb463869220871272d30362a6f863562b377bbe9c13a",
     "release": {
       "arch": "x86_64",
-      "checksum": "ec8b8047754b9e361330d90de8e07f56abca253f3c6a1a139a2c13188f757dd5",
+      "checksum": "39673f197e1f801b9fa7eb463869220871272d30362a6f863562b377bbe9c13a",
       "checksum_algo": "sha256",
       "distro": "opensuse",
-      "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso",
-      "filename": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso",
-      "info_hash": "e81c975c356c86a60af75c4427a71e868014ca93",
-      "magnet_uri": "magnet:?xt=urn:btih:e81c975c356c86a60af75c4427a71e868014ca93&dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261222-Media.iso",
+      "filename": "openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261222-Media.iso",
+      "info_hash": "8b6bda529b1d71866e791e99c3563157d7611e7e",
+      "magnet_uri": "magnet:?xt=urn:btih:8b6bda529b1d71866e791e99c3563157d7611e7e&dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261222-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso.sha256.asc",
+      "signature_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261222-Media.iso.sha256.asc",
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed DVD Snapshot20261221 (x86_64)",
+      "title": "openSUSE Tumbleweed DVD Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 22910,
-      "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261221-Media.iso.torrent",
+      "torrent_size": 22930,
+      "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261222-Media.iso.torrent",
       "variant": "tumbleweed-dvd",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:17+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:34+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:tumbleweed-dvd:aarch64": {
     "hash": "0a5c366e7db841b442e16ff4e02758731f3d5039abf0ae8e9241fc5b8370ec44",
@@ -5130,10 +5130,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-gnome-live": {
-    "hash": "986f146ef1a8ae6fcf8d7ca9c71c8ba07ee9787c7c8a0b69d4dab5d01f3d43b5",
+    "hash": "bcc26d8227fcf96c28272f4ba4f79e4905790637bce5bfe52570f975ddc7fe8d",
     "release": {
       "arch": "x86_64",
-      "checksum": "986f146ef1a8ae6fcf8d7ca9c71c8ba07ee9787c7c8a0b69d4dab5d01f3d43b5",
+      "checksum": "bcc26d8227fcf96c28272f4ba4f79e4905790637bce5bfe52570f975ddc7fe8d",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-GNOME-Live-x86_64-Current.iso",
@@ -5148,16 +5148,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261221 (x86_64)",
+      "title": "openSUSE Tumbleweed GNOME Live Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-gnome-live",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:23+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:38+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:tumbleweed-gnome-live:aarch64": {
     "hash": "4ef133282bb700cd5d2101934ef45676b1808f718f4514e1d6b661d93d2f31f0",
@@ -5190,10 +5190,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-kde-live": {
-    "hash": "eb26046b7523dbca2e6514c581fdb10a2a93f3f400c52892ef0a0aee118d2e5c",
+    "hash": "026f592f96010ea318c353647af5b8a752139910b97f07c6a127ae3701543180",
     "release": {
       "arch": "x86_64",
-      "checksum": "eb26046b7523dbca2e6514c581fdb10a2a93f3f400c52892ef0a0aee118d2e5c",
+      "checksum": "026f592f96010ea318c353647af5b8a752139910b97f07c6a127ae3701543180",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-KDE-Live-x86_64-Current.iso",
@@ -5208,16 +5208,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed KDE Live Snapshot20261221 (x86_64)",
+      "title": "openSUSE Tumbleweed KDE Live Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-kde-live",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:25+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:39+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:tumbleweed-kde-live:aarch64": {
     "hash": "d361bbd31ad1341174453455e1c7200ef41c0bc7a5ffa6686f3fd6f7c565b166",
@@ -5250,16 +5250,16 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-net": {
-    "hash": "b25a7d4a5a9d119c60a8aecee7eaa2ee843e2012a834f19dba251e111bc5ddf4",
+    "hash": "03b4ca1f93c094336feceded487841cd47a1e6a49773123e29a799caaa84f312",
     "release": {
       "arch": "x86_64",
-      "checksum": "b25a7d4a5a9d119c60a8aecee7eaa2ee843e2012a834f19dba251e111bc5ddf4",
+      "checksum": "03b4ca1f93c094336feceded487841cd47a1e6a49773123e29a799caaa84f312",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso",
       "filename": "openSUSE-Tumbleweed-NET-x86_64-Current.iso",
-      "info_hash": "47cb949925df427e2614bc3386a7d6fdfa510a73",
-      "magnet_uri": "magnet:?xt=urn:btih:47cb949925df427e2614bc3386a7d6fdfa510a73&dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261221-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
+      "info_hash": "990ad9138052ca9789bf6438816ff3e395169870",
+      "magnet_uri": "magnet:?xt=urn:btih:990ad9138052ca9789bf6438816ff3e395169870&dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261222-Media.iso&tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce",
       "notes": null,
       "page_url": "https://get.opensuse.org/",
       "published": null,
@@ -5268,16 +5268,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed NET Snapshot20261221 (x86_64)",
+      "title": "openSUSE Tumbleweed NET Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 2628,
+      "torrent_size": 2648,
       "torrent_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent",
       "variant": "tumbleweed-net",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:20+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:35+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:tumbleweed-net:aarch64": {
     "hash": "9493f2ab3bbc59f7ccd8e82cfc826d334b873b3d321c24d1552961ad310d3c51",
@@ -5310,10 +5310,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-rescue-cd": {
-    "hash": "508317537db1b56f4328ede8a01f510db35fd5b9c4cc2173fa364b0c44f25e88",
+    "hash": "3129ad060ff56eefcdf6c8d95658d8772ad195c360cead2fbe1bed5aa59fb563",
     "release": {
       "arch": "x86_64",
-      "checksum": "508317537db1b56f4328ede8a01f510db35fd5b9c4cc2173fa364b0c44f25e88",
+      "checksum": "3129ad060ff56eefcdf6c8d95658d8772ad195c360cead2fbe1bed5aa59fb563",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-Rescue-CD-x86_64-Current.iso",
@@ -5328,16 +5328,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261221 (x86_64)",
+      "title": "openSUSE Tumbleweed Rescue CD Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-rescue-cd",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:28+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:41+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:tumbleweed-rescue-cd:aarch64": {
     "hash": "6cb3ee8f111a7dab08dd7d5df9a360ecdb6e9d35b494961ad946bd864dfd88af",
@@ -5370,10 +5370,10 @@
     "version": "Snapshot20261221"
   },
   "opensuse:tumbleweed-xfce-live": {
-    "hash": "e34eef7d01edc73d0a989710524912cd0a725db0fd7ef12b5ea2bd52e39a659f",
+    "hash": "342fe49c317d29abca006a00af870ee404db5bf544aa283b500f9d146725a333",
     "release": {
       "arch": "x86_64",
-      "checksum": "e34eef7d01edc73d0a989710524912cd0a725db0fd7ef12b5ea2bd52e39a659f",
+      "checksum": "342fe49c317d29abca006a00af870ee404db5bf544aa283b500f9d146725a333",
       "checksum_algo": "sha256",
       "distro": "opensuse",
       "download_url": "https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-XFCE-Live-x86_64-Current.iso",
@@ -5388,16 +5388,16 @@
       "signing_key_fingerprint": "AD485664E901B867051AB15F35A2F86E29B700A4",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xAD485664E901B867051AB15F35A2F86E29B700A4",
       "size": null,
-      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261221 (x86_64)",
+      "title": "openSUSE Tumbleweed XFCE Live Snapshot20261222 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "tumbleweed-xfce-live",
-      "version": "Snapshot20261221"
+      "version": "Snapshot20261222"
     },
-    "seen": "2026-12-22T14:12:26+00:00",
-    "version": "Snapshot20261221"
+    "seen": "2026-12-24T13:59:40+00:00",
+    "version": "Snapshot20261222"
   },
   "opensuse:tumbleweed-xfce-live:aarch64": {
     "hash": "48a2bd98cba4d58a8a7e538e12b99d260755be52cefadb9851c20a9cc50fa435",
