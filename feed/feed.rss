@@ -4,8 +4,92 @@
     <title>Distro ISO Feed</title>
     <link>https://github.com/andyattebery/distro-iso-feed</link>
     <description>Distro ISO Feed</description>
-    <lastBuildDate>Mon, 28 Dec 2026 16:51:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:10:01 +0000</lastBuildDate>
     <docs>https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/feed.xml</docs>
+    <item>
+      <title>Aurora stable-20261229.1 (x86_64)</title>
+      <link>https://dl.getaurora.dev/aurora-stable-x86_64.iso</link>
+      <guid isPermaLink="false">aurora:stable:stable-20261229.1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:10:01 +0000</pubDate>
+      <description>Aurora stable-20261229.1 (x86_64)
+Filename: aurora-stable-x86_64.iso
+sha256: 8472a96f1765e57ace3221c7ae70a72cbbbb8db19e8963a28f7e62747d2d7055
+Verify: checksum</description>
+      <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>aurora</category>
+    </item>
+    <item>
+      <title>Aurora NVIDIA Open stable-20261229.1 (x86_64)</title>
+      <link>https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso</link>
+      <guid isPermaLink="false">aurora:nvidia-open:stable-20261229.1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:10:01 +0000</pubDate>
+      <description>Aurora NVIDIA Open stable-20261229.1 (x86_64)
+Filename: aurora-nvidia-open-stable-x86_64.iso
+sha256: af4da488ef6fd2845609f801ad897c7bda2aea5f3187051e6948043fd3dd4d74
+Verify: checksum</description>
+      <enclosure url="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>aurora</category>
+    </item>
+    <item>
+      <title>Bluefin stable-20261229 (x86_64)</title>
+      <link>https://download.projectbluefin.io/bluefin-stable-x86_64.iso</link>
+      <guid isPermaLink="false">bluefin:stable:stable-20261229</guid>
+      <pubDate>Tue, 29 Dec 2026 14:10:00 +0000</pubDate>
+      <description>Bluefin stable-20261229 (x86_64)
+Filename: bluefin-stable-x86_64.iso
+sha256: e825e4ecc15ac099676400a0e9f7ea68e954a1ced7fb7c98357aa4afea026afe
+Verify: checksum</description>
+      <enclosure url="https://download.projectbluefin.io/bluefin-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>bluefin</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.3810.c0e0185d28c3 (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.3810.c0e0185d28c3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:09:58 +0000</pubDate>
+      <description>NixOS Minimal 26.11.3810.c0e0185d28c3 (aarch64)
+Filename: latest-nixos-minimal-aarch64-linux.iso
+sha256: a9f5a1dbbef8f97403a607dc8995f80374aeef2c5c69f037184e35321556d9e5
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.3810.c0e0185d28c3 (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:26.11.3810.c0e0185d28c3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:09:58 +0000</pubDate>
+      <description>NixOS Minimal 26.11.3810.c0e0185d28c3 (x86_64)
+Filename: latest-nixos-minimal-x86_64-linux.iso
+sha256: 5cd7ab5c9a3645ef0ebb0be60a3b5a5214ed32e88f047839312a6c7359e5fd04
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.3810.c0e0185d28c3 (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.3810.c0e0185d28c3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:09:58 +0000</pubDate>
+      <description>NixOS Graphical 26.11.3810.c0e0185d28c3 (aarch64)
+Filename: latest-nixos-graphical-aarch64-linux.iso
+sha256: cab0c0bad280a77ef2800ebf44b0d0a2e461742b3121358cb6596bc940720fef
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.3810.c0e0185d28c3 (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:26.11.3810.c0e0185d28c3</guid>
+      <pubDate>Tue, 29 Dec 2026 14:09:58 +0000</pubDate>
+      <description>NixOS Graphical 26.11.3810.c0e0185d28c3 (x86_64)
+Filename: latest-nixos-graphical-x86_64-linux.iso
+sha256: defe5813e30769ebc58ac3071c34b7712bafa787b9c0143a40919da486f5eafa
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
     <item>
       <title>Gentoo LiveGUI 20261227T170109Z (x86_64)</title>
       <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso</link>
@@ -86,54 +170,6 @@ sha256: f710fb32edb6b3ca319a07cd910d2fcaa9c5a088a3093a0d2508daf9dad660c2
 Verify: checksum</description>
       <enclosure url="https://download.bazzite.gg/bazzite-deck-stable-amd64.iso" type="application/x-iso9660-image" length="0" />
       <category>bazzite</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.3765.6aa7b2cef3e5 (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.3765.6aa7b2cef3e5</guid>
-      <pubDate>Mon, 28 Dec 2026 16:51:09 +0000</pubDate>
-      <description>NixOS Minimal 26.11.3765.6aa7b2cef3e5 (aarch64)
-Filename: latest-nixos-minimal-aarch64-linux.iso
-sha256: 4a016d42ebb1ed930f30eb15a9ca23a087d9c8d1349bba4c9920d6f3a977c52e
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.3765.6aa7b2cef3e5 (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.3765.6aa7b2cef3e5</guid>
-      <pubDate>Mon, 28 Dec 2026 16:51:09 +0000</pubDate>
-      <description>NixOS Graphical 26.11.3765.6aa7b2cef3e5 (aarch64)
-Filename: latest-nixos-graphical-aarch64-linux.iso
-sha256: d1e8f30a5c4341f05e4c5a50fbccd4ec5f035ac69ac5a9e6397f834063e8949c
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.3765.6aa7b2cef3e5 (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:26.11.3765.6aa7b2cef3e5</guid>
-      <pubDate>Mon, 28 Dec 2026 16:51:09 +0000</pubDate>
-      <description>NixOS Graphical 26.11.3765.6aa7b2cef3e5 (x86_64)
-Filename: latest-nixos-graphical-x86_64-linux.iso
-sha256: 5696ee9acf927d69bbcecac35cbc7bd9fea89e8e04ba0b3ee8f0942e3a383f03
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.3765.6aa7b2cef3e5 (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:26.11.3765.6aa7b2cef3e5</guid>
-      <pubDate>Mon, 28 Dec 2026 16:51:08 +0000</pubDate>
-      <description>NixOS Minimal 26.11.3765.6aa7b2cef3e5 (x86_64)
-Filename: latest-nixos-minimal-x86_64-linux.iso
-sha256: 5f4f1d0107c0d8166b1f0bd0ab28d113c2d60446b196884125f8bf1a9668503b
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
     </item>
     <item>
       <title>openSUSE Tumbleweed Rescue CD Snapshot20261227 (x86_64)</title>
@@ -221,6 +257,9 @@ sha256: c2397fd62b815e7b82183959b395ac231ddce2fab9ab8a233e734b7fc14967a4
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent
+Infohash: 3209c5893ede89d081c7405e298ebb7c29e8fd86
+Magnet: magnet:?xt=urn:btih:3209c5893ede89d081c7405e298ebb7c29e8fd86&amp;dn=openSUSE-Tumbleweed-NET-x86_64-Snapshot20261227-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</description>
       <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso" type="application/x-iso9660-image" length="0" />
       <category>opensuse</category>
@@ -236,6 +275,9 @@ sha256: 9c440d6138bdd7337b53d6134c96b807b600d11b817bb1f1f2091bfb0db53370
 Signature: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261227-Media.iso.sha256.asc
 Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0xAD485664E901B867051AB15F35A2F86E29B700A4
 Key-fingerprint: AD485664E901B867051AB15F35A2F86E29B700A4
+Torrent: https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261227-Media.iso.torrent
+Infohash: dcc8fadf6010574bf1939e2ebeed4ef2f71bfc8b
+Magnet: magnet:?xt=urn:btih:dcc8fadf6010574bf1939e2ebeed4ef2f71bfc8b&amp;dn=openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261227-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</description>
       <enclosure url="https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Snapshot20261227-Media.iso" type="application/x-iso9660-image" length="0" />
       <category>opensuse</category>
@@ -374,30 +416,6 @@ Magnet: magnet:?xt=urn:btih:8c82b7cde7f31aaac8b4bc55984af94fe9c014e8&amp;dn=open
 Verify: gpg</description>
       <enclosure url="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261223-Media.iso" type="application/x-iso9660-image" length="0" />
       <category>opensuse</category>
-    </item>
-    <item>
-      <title>Aurora stable-20261222.1 (x86_64)</title>
-      <link>https://dl.getaurora.dev/aurora-stable-x86_64.iso</link>
-      <guid isPermaLink="false">aurora:stable:stable-20261222.1</guid>
-      <pubDate>Thu, 24 Dec 2026 14:00:32 +0000</pubDate>
-      <description>Aurora stable-20261222.1 (x86_64)
-Filename: aurora-stable-x86_64.iso
-sha256: 8472a96f1765e57ace3221c7ae70a72cbbbb8db19e8963a28f7e62747d2d7055
-Verify: checksum</description>
-      <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>aurora</category>
-    </item>
-    <item>
-      <title>Aurora NVIDIA Open stable-20261222.1 (x86_64)</title>
-      <link>https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso</link>
-      <guid isPermaLink="false">aurora:nvidia-open:stable-20261222.1</guid>
-      <pubDate>Thu, 24 Dec 2026 14:00:32 +0000</pubDate>
-      <description>Aurora NVIDIA Open stable-20261222.1 (x86_64)
-Filename: aurora-nvidia-open-stable-x86_64.iso
-sha256: af4da488ef6fd2845609f801ad897c7bda2aea5f3187051e6948043fd3dd4d74
-Verify: checksum</description>
-      <enclosure url="https://dl.getaurora.dev/aurora-nvidia-open-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>aurora</category>
     </item>
     <item>
       <title>Gentoo Minimal Install CD 20261222T170057Z (x86)</title>
@@ -583,18 +601,6 @@ Key-fingerprint: 54C0821A48715DAFD61BFCAF667857D045599AFD
 Verify: gpg</description>
       <enclosure url="https://downloads.sourceforge.net/clonezilla/clonezilla-live-3.3.5-12-amd64.iso" type="application/x-iso9660-image" length="0" />
       <category>clonezilla</category>
-    </item>
-    <item>
-      <title>Bluefin stable-20261222 (x86_64)</title>
-      <link>https://download.projectbluefin.io/bluefin-stable-x86_64.iso</link>
-      <guid isPermaLink="false">bluefin:stable:stable-20261222</guid>
-      <pubDate>Tue, 22 Dec 2026 14:13:25 +0000</pubDate>
-      <description>Bluefin stable-20261222 (x86_64)
-Filename: bluefin-stable-x86_64.iso
-sha256: e825e4ecc15ac099676400a0e9f7ea68e954a1ced7fb7c98357aa4afea026afe
-Verify: checksum</description>
-      <enclosure url="https://download.projectbluefin.io/bluefin-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>bluefin</category>
     </item>
     <item>
       <title>MX Linux Fluxbox 25.4 (x86_64)</title>
