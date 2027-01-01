@@ -26,7 +26,7 @@ Torrents only: [`torrent.xml`](https://raw.githubusercontent.com/andyattebery/di
 | anduinos | en-us | x86_64 | 1.4.2 | torrent | ✓ |
 | antix | core | x86_64 | 26.1 | gpg | — |
 | antix | full | x86_64 | 26.1 | gpg | — |
-| arch | iso | x86_64 | 2026.12.01 | gpg | ✓ |
+| arch | iso | x86_64 | 2027.01.01 | gpg | ✓ |
 | aurora | nvidia-open | x86_64 | stable-20261229.1 | checksum | — |
 | aurora | stable | x86_64 | stable-20261229.1 | checksum | — |
 | batocera | x86_64 | x86_64 | 44-20261116 | checksum | — |
@@ -114,7 +114,7 @@ Torrents only: [`torrent.xml`](https://raw.githubusercontent.com/andyattebery/di
 | garuda | mokka | x86_64 | 260819 | checksum | — |
 | garuda | sway | x86_64 | 260819 | checksum | — |
 | garuda | xfce | x86_64 | 260819 | checksum | — |
-| gentoo | livegui | x86_64 | 20261227T170109Z | gpg | — |
+| gentoo | livegui | x86_64 | 20261231T001550Z | gpg | — |
 | gentoo | minimal | x86_64 | 20261231T001550Z | gpg | — |
 | gentoo | minimal | aarch64 | 20261231T001550Z | gpg | — |
 | gentoo | minimal | hppa | 20230418T174657Z | gpg | — |
@@ -155,10 +155,10 @@ Torrents only: [`torrent.xml`](https://raw.githubusercontent.com/andyattebery/di
 | mx | xfce-ahs | x86_64 | 25.4 | gpg | — |
 | netbsd | install | x86_64 | 11.1 | checksum | ✓ |
 | netbsd | install | aarch64 | 11.1 | checksum | ✓ |
-| nixos | graphical | x86_64 | 26.11.3996.02a9f7a576ed | checksum | — |
-| nixos | graphical | aarch64 | 26.11.3996.02a9f7a576ed | checksum | — |
-| nixos | minimal | x86_64 | 26.11.3996.02a9f7a576ed | checksum | — |
-| nixos | minimal | aarch64 | 26.11.3996.02a9f7a576ed | checksum | — |
+| nixos | graphical | x86_64 | 26.11.4395.32495c760d5d | checksum | — |
+| nixos | graphical | aarch64 | 26.11.4395.32495c760d5d | checksum | — |
+| nixos | minimal | x86_64 | 26.11.4395.32495c760d5d | checksum | — |
+| nixos | minimal | aarch64 | 26.11.4395.32495c760d5d | checksum | — |
 | nobara | desktop | x86_64 | 44-2026-12-11 | checksum | — |
 | nobara | steam-handheld | x86_64 | 44-2026-12-11 | checksum | — |
 | nobara | steam-htpc | x86_64 | 44-2026-12-11 | checksum | — |

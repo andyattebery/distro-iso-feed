@@ -4,8 +4,89 @@
     <title>Distro ISO Feed</title>
     <link>https://github.com/andyattebery/distro-iso-feed</link>
     <description>Distro ISO Feed</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:41:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:04:23 +0000</lastBuildDate>
     <docs>https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/feed.xml</docs>
+    <item>
+      <title>Gentoo LiveGUI 20261231T001550Z (x86_64)</title>
+      <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261231T001550Z.iso</link>
+      <guid isPermaLink="false">gentoo:livegui:20261231T001550Z</guid>
+      <pubDate>Fri, 01 Jan 2027 15:04:23 +0000</pubDate>
+      <description>Gentoo LiveGUI 20261231T001550Z (x86_64)
+Filename: livegui-amd64-20261231T001550Z.iso
+sha256: 61570d3bbfdd393c4e2ef695e9c836aca8c7f524c8fef910ac0cb81c3bd63e11
+Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261231T001550Z.iso.sha256
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
+Verify: gpg</description>
+      <enclosure url="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261231T001550Z.iso" type="application/x-iso9660-image" length="0" />
+      <category>gentoo</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.4395.32495c760d5d (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.4395.32495c760d5d</guid>
+      <pubDate>Fri, 01 Jan 2027 15:03:44 +0000</pubDate>
+      <description>NixOS Minimal 26.11.4395.32495c760d5d (aarch64)
+Filename: latest-nixos-minimal-aarch64-linux.iso
+sha256: 195b0951d1e2c95ecdcca9e27a344287338d9a90ae4b9f5a0a978fcfceab1cb1
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Minimal 26.11.4395.32495c760d5d (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:minimal:26.11.4395.32495c760d5d</guid>
+      <pubDate>Fri, 01 Jan 2027 15:03:44 +0000</pubDate>
+      <description>NixOS Minimal 26.11.4395.32495c760d5d (x86_64)
+Filename: latest-nixos-minimal-x86_64-linux.iso
+sha256: 9862302471556e51bd09bd749eaff8bb39319f6a792c796f2414c324579b9812
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.4395.32495c760d5d (aarch64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.4395.32495c760d5d</guid>
+      <pubDate>Fri, 01 Jan 2027 15:03:44 +0000</pubDate>
+      <description>NixOS Graphical 26.11.4395.32495c760d5d (aarch64)
+Filename: latest-nixos-graphical-aarch64-linux.iso
+sha256: f102d5f6c8d6d2c30e6b4b62c8bbb52f2b489fa594ae5b76c98424e753febe15
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>NixOS Graphical 26.11.4395.32495c760d5d (x86_64)</title>
+      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
+      <guid isPermaLink="false">nixos:graphical:26.11.4395.32495c760d5d</guid>
+      <pubDate>Fri, 01 Jan 2027 15:03:44 +0000</pubDate>
+      <description>NixOS Graphical 26.11.4395.32495c760d5d (x86_64)
+Filename: latest-nixos-graphical-x86_64-linux.iso
+sha256: 26c69e0070ee8860406cf9be4deec0259addae013d11e8e4fe44e33ce0c8a9b5
+Verify: checksum</description>
+      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
+      <category>nixos</category>
+    </item>
+    <item>
+      <title>Arch Linux 2027.01.01 (x86_64)</title>
+      <link>https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso</link>
+      <guid isPermaLink="false">arch:iso:2027.01.01</guid>
+      <pubDate>Fri, 01 Jan 2027 15:02:27 +0000</pubDate>
+      <description>Arch Linux 2027.01.01 (x86_64)
+Filename: archlinux-2027.01.01-x86_64.iso
+sha256: 547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496
+Signature: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.sig
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
+Key-fingerprint: 3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
+Torrent: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.torrent
+Infohash: 3f14ecd32b574dda051646201a76ff15203e7011
+Magnet: magnet:?xt=urn:btih:3f14ecd32b574dda051646201a76ff15203e7011&amp;dn=archlinux-2027.01.01-x86_64.iso
+Verify: gpg</description>
+      <enclosure url="https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso" type="application/x-iso9660-image" length="0" />
+      <category>arch</category>
+    </item>
     <item>
       <title>Gentoo Minimal Install CD 20261231T001550Z (x86)</title>
       <link>https://distfiles.gentoo.org/releases/x86/autobuilds/current-install-x86-minimal/install-x86-minimal-20261231T001550Z.iso</link>
@@ -74,54 +155,6 @@ sha256: d86e62b78a9c8656c0da8e1b739525a305978a8f9f5c7a33365a1743d3e90f51
 Verify: checksum</description>
       <enclosure url="https://dl.getaurora.dev/aurora-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
       <category>aurora</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.3996.02a9f7a576ed (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:aarch64:26.11.3996.02a9f7a576ed</guid>
-      <pubDate>Thu, 31 Dec 2026 14:40:38 +0000</pubDate>
-      <description>NixOS Graphical 26.11.3996.02a9f7a576ed (aarch64)
-Filename: latest-nixos-graphical-aarch64-linux.iso
-sha256: 60a684a3189cba6ad433f9988d9693c2504af359e568a13a5e97b1aadb6eb870
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.3996.02a9f7a576ed (aarch64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:aarch64:26.11.3996.02a9f7a576ed</guid>
-      <pubDate>Thu, 31 Dec 2026 14:40:37 +0000</pubDate>
-      <description>NixOS Minimal 26.11.3996.02a9f7a576ed (aarch64)
-Filename: latest-nixos-minimal-aarch64-linux.iso
-sha256: ef8dfdcebe03d209d5b28cd2171ad90629cc6e576a4bb777e4fc458312b7dd44
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Minimal 26.11.3996.02a9f7a576ed (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:minimal:26.11.3996.02a9f7a576ed</guid>
-      <pubDate>Thu, 31 Dec 2026 14:40:37 +0000</pubDate>
-      <description>NixOS Minimal 26.11.3996.02a9f7a576ed (x86_64)
-Filename: latest-nixos-minimal-x86_64-linux.iso
-sha256: cb789bf4d88490d96b3c61b33f78bd3720572b619339e8db5a84d0c67fbdda4e
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
-    </item>
-    <item>
-      <title>NixOS Graphical 26.11.3996.02a9f7a576ed (x86_64)</title>
-      <link>https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso</link>
-      <guid isPermaLink="false">nixos:graphical:26.11.3996.02a9f7a576ed</guid>
-      <pubDate>Thu, 31 Dec 2026 14:40:37 +0000</pubDate>
-      <description>NixOS Graphical 26.11.3996.02a9f7a576ed (x86_64)
-Filename: latest-nixos-graphical-x86_64-linux.iso
-sha256: 4f00504acc413e68dbf56a012d5f11591ebc6ecf8614b1ceeef67d886d535413
-Verify: checksum</description>
-      <enclosure url="https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso" type="application/x-iso9660-image" length="0" />
-      <category>nixos</category>
     </item>
     <item>
       <title>openSUSE Tumbleweed Rescue CD Snapshot20261229 (x86_64)</title>
@@ -260,21 +293,6 @@ sha256: e825e4ecc15ac099676400a0e9f7ea68e954a1ced7fb7c98357aa4afea026afe
 Verify: checksum</description>
       <enclosure url="https://download.projectbluefin.io/bluefin-stable-x86_64.iso" type="application/x-iso9660-image" length="0" />
       <category>bluefin</category>
-    </item>
-    <item>
-      <title>Gentoo LiveGUI 20261227T170109Z (x86_64)</title>
-      <link>https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso</link>
-      <guid isPermaLink="false">gentoo:livegui:20261227T170109Z</guid>
-      <pubDate>Mon, 28 Dec 2026 16:51:52 +0000</pubDate>
-      <description>Gentoo LiveGUI 20261227T170109Z (x86_64)
-Filename: livegui-amd64-20261227T170109Z.iso
-sha256: 25d239d05a6b448ff2f642fb89259dba05f2d902765aba6eff726e73a99e6d07
-Signature: https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso.sha256
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Key-fingerprint: 13EBBDBEDE7A12775DFDB1BABB572E0E2D182910
-Verify: gpg</description>
-      <enclosure url="https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso" type="application/x-iso9660-image" length="0" />
-      <category>gentoo</category>
     </item>
     <item>
       <title>Bazzite NVIDIA Open 45.20261228 (x86_64)</title>
@@ -1190,24 +1208,6 @@ Magnet: magnet:?xt=urn:btih:a74cdacafc8a4de20244d22604612968601d87be&amp;dn=prox
 Verify: gpg</description>
       <enclosure url="http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso" type="application/x-iso9660-image" length="0" />
       <category>proxmox</category>
-    </item>
-    <item>
-      <title>Arch Linux 2026.12.01 (x86_64)</title>
-      <link>https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso</link>
-      <guid isPermaLink="false">arch:iso:2026.12.01</guid>
-      <pubDate>Wed, 02 Dec 2026 02:46:27 +0000</pubDate>
-      <description>Arch Linux 2026.12.01 (x86_64)
-Filename: archlinux-2026.12.01-x86_64.iso
-sha256: f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468
-Signature: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.sig
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
-Key-fingerprint: 3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
-Torrent: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.torrent
-Infohash: 183b68f910ff6d73eaac7e06d65042324b09c413
-Magnet: magnet:?xt=urn:btih:183b68f910ff6d73eaac7e06d65042324b09c413&amp;dn=archlinux-2026.12.01-x86_64.iso
-Verify: gpg</description>
-      <enclosure url="https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso" type="application/x-iso9660-image" length="0" />
-      <category>arch</category>
     </item>
     <item>
       <title>Proxmox VE 9.3-1 (x86_64)</title>

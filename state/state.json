@@ -540,34 +540,34 @@
     "version": "26.1"
   },
   "arch:iso": {
-    "hash": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+    "hash": "547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496",
     "release": {
       "arch": "x86_64",
-      "checksum": "f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468",
+      "checksum": "547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496",
       "checksum_algo": "sha256",
       "distro": "arch",
-      "download_url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso",
-      "filename": "archlinux-2026.12.01-x86_64.iso",
-      "info_hash": "183b68f910ff6d73eaac7e06d65042324b09c413",
-      "magnet_uri": "magnet:?xt=urn:btih:183b68f910ff6d73eaac7e06d65042324b09c413&dn=archlinux-2026.12.01-x86_64.iso",
+      "download_url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso",
+      "filename": "archlinux-2027.01.01-x86_64.iso",
+      "info_hash": "3f14ecd32b574dda051646201a76ff15203e7011",
+      "magnet_uri": "magnet:?xt=urn:btih:3f14ecd32b574dda051646201a76ff15203e7011&dn=archlinux-2027.01.01-x86_64.iso",
       "notes": null,
       "page_url": "https://archlinux.org/download/",
       "published": null,
       "signature_target": "image",
-      "signature_url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.sig",
+      "signature_url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.sig",
       "signing_key_fingerprint": "3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C",
       "size": null,
-      "title": "Arch Linux 2026.12.01 (x86_64)",
+      "title": "Arch Linux 2027.01.01 (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 76293,
-      "torrent_url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.torrent",
+      "torrent_size": 74575,
+      "torrent_url": "https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.torrent",
       "variant": "iso",
-      "version": "2026.12.01"
+      "version": "2027.01.01"
     },
-    "seen": "2026-12-02T02:46:27+00:00",
-    "version": "2026.12.01"
+    "seen": "2027-01-01T15:02:27+00:00",
+    "version": "2027.01.01"
   },
   "aurora:nvidia-open": {
     "hash": "ec09f434229ac6f7f0bf96ace2aab1259e8795c5c96eef3ab47cfef3bbc2ec8c",
@@ -3180,34 +3180,34 @@
     "version": "260819"
   },
   "gentoo:livegui": {
-    "hash": "25d239d05a6b448ff2f642fb89259dba05f2d902765aba6eff726e73a99e6d07",
+    "hash": "61570d3bbfdd393c4e2ef695e9c836aca8c7f524c8fef910ac0cb81c3bd63e11",
     "release": {
       "arch": "x86_64",
-      "checksum": "25d239d05a6b448ff2f642fb89259dba05f2d902765aba6eff726e73a99e6d07",
+      "checksum": "61570d3bbfdd393c4e2ef695e9c836aca8c7f524c8fef910ac0cb81c3bd63e11",
       "checksum_algo": "sha256",
       "distro": "gentoo",
-      "download_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso",
-      "filename": "livegui-amd64-20261227T170109Z.iso",
+      "download_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261231T001550Z.iso",
+      "filename": "livegui-amd64-20261231T001550Z.iso",
       "info_hash": null,
       "magnet_uri": null,
       "notes": null,
       "page_url": "https://www.gentoo.org/downloads/",
       "published": null,
       "signature_target": "checksums",
-      "signature_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261227T170109Z.iso.sha256",
+      "signature_url": "https://distfiles.gentoo.org/releases/amd64/autobuilds/current-livegui-amd64/livegui-amd64-20261231T001550Z.iso.sha256",
       "signing_key_fingerprint": "13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "signing_key_url": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0x13EBBDBEDE7A12775DFDB1BABB572E0E2D182910",
       "size": null,
-      "title": "Gentoo LiveGUI 20261227T170109Z (x86_64)",
+      "title": "Gentoo LiveGUI 20261231T001550Z (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "livegui",
-      "version": "20261227T170109Z"
+      "version": "20261231T001550Z"
     },
-    "seen": "2026-12-28T16:51:52+00:00",
-    "version": "20261227T170109Z"
+    "seen": "2027-01-01T15:04:23+00:00",
+    "version": "20261231T001550Z"
   },
   "gentoo:minimal": {
     "hash": "cc9da104b0fdaa612ae25c35461433cd7f9019193864475175bc02975e5393db",
@@ -4410,10 +4410,10 @@
     "version": "11.1"
   },
   "nixos:graphical": {
-    "hash": "4f00504acc413e68dbf56a012d5f11591ebc6ecf8614b1ceeef67d886d535413",
+    "hash": "26c69e0070ee8860406cf9be4deec0259addae013d11e8e4fe44e33ce0c8a9b5",
     "release": {
       "arch": "x86_64",
-      "checksum": "4f00504acc413e68dbf56a012d5f11591ebc6ecf8614b1ceeef67d886d535413",
+      "checksum": "26c69e0070ee8860406cf9be4deec0259addae013d11e8e4fe44e33ce0c8a9b5",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-x86_64-linux.iso",
@@ -4428,22 +4428,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Graphical 26.11.3996.02a9f7a576ed (x86_64)",
+      "title": "NixOS Graphical 26.11.4395.32495c760d5d (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "graphical",
-      "version": "26.11.3996.02a9f7a576ed"
+      "version": "26.11.4395.32495c760d5d"
     },
-    "seen": "2026-12-31T14:40:37+00:00",
-    "version": "26.11.3996.02a9f7a576ed"
+    "seen": "2027-01-01T15:03:44+00:00",
+    "version": "26.11.4395.32495c760d5d"
   },
   "nixos:graphical:aarch64": {
-    "hash": "60a684a3189cba6ad433f9988d9693c2504af359e568a13a5e97b1aadb6eb870",
+    "hash": "f102d5f6c8d6d2c30e6b4b62c8bbb52f2b489fa594ae5b76c98424e753febe15",
     "release": {
       "arch": "aarch64",
-      "checksum": "60a684a3189cba6ad433f9988d9693c2504af359e568a13a5e97b1aadb6eb870",
+      "checksum": "f102d5f6c8d6d2c30e6b4b62c8bbb52f2b489fa594ae5b76c98424e753febe15",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-graphical-aarch64-linux.iso",
@@ -4458,22 +4458,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Graphical 26.11.3996.02a9f7a576ed (aarch64)",
+      "title": "NixOS Graphical 26.11.4395.32495c760d5d (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "graphical",
-      "version": "26.11.3996.02a9f7a576ed"
+      "version": "26.11.4395.32495c760d5d"
     },
-    "seen": "2026-12-31T14:40:38+00:00",
-    "version": "26.11.3996.02a9f7a576ed"
+    "seen": "2027-01-01T15:03:44+00:00",
+    "version": "26.11.4395.32495c760d5d"
   },
   "nixos:minimal": {
-    "hash": "cb789bf4d88490d96b3c61b33f78bd3720572b619339e8db5a84d0c67fbdda4e",
+    "hash": "9862302471556e51bd09bd749eaff8bb39319f6a792c796f2414c324579b9812",
     "release": {
       "arch": "x86_64",
-      "checksum": "cb789bf4d88490d96b3c61b33f78bd3720572b619339e8db5a84d0c67fbdda4e",
+      "checksum": "9862302471556e51bd09bd749eaff8bb39319f6a792c796f2414c324579b9812",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-x86_64-linux.iso",
@@ -4488,22 +4488,22 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Minimal 26.11.3996.02a9f7a576ed (x86_64)",
+      "title": "NixOS Minimal 26.11.4395.32495c760d5d (x86_64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "26.11.3996.02a9f7a576ed"
+      "version": "26.11.4395.32495c760d5d"
     },
-    "seen": "2026-12-31T14:40:37+00:00",
-    "version": "26.11.3996.02a9f7a576ed"
+    "seen": "2027-01-01T15:03:44+00:00",
+    "version": "26.11.4395.32495c760d5d"
   },
   "nixos:minimal:aarch64": {
-    "hash": "ef8dfdcebe03d209d5b28cd2171ad90629cc6e576a4bb777e4fc458312b7dd44",
+    "hash": "195b0951d1e2c95ecdcca9e27a344287338d9a90ae4b9f5a0a978fcfceab1cb1",
     "release": {
       "arch": "aarch64",
-      "checksum": "ef8dfdcebe03d209d5b28cd2171ad90629cc6e576a4bb777e4fc458312b7dd44",
+      "checksum": "195b0951d1e2c95ecdcca9e27a344287338d9a90ae4b9f5a0a978fcfceab1cb1",
       "checksum_algo": "sha256",
       "distro": "nixos",
       "download_url": "https://channels.nixos.org/nixos-26.11/latest-nixos-minimal-aarch64-linux.iso",
@@ -4518,16 +4518,16 @@
       "signing_key_fingerprint": null,
       "signing_key_url": null,
       "size": null,
-      "title": "NixOS Minimal 26.11.3996.02a9f7a576ed (aarch64)",
+      "title": "NixOS Minimal 26.11.4395.32495c760d5d (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
       "torrent_size": null,
       "torrent_url": null,
       "variant": "minimal",
-      "version": "26.11.3996.02a9f7a576ed"
+      "version": "26.11.4395.32495c760d5d"
     },
-    "seen": "2026-12-31T14:40:37+00:00",
-    "version": "26.11.3996.02a9f7a576ed"
+    "seen": "2027-01-01T15:03:44+00:00",
+    "version": "26.11.4395.32495c760d5d"
   },
   "nobara:desktop": {
     "hash": "a52d86db184c71b3ad8e407ee26019b12af4866f00691668213ad8c13d7542af",
@@ -5121,7 +5121,7 @@
       "title": "openSUSE Tumbleweed DVD Snapshot20261223 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 20868,
+      "torrent_size": 20896,
       "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261223-Media.iso.torrent",
       "variant": "tumbleweed-dvd",
       "version": "Snapshot20261223"
@@ -5301,7 +5301,7 @@
       "title": "openSUSE Tumbleweed NET Snapshot20261223 (aarch64)",
       "torrent_checksum": null,
       "torrent_checksum_algo": null,
-      "torrent_size": 2846,
+      "torrent_size": 2874,
       "torrent_url": "https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent",
       "variant": "tumbleweed-net",
       "version": "Snapshot20261223"

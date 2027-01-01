@@ -4,8 +4,26 @@
     <title>Distro ISO Feed — torrents</title>
     <link>https://github.com/andyattebery/distro-iso-feed</link>
     <description>Distro ISO Feed — torrents</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:39:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:02:27 +0000</lastBuildDate>
     <docs>https://raw.githubusercontent.com/andyattebery/distro-iso-feed/main/feed/torrent.xml</docs>
+    <item>
+      <title>Arch Linux 2027.01.01 (x86_64)</title>
+      <link>https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.torrent</link>
+      <guid isPermaLink="false">arch:iso:2027.01.01</guid>
+      <pubDate>Fri, 01 Jan 2027 15:02:27 +0000</pubDate>
+      <description>Arch Linux 2027.01.01 (x86_64)
+Filename: archlinux-2027.01.01-x86_64.iso
+sha256: 547b948ae235907e03254296f60d44e6f5ffc06ce029b0f902d688c4828d9496
+Signature: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.sig
+Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
+Key-fingerprint: 3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
+Torrent: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.torrent
+Infohash: 3f14ecd32b574dda051646201a76ff15203e7011
+Magnet: magnet:?xt=urn:btih:3f14ecd32b574dda051646201a76ff15203e7011&amp;dn=archlinux-2027.01.01-x86_64.iso
+Verify: gpg</description>
+      <enclosure url="https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2027.01.01-x86_64.iso.torrent" type="application/x-bittorrent" length="74575" />
+      <category>arch</category>
+    </item>
     <item>
       <title>openSUSE Tumbleweed NET Snapshot20261229 (x86_64)</title>
       <link>https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-NET-x86_64-Current.iso.torrent</link>
@@ -57,7 +75,7 @@ Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tum
 Infohash: ab8fcec328cd1ecf6ba40cbca3194542438da898
 Magnet: magnet:?xt=urn:btih:ab8fcec328cd1ecf6ba40cbca3194542438da898&amp;dn=openSUSE-Tumbleweed-NET-aarch64-Snapshot20261223-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent" type="application/x-bittorrent" length="2846" />
+      <enclosure url="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-NET-aarch64-Current.iso.torrent" type="application/x-bittorrent" length="2874" />
       <category>opensuse</category>
     </item>
     <item>
@@ -75,7 +93,7 @@ Torrent: https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tum
 Infohash: 8c82b7cde7f31aaac8b4bc55984af94fe9c014e8
 Magnet: magnet:?xt=urn:btih:8c82b7cde7f31aaac8b4bc55984af94fe9c014e8&amp;dn=openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261223-Media.iso&amp;tr=http%3A%2F%2Ftracker.opensuse.org%3A6969%2Fannounce
 Verify: gpg</description>
-      <enclosure url="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261223-Media.iso.torrent" type="application/x-bittorrent" length="20868" />
+      <enclosure url="https://download.opensuse.org/ports/aarch64/tumbleweed/iso/openSUSE-Tumbleweed-DVD-aarch64-Snapshot20261223-Media.iso.torrent" type="application/x-bittorrent" length="20896" />
       <category>opensuse</category>
     </item>
     <item>
@@ -175,24 +193,6 @@ Magnet: magnet:?xt=urn:btih:a74cdacafc8a4de20244d22604612968601d87be&amp;dn=prox
 Verify: gpg</description>
       <enclosure url="http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso.torrent" type="application/x-bittorrent" length="59449" />
       <category>proxmox</category>
-    </item>
-    <item>
-      <title>Arch Linux 2026.12.01 (x86_64)</title>
-      <link>https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.torrent</link>
-      <guid isPermaLink="false">arch:iso:2026.12.01</guid>
-      <pubDate>Wed, 02 Dec 2026 02:46:27 +0000</pubDate>
-      <description>Arch Linux 2026.12.01 (x86_64)
-Filename: archlinux-2026.12.01-x86_64.iso
-sha256: f8afaefe7db7f33017f6b510526f565867b4482977c68e8b2d3b6471f274f468
-Signature: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.sig
-Signing-key: https://keyserver.ubuntu.com/pks/lookup?op=get&amp;search=0x3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
-Key-fingerprint: 3E80CA1A8B89F69CBA57D98A76A5EF9054449A5C
-Torrent: https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.torrent
-Infohash: 183b68f910ff6d73eaac7e06d65042324b09c413
-Magnet: magnet:?xt=urn:btih:183b68f910ff6d73eaac7e06d65042324b09c413&amp;dn=archlinux-2026.12.01-x86_64.iso
-Verify: gpg</description>
-      <enclosure url="https://geo.mirror.pkgbuild.com/iso/latest/archlinux-2026.12.01-x86_64.iso.torrent" type="application/x-bittorrent" length="76293" />
-      <category>arch</category>
     </item>
     <item>
       <title>Proxmox VE 9.3-1 (x86_64)</title>
